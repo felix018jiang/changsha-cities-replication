@@ -1,0 +1,13 @@
+city,target,mode,denom,cycles,base_low,base_high,first,lo,hi,min_change,max_change,change_sites,changes,extra_hits_already_included,rep_count,losses,gains,nominee_displaced
+Changsha,Common,Keep,1800,9,166,168,168,166,168,0,0,534,0,0,0,0,0,0
+Changsha,Common,Reallocate,1800,9,166,168,170,169,171,2,3,874,9,8,2,1,8,1157
+Changsha,District,Keep,1800,9,200,200,200,200,200,0,0,534,0,0,0,0,0,0
+Changsha,District,Reallocate,1800,9,200,200,200,200,200,0,0,874,0,0,0,0,0,1157
+Changsha,Local,Keep,1800,9,0,0,0,0,0,0,0,534,0,0,0,0,0,0
+Changsha,Local,Reallocate,1800,9,0,0,0,0,0,0,0,874,0,0,0,0,0,1157
+Wuhan,Common,Keep,2600,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Wuhan,Common,Reallocate,2600,13,0,0,0,0,0,0,0,1079,0,0,0,0,0,2550
+Wuhan,District,Keep,1300,13,100,100,100,100,100,0,0,0,0,0,0,0,0,0
+Wuhan,District,Reallocate,1300,13,100,100,100,100,100,0,0,784,0,0,0,0,0,1280
+Wuhan,Local,Keep,1300,13,35,39,35,35,39,0,1,0,0,0,0,0,0,0
+Wuhan,Local,Reallocate,1300,13,35,39,36,35,39,-2,3,784,8,8,4,5,3,1280

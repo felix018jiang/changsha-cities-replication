@@ -1,0 +1,10 @@
+City,Test,Cases,Single,Tied,Buffer,Change,At cap
+Changsha,Base,200,193,1,6,37,0 / 0
+Changsha,Rate,3,2,0,1,5,0 / 0
+Zhuzhou,Base,1,1,0,0,2,0 / 0
+Zhuzhou,More,192,63,125,4,0,20 / 1
+Xiangtan,More,199,125,74,0,1,0 / 0
+Wuhan,Base,100,64,36,0,1,0 / 0
+Wuhan,Rate,96,63,33,0,1,0 / 0
+Nanchang,Base,200,187,13,0,3,21 / 0
+Nanchang,Rate,186,168,7,11,3,0 / 0

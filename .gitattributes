@@ -1,0 +1,6 @@
+r24/** -text
+figures/*.pdf binary
+*.md text eol=lf
+*.cff text eol=lf
+*.sha256 text eol=lf
+SHA256SUMS text eol=lf

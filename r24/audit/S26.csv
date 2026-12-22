@@ -1,0 +1,14 @@
+Sample,Search,"Initial
+success","Survives
+any one","Critical
+venues","Rate
+at risk","Total
+at risk"
+All 200,Grouped,30,1,9.5,22,25
+All 200,Individual,160,48,1,99,44
+All 200,Nominations,195,65,2,59,110
+All 200,Open,200,108,0,61,54
+136 pairs,Grouped,15,0,9,14,14
+136 pairs,Individual,96,26,1,64,29
+136 pairs,Nominations,132,46,2,36,77
+136 pairs,Open,136,76,0,38,40

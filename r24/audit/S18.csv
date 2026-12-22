@@ -1,0 +1,5 @@
+Missing type,All covered,Can reallocate,Must reopen,All pairs
+All covered,7,3,31,41
+Can reallocate,26,14,95,135
+Must reopen,5,1,18,24
+All pairs,38,18,144,200

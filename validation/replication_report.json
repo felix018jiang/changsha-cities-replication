@@ -1,146 +1,46 @@
 {
-  "status": "passed",
-  "python": "3.12.14",
-  "numpy": "2.5.4",
-  "scipy": "1.18.1",
-  "supplementary_independent_checks": {
-    "activity_policies_verified": 5,
-    "circle_outcomes_verified": 80,
-    "walking_scenarios_verified": 15,
-    "single_deletions_verified": 199
+  "archive": {
+    "sha256": "a66c3192abd815b55cfc86ddcfe7ed0cdb722f6aef8b29ee3d3748648c052aa9",
+    "members": 2146,
+    "audit": 130,
+    "inputs": 71
   },
-  "archived_result_comparisons": {
-    "siting_budget_comparison.csv": {
-      "rows": 375,
-      "compared_cells": 9750
+  "replay": [
+    {
+      "test": "verify.py --tables",
+      "passed": true
     },
-    "siting_targets.csv": {
-      "rows": 1088,
-      "compared_cells": 16320
+    {
+      "test": "S2/code/verify.py",
+      "passed": true
     },
-    "siting_total_targets.csv": {
-      "rows": 952,
-      "compared_cells": 15232
+    {
+      "test": "S1/code/article_checks.py",
+      "passed": true
     },
-    "siting_ceiling.csv": {
-      "rows": 136,
-      "compared_cells": 1768
+    {
+      "test": "S2/code/verify.py operations",
+      "passed": true
     },
-    "siting_plan_sites.csv": {
-      "rows": 3822,
-      "compared_cells": 11466
+    {
+      "test": "S2/code/verify.py notice",
+      "passed": true
     },
-    "siting_pooled_distribution.csv": {
-      "rows": 4576,
-      "compared_cells": 36608
-    },
-    "siting_operator_directory_sensitivity.csv": {
-      "rows": 207,
-      "compared_cells": 1863
-    },
-    "activity_plans.csv": {
-      "rows": 5,
-      "compared_cells": 45
-    },
-    "activity_circles.csv": {
-      "rows": 80,
-      "compared_cells": 640
-    },
-    "walking_thresholds.csv": {
-      "rows": 15,
-      "compared_cells": 225
-    },
-    "meal_site_removals.csv": {
-      "rows": 200,
-      "compared_cells": 3000
-    },
-    "circle_figure_data.csv": {
-      "rows": 17,
-      "compared_cells": 187
-    },
-    "tableS2.csv": {
-      "rows": 12,
-      "compared_cells": 36
-    },
-    "tableS4.csv": {
-      "rows": 4,
-      "compared_cells": 20
-    },
-    "tableS5.csv": {
-      "rows": 3,
-      "compared_cells": 21
+    {
+      "test": "S3/code/replay.py S2 --rebuild",
+      "passed": true
     }
-  },
-  "manuscript_checks": {
-    "status": "passed",
-    "origins": 5959,
-    "population": 40068.14016643407,
-    "meal_minimum_sites": {
-      "720": [
-        7,
-        3,
-        2
-      ],
-      "630": [
-        5,
-        3,
-        2
-      ],
-      "540": [
-        8,
-        4,
-        3
-      ]
-    },
-    "activity_population": {
-      "station_only": 2522.4938323239753,
-      "expanded": 2854.919472068745,
-      "min_7_circles": 2786.252975709965,
-      "min_8_circles": 2644.239845942817,
-      "circle_floors": 2636.8306791321693
-    },
-    "individual_exclusions": 199,
-    "citywide_supported_circles": 274,
-    "citywide_population": 265354.8176889833,
-    "citywide_percentages": {
-      "covered_H": 41.297234673285196,
-      "covered_M": 56.56018861295236,
-      "covered_S": 53.9514229807424,
-      "covered_G": 26.08330084764092,
-      "all_four": 5.736413754326216,
-      "missing_3_or_4": 41.6873142450218
-    },
-    "spatial_diagnostics": {
-      "meal_gap_population": 19564.44579796355,
-      "meal_ten_site_people": 2537.121487565032,
-      "meal_other_only_people": 1645.2459683096038,
-      "meal_beyond_sites_people": 15382.078342088917,
-      "meal_zero_gain_circles": 9,
-      "activity_gap_population": 20101.56657552905,
-      "activity_direct_people": 9109.159824632497,
-      "activity_network_people": 3086.5312590021476,
-      "activity_direct_pct": 45.315671245850424,
-      "activity_network_pct": 15.35468018079538,
-      "activity_beyond_pct": 84.64531981920463,
-      "activity_circles_without_candidates": [
-        "Jinshanqiao",
-        "Nantuo",
-        "Yueliangdao",
-        "Yuelu"
-      ],
-      "lituo": {
-        "radius_origins": 20,
-        "radius_population": 80.50373418751201,
-        "walkable_origins": 0,
-        "nearest_origin": "ASPECT_YH-LT-1_324_389",
-        "direct_m": 314.8495846,
-        "route_m": 1209.5049091
-      },
-      "offsite_venues": {
-        "eligible": 179,
-        "effective": 80,
-        "effective_outside_circle": 55
-      }
-    }
+  ],
+  "scope": "INSTITUTION_ONLY",
+  "verified": true,
+  "checkout": {
+    "version": "3.0.0",
+    "reference": "R24",
+    "files_in_r24": 430,
+    "scripts_from_archive": 187,
+    "figure_pdfs": 10,
+    "table_collections": 2,
+    "measures": 515,
+    "tabulations": 130
   }
 }

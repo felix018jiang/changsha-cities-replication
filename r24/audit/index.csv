@@ -1,0 +1,131 @@
+Legacy ID,Subject,Rows,Scope
+S1,Sensitivity of measured omissions with the complete register,9,Full table
+S2,Site locations and construction targets,9,Full table
+S3,"Priority coverage by home district, stratified partitions",7,Full table
+S4,Median numbers of additional addresses with the 46-site limit unchanged,3,Full table
+S5,"Partitions meeting the reference totals at 46 sites, out of 200",5,Full table
+S6,Joint changes in designation standards and district requirements,5,Full table
+S7,Median percentage shortfall in priority coverage from the open maximum,3,Full table
+S8,Ranges across the 16 alignments at each scale,4,Full table
+S9,Changes to the target group or walking budget,8,Full table
+S10,Recalculating guarantees for six districts at a time,7,Full table
+S11,Meeting the open ten-site target while protecting every original beneficiary,5,Full table
+S12,Reserving seven reviews before ranking circles by priority population,6,Full table
+S13,Further reviews needed to meet all district requirements at 46 sites,6,Full table
+S14,Maximum total and best common rate at one sitting,10,Full table
+S15,Priority circle ranking compared with the missing-type screen,5,Full table
+S16,Partitions in which a single 46-site plan could meet a specified rate in every district,10,Full table
+S17,Review workload and gains over the original proposal,6,Full table
+S18,Whole-circle screening and exclusions in 200 stratified partitions,4,Full table
+S19,Which list allows a remedy when both proposals omit the same districts?,3,Full table
+S20,Equal review counts and specified district rates at 46 sites,6,Full table
+S21,Whether the two benchmarks can be met separately and together,8,Full table
+S22,Joint feasibility under alternative designs,8,Full table
+S23,Meeting the total benchmark with alternative district requirements,10,Full table
+S24,Reopening the priority-count list to preserve earlier district totals,2,Full table
+S25,What changes when previous district totals are protected?,8,Full table
+S26,"Joint feasibility after one venue withdraws, allowing the city to change sites",8,Full table
+U1,A positive minimum with and without explicit rural protection,4,Full table
+U2,How many fragile lists can a smaller total protect?,4,Full table
+U3,Minimum changes where the full pool permits a response,6,Full table
+U4,Historical reporting for sites that could be indispensable,6,Full table
+U5,Positive benchmarks and dependence on a single agreement,7,Full table
+U6,Calibrating the two requirements separately under open search,5,Full table
+U7,From displayed listings to distinct opportunities,5,Full table
+U8,Population weights and decision budgets,5,Full table
+U9,Any option and reliance on a single option within 720 m (%),5,Full table
+U10,Stress test of possible omissions and losses,5,Full table
+U11,Any gain among the protected residents,5,Full table
+U12,The same positive minimum for rural residents and every district,5,Full table
+U13,Opening requirements with geography fixed,5,Full table
+U14,Median maximum common rate on the same partitions (%),5,Full table
+U15,Changing the reserve and then the way the remaining places are filled,5,Full table
+U16,A lower common floor at one quarter of the best district minimum,5,Full table
+U17,Citywide gain and district protection,5,Full table
+U18,Citywide gain and district protection with rural protection,5,Full table
+U19,Coverage with the full inventory and eligibility under district nominations,5,Full table
+U20,Can a change to rural access survive the loss of one agreement?,5,Full table
+U21,Maintaining every earlier headcount as well,5,Full table
+U22,Short walks among the longer-walk successes with all candidates,5,Full table
+U23,Sensitivity to distance from the mapped street,5,Full table
+U24,Density definitions and alternative travel conditions,9,Full table
+U25,Rural settlement definitions and alternative travel conditions,9,Full table
+U26,Approved visits and proposed 2025 operating subsidies in Wuhan,8,Full table
+U33,Townships and subsidy units retained under tied rankings,8,Full table
+U36,Reconstruction of municipal walking paths,5,Full table
+U37,Audits of conditional rates and one-loss tests,5,Full table
+U38,Selections available after any one refusal or any two together,4,Full table
+U39,Minimum changes to the district nominations for two losses,2,Full table
+U40,Share of residents with a candidate who retain an option (%),10,Full table
+U41,Rural residents gaining and losing an option in the same partition,5,Full table
+U42,Matching the census rural share by density in Hunan,3,Full table
+U43,Achieving the total and both territorial requirements,5,Full table
+U44,"Public records, usable locations and walking reach",4,Full table
+U45,Location consistency and bounded displacement,5,Full table
+U48,Number of lists with an alternative in every tested case,8,Full table
+U49,Revising the district nominations for individual and group losses,2,Full table
+U50,Directory records and separate local counts,5,Full table
+U51,Sensitivity of the gap between urban centres and rural areas,6,Full table
+U52,Gains possible with all candidates considered,15,Full table
+U53,Rural retention and joint feasibility,5,Full table
+U54,Older residents within 720 m of a matched location,4,Restricted to eligible rows
+U55,Nanchang partitions after withholding the July matches as offers,5,Full table
+U56,The 400 living circles at alternative population cut-offs,6,Full table
+U57,Which commitment requires an exception at 800 residents?,2,Full table
+U58,Qualifying locations and retention among residents with access,10,Full table
+U59,The original goals after an 800-person cut-off,10,Full table
+U60,Reports on meal services in the original Changsha register,4,Full table
+U61,Applying the same condition to reported locations,2,Restricted to eligible rows
+U62,Fewest edits to district nominations when indispensable sites agree,8,Full table
+U63,Two historical leads and the consequence of a lost offer,4,Full table
+U64,Feasibility and the citywide coverage cost of a wider distribution,7,Full table
+U65,Two plans with the same commitments in partition 7,6,Full table
+U66,Access at 720 m with common weights across districts,5,Full table
+U67,Rural gains in unrestricted searches with a positive district target,10,Full table
+U68,Fewest replacements of original nominees for each attainable distribution,6,Full table
+U69,First nominations scored by direct distance or walking reach,7,Full table
+U70,Who keeps a walking option on a review list?,10,Full table
+U71,Which commitments remain feasible after screening?,10,Full table
+U74,First qualifying review length in the Changsha living circles,4,Full table
+U75,Partitions entering the municipal review comparisons,5,Full table
+U76,Median review lengths at a common opening limit,9,Full table
+U77,Cases requiring fewer / more reviews than individual ranking,9,Full table
+U80,The same 136 comparisons with a higher total and lower minimum,6,Full table
+U81,Two / three commitments in the same Changsha territory,6,Full table
+U82,Paired changes in the Changsha search,5,Full table
+U83,Does a 720 m buffer change when a municipal plan first becomes possible?,9,Full table
+U84,Blank coordinates by registered locality,5,Full table
+U85,"Reported delivery arrangements in Dongxihu District, Wuhan",4,Full table
+U86,Two / three commitments after adding meal locations to the baseline,5,Full table
+U87,Reclassifying possible hosts as existing meal sites,3,Full table
+U88,Waiving the minimum for one district while keeping all residents,10,Full table
+U89,Rebuilding the comparison outside Hetang,2,Full table
+U92,Two named proposals and the best outcomes without each,2,Full table
+U93,Qualifying lists and sites common to all such lists,1,Restricted to eligible rows
+U94,Extending priority beyond the three named entries,7,Full table
+U95,Allowing nine final choices after reviewing more names,7,Full table
+U96,Local and common minima per thousand previously unserved residents,10,Full table
+U97,Largest minimum per thousand attained in at least half the partitions,5,Full table
+U98,Same venues and targets with the opening limit removed,15,Full table
+U99,Protection against one refusal under unrestricted review,5,Full table
+U100,Replacing the last individual invitations in a rural priority list,5,Full table
+U101,Changing only the invitations from Jinxian County,2,Full table
+U102,Changes in the denominator and scope for meeting all three targets,4,Full table
+U103,Must a qualifying plan reach a new resident of the original Hannan area?,8,Full table
+U104,The original 100 cases with a positive minimum in Wuhan,4,Full table
+U105,Premises and registered localities at the first feasible list length,11,Full table
+U106,Township comparisons over every tie order,12,Full table
+U107,How many sites outside the national overlap are necessary?,3,Full table
+U108,When the shortlist first allowed a solution in the same 96 partitions,4,Full table
+U109,Third-quarter subsidy records at sites chosen from first-quarter figures,4,Full table
+U110,Which restrictions preserve both volume and territorial representation?,8,Full table
+V1,Matching all designated communities to the municipal meal registers,2,Full table
+V2,What a name alone adds to the priority list,3,Full table
+V3,Successful lists before and after reserving reviews,6,Full table
+V4,Range of results as the first district changes,12,Full table
+V5,Communities on the 2022 Wuhan pilot list and in later official records,5,Full table
+V6,Candidate appearances and shortlist admissions for the five award entries,7,Full table
+V7,Feasible openings with and without the named site at the original budgets,6,Full table
+V8,Sole options under the three limited searches in the five municipal registers,6,Full table
+V9,Older residents whose only site never entered any of the three lists,8,Full table
+V10,"Residents whose sole option always missed review, as a share of two populations",8,Full table

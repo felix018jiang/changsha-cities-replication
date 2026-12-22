@@ -1,0 +1,66 @@
+rep,promise,menu,exact,changes,plans,losses,bound,proof,increment,lp,dual
+5,rural,nominated,True,3,36,148,3,No smaller set,0,1.39524131184,3
+6,rural,nominated,True,1,35,168,1,LP dual,0,0.0137279630064,0.0137279630064
+8,two,nominated,True,1,9,156,1,No smaller set,0,-1e-06,1
+8,rural,nominated,True,1,9,156,1,No smaller set,0,-1e-06,1
+11,rural,nominated,True,2,39,154,2,LP dual,0,1.32025590675,1.32025590675
+17,two,nominated,True,1,39,155,1,LP dual,0,0.349228816993,0.349228816993
+17,rural,nominated,True,2,39,155,2,No smaller set,0,0.834929095777,2
+22,two,nominated,True,5,40,156,5,LP dual,0,4.65929034618,4.65929034618
+22,rural,nominated,True,5,41,156,5,LP dual,0,4.65929034618,4.65929034618
+26,two,nominated,True,2,35,159,2,LP dual,0,1.27802134516,1.27802134516
+40,two,nominated,True,3,40,160,3,LP dual,0,2.86567983521,2.86567983521
+42,rural,nominated,True,4,37,159,4,LP dual,0,3.14898553721,3.14898553721
+47,two,nominated,True,3,39,148,3,LP dual,0,2.33505582792,2.33505582792
+63,two,nominated,True,2,38,154,2,LP dual,0,1.0135048458,1.0135048458
+63,rural,nominated,True,2,38,154,2,LP dual,0,1.5109858452,1.5109858452
+64,two,nominated,True,3,38,151,3,No smaller set,0,1.60755425331,3
+64,rural,nominated,True,4,42,151,4,No smaller set,0,2.2774449221,4
+66,two,nominated,True,1,37,143,1,LP dual,0,0.0467864746355,0.0467864746355
+66,rural,nominated,True,1,12,143,1,LP dual,0,0.0529101547784,0.0529101547784
+69,two,nominated,True,4,39,164,4,LP dual,0,3.13460965495,3.13460965495
+70,two,nominated,True,1,39,158,1,LP dual,0,0.0148537353338,0.0148537353338
+70,rural,nominated,True,1,38,158,1,No smaller set,0,-1e-06,1
+71,rural,nominated,True,2,37,157,2,LP dual,0,1.0190274084,1.0190274084
+73,rural,nominated,True,4,37,154,4,LP dual,0,3.29206118252,3.29206118252
+76,two,nominated,True,3,40,148,3,No smaller set,0,1.74141295338,3
+81,two,nominated,True,1,37,149,1,LP dual,0,0.477655781466,0.477655781466
+81,rural,nominated,True,1,38,149,1,LP dual,0,0.477655781466,0.477655781466
+84,two,nominated,True,1,39,147,1,LP dual,0,0.623543296033,0.623543296033
+86,two,nominated,True,3,39,161,3,LP dual,0,2.45789295758,2.45789295758
+89,two,nominated,True,3,36,154,3,No smaller set,0,1.90514365218,3
+89,rural,nominated,True,3,36,154,3,No smaller set,0,1.90514365218,3
+93,two,nominated,True,3,40,155,3,LP dual,0,2.4486086957,2.4486086957
+100,rural,nominated,True,5,37,153,5,LP dual,0,4.10361551966,4.10361551966
+106,two,nominated,True,1,41,163,1,No smaller set,0,-1e-06,1
+106,rural,nominated,True,1,42,163,1,LP dual,0,0.0769076174835,0.0769076174835
+107,two,nominated,True,1,38,144,1,LP dual,0,0.51405483132,0.51405483132
+111,rural,nominated,True,3,37,161,3,LP dual,0,2.39419811416,2.39419811416
+114,two,nominated,True,6,36,150,6,No smaller set,0,3.97419800716,6
+134,two,nominated,True,3,41,155,3,No smaller set,0,1.38565757216,3
+134,rural,nominated,True,3,38,155,3,No smaller set,0,1.38565757216,3
+135,two,nominated,True,2,41,155,2,LP dual,0,1.85444488618,1.85444488618
+135,rural,nominated,True,2,40,155,2,LP dual,0,1.85444488618,1.85444488618
+136,rural,nominated,True,2,38,149,2,LP dual,0,1.31641143669,1.31641143669
+137,two,nominated,True,1,39,151,1,LP dual,0,0.225820754091,0.225820754091
+137,rural,nominated,True,1,39,151,1,LP dual,0,0.225820754091,0.225820754091
+146,two,nominated,True,4,41,150,4,LP dual,0,3.15729308585,3.15729308585
+146,rural,nominated,True,4,39,150,4,LP dual,0,3.2523368033,3.2523368033
+149,two,nominated,True,8,36,160,8,No smaller set,0,4.62554055741,8
+150,rural,nominated,True,1,36,161,1,No smaller set,0,-1e-06,1
+157,two,nominated,True,4,42,151,4,LP dual,0,3.21728403768,3.21728403768
+157,rural,nominated,True,4,40,151,4,LP dual,0,3.21728403768,3.21728403768
+160,two,nominated,True,4,37,147,4,LP dual,0,3.15307880969,3.15307880969
+164,rural,nominated,True,1,37,149,1,LP dual,0,0.660787313487,0.660787313487
+165,two,nominated,True,11,38,163,11,LP dual,0,10.1179683086,10.1179683086
+169,two,nominated,True,1,38,169,1,LP dual,0,0.182492779085,0.182492779085
+169,rural,nominated,True,2,40,169,2,No smaller set,0,0.941600572436,2
+171,rural,nominated,True,1,37,154,1,No smaller set,0,-1e-06,1
+173,two,nominated,True,1,37,149,1,LP dual,0,0.178109215866,0.178109215866
+175,two,nominated,True,1,39,157,1,No smaller set,0,-1e-06,1
+186,two,nominated,True,1,40,156,1,LP dual,0,0.012526177623,0.012526177623
+186,rural,nominated,True,1,39,156,1,LP dual,0,0.10812948907,0.10812948907
+187,two,nominated,True,1,41,162,1,LP dual,0,0.0507404603581,0.0507404603581
+198,rural,nominated,True,2,39,159,2,No smaller set,0,0.934647688645,2
+200,two,nominated,True,2,37,148,2,LP dual,0,1.28728882538,1.28728882538
+200,rural,nominated,True,12,11,148,12,No smaller set,0,10.5218158413,12

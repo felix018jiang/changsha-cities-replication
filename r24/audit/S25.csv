@@ -1,0 +1,14 @@
+Draws,Search,"Both
+targets","Also keep
+counts","Reach
+shortfall","Too few
+sites","Total
+shortfall"
+Stratified,Grouped,30,0,200,0,0
+Stratified,Individual,160,50,124,7,19
+Stratified,Nominations,195,16,173,2,9
+Stratified,Open,200,173,0,0,27
+Pooled,Grouped,23,0,200,0,0
+Pooled,Individual,169,26,170,3,1
+Pooled,Nominations,198,160,22,10,8
+Pooled,Open,200,194,0,3,3

@@ -1,0 +1,2 @@
+city,province,md5,pbf_timestamp,source,rect_nodes,rect_segments,zero_length,arcs,rect_km,one_way,steps,weak_components,largest_pct
+Nanchang,jiangxi,8276bd43f4c642e2d53e523825ad9cc7,2026-12-16T21:21:18Z,https://download.geofabrik.de/asia/china/jiangxi-latest.osm.pbf,381586,421634,1,842372,24981.3560025,0,2017,845,94.1216396828

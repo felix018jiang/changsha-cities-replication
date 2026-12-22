@@ -1,0 +1,7 @@
+Admission,Original Z,Common Z,Common M
+Shared,24 / 6,14 / 1,14 / 0
+"One, fixed order",60 / 8,50 / 2,30 / 0
+"One, rescored",83 / 9,69 / 2,81 / 0
+Individual,142 / 35,145 / 13,87 / 0
+Squares + buffer,13 / 3,12 / 1,19 / 0
+Single square,92 / 12,76 / 3,73 / 0

@@ -1,0 +1,15 @@
+site,area,prior,complete,label,legal,similar,status,score_2,score_3,previous,later,score_year,proposal
+NC01,Bayuehu,True,True,False,False,False,False,88,92,7152,12664,89,10000
+NC02,Bayuehu,True,True,True,True,True,False,84,78,57,132,79.5,0
+NC03,Bayuehu,True,True,True,True,True,False,,,125,0,,0
+NC04,Liantang,True,True,True,True,True,False,,,19,0,,0
+NC05,Liantang,True,True,False,False,True,False,81,,6057,14,,0
+NC06,Liantang,True,False,False,False,False,True,92,95,197,287,93.5,20000
+NC07,Liantang,True,True,False,False,False,False,,,0,0,,0
+NC08,Yinsanjiao,True,True,False,False,False,False,81,77,1,299,77,0
+NC09,Yinhu,True,True,False,False,True,False,90,84,377,390,84,0
+NC10,Dongxin,True,True,False,False,True,False,89,89,47,166,85.75,10000
+NC11,Yinhu,True,True,False,False,True,False,93,86,308,343,88.25,10000
+NC12,Bayuehu,True,False,False,True,True,False,81,78,349,488,75,0
+NC13,Liantang,True,False,True,True,True,False,,,431,2,,0
+NC14,Liantang,False,False,False,False,False,False,75,69,0,609,74,0

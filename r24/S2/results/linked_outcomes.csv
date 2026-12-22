@@ -1,0 +1,21 @@
+scope,standard,menu,positive,initial,exposed,several,retained,lost
+July out,district_half,D,200,0,0,0,0,0
+July out,district_half,G,200,0,0,0,0,0
+July out,district_half,N,200,200,186,137,197,3
+July out,district_half,O,200,200,186,137,197,3
+July out,district_half,SD,200,0,0,0,0,0
+July out,rural_half,D,200,0,0,0,0,0
+July out,rural_half,G,200,0,0,0,0,0
+July out,rural_half,N,200,183,171,126,172,11
+July out,rural_half,O,200,186,173,128,173,13
+July out,rural_half,SD,200,0,0,0,0,0
+July out with address,district_half,D,200,0,0,0,0,0
+July out with address,district_half,G,200,0,0,0,0,0
+July out with address,district_half,N,200,200,163,100,197,3
+July out with address,district_half,O,200,200,163,100,197,3
+July out with address,district_half,SD,200,0,0,0,0,0
+July out with address,rural_half,D,200,0,0,0,0,0
+July out with address,rural_half,G,200,0,0,0,0,0
+July out with address,rural_half,N,200,183,152,92,172,11
+July out with address,rural_half,O,200,186,154,94,173,13
+July out with address,rural_half,SD,200,0,0,0,0,0

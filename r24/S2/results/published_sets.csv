@@ -1,0 +1,5 @@
+scope,n,k,percent,events,events_best,geographic_units,lists,full,volume,joint,required,volume_at_full,best_at_volume,required_ids,needed_from_plan
+Wuhan,16,9,80,45614,44773,5,11440,3474,696,483,1,44773,5,WH04,1
+Wuhan,16,9,90,45614,44773,5,11440,3474,109,79,4,44773,5,WH04 WH09 WH13 WH15,2
+Wuhan,16,9,95,45614,44773,5,11440,3474,16,16,7,44773,5,WH01 WH04 WH07 WH09 WH11 WH13 WH15,2
+Wuhan,16,9,100,45614,44773,5,11440,3474,1,1,9,44773,5,WH01 WH04 WH07 WH08 WH09 WH10 WH11 WH13 WH15,2

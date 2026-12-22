@@ -1,0 +1,17 @@
+series,promise,positive,menu,trials,feasible,robust
+pooled_matched,rural,False,addresses,2,2,2
+pooled_matched,rural,False,grouped,2,0,0
+pooled_matched,rural,False,nominated,2,2,1
+pooled_matched,rural,False,open,2,2,2
+pooled_matched,rural,True,addresses,198,5,2
+pooled_matched,rural,True,grouped,198,0,0
+pooled_matched,rural,True,nominated,198,35,14
+pooled_matched,rural,True,open,198,82,39
+pooled_matched,two,False,addresses,2,2,2
+pooled_matched,two,False,grouped,2,0,0
+pooled_matched,two,False,nominated,2,2,1
+pooled_matched,two,False,open,2,2,2
+pooled_matched,two,True,addresses,198,167,74
+pooled_matched,two,True,grouped,198,23,0
+pooled_matched,two,True,nominated,198,196,98
+pooled_matched,two,True,open,198,198,124

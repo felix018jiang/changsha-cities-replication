@@ -1,0 +1,16 @@
+scope,quarter,n,linked,townships,seen,all_units,seen_units
+linked,2025Q4,29,19,6,3,2012,1598
+linked,2026Q1,29,19,6,3,1144,789
+linked,2026Q2,39,22,8,5,2185,1325
+linked,2026Q3,35,23,10,7,,
+linked,All labels,47,26,10,7,,
+village,2025Q4,29,22,6,4,2012,1711
+village,2026Q1,29,21,6,4,1144,841
+village,2026Q2,39,25,8,6,2185,1475
+village,2026Q3,35,23,10,7,,
+village,All labels,47,29,10,7,,
+all partial,2025Q4,29,23,6,4,2012,1783
+all partial,2026Q1,29,22,6,4,1144,884
+all partial,2026Q2,39,26,8,6,2185,1545
+all partial,2026Q3,35,24,10,7,,
+all partial,All labels,47,30,10,7,,

@@ -1,0 +1,7 @@
+series,scope,pairs,grouped,addresses,nominated,open,only_address,only_group,both,neither
+720,all,200,24,155,194,200,131,0,24,45
+720,higher_total_lower_minimum,143,12,98,138,143,86,0,12,45
+filled,all,200,30,160,195,200,131,1,29,39
+filled,higher_total_lower_minimum,136,15,96,132,136,82,1,14,39
+pooled,all,200,23,165,198,200,143,1,22,34
+pooled,higher_total_lower_minimum,96,8,81,95,96,73,0,8,15

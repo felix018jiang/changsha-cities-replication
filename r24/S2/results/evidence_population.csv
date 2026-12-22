@@ -1,0 +1,6 @@
+city,event,code,volume,specific,usable,walk,direct
+Wuhan,Approved,WH04,9326,,True,66.9860666096,156.847364768
+Wuhan,Approved,WH07,3551,,True,165.699803263,292.277449138
+Wuhan,Approved,WH10,1712,,True,78.9815217555,258.183301281
+Wuhan,Approved,WH13,7942,,True,564.869236529,1173.38723707
+Wuhan,Approved,WH15,6163,,True,242.667082608,608.958941728

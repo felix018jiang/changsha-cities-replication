@@ -1,0 +1,17 @@
+{
+  "asset": "Replication_Package.zip",
+  "sha256": "a66c3192abd815b55cfc86ddcfe7ed0cdb722f6aef8b29ee3d3748648c052aa9",
+  "bytes": 65780074,
+  "entries": 2146,
+  "file_types": {
+    "md": 1,
+    "txt": 7,
+    "py": 187,
+    "csv": 1398,
+    "json": 188,
+    "npz": 365
+  },
+  "tag": "v3.0.0",
+  "release": "https://github.com/felix018jiang/changsha-cities-replication/releases/tag/v3.0.0",
+  "data_scope": "INSTITUTION_ONLY"
+}

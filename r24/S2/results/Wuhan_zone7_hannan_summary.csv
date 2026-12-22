@@ -1,0 +1,5 @@
+spec,menu,positive,offered,success,mandatory,optional,impossible,baseline,excluded,competing
+zone7,D,194,100,0,0,0,0,0,0,0
+zone7,G,194,100,0,0,0,0,0,0,0
+zone7,N,194,100,25,3,7,15,13,0,2
+zone7,O,194,100,53,3,20,30,29,0,1

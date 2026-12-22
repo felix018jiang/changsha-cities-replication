@@ -1,0 +1,17 @@
+group,record,linked,specific_address,status,reason,in_district,located,urban
+Wuhan zone,WH01,False,False,no link,"No same-street, same-community and same-class name.",,,
+Wuhan zone,WH02,False,False,no link,"No same-street, same-community and same-class name.",,,
+Wuhan zone,WH03,False,False,no link,"No same-street, same-community and same-class name.",,,
+Wuhan zone,WH04,True,False,"street, name and class","Street in name, community and facility class agree. All five have the same subdistrict code.",True,True,True
+Wuhan zone,WH05,False,False,no link,"No same-street, same-community and same-class name.",,,
+Wuhan zone,WH06,False,False,no link,"No same-street, same-community and same-class name.",,,
+Wuhan zone,WH07,True,False,"street, name and class","Street in name, community and facility class agree. All five have the same subdistrict code.",True,True,True
+Wuhan zone,WH08,False,False,no link,"No same-street, same-community and same-class name.",,,
+Wuhan zone,WH09,False,False,no link,The name indicates a meal point and the recorded class is canteen. No matching name in either class.,,,
+Wuhan zone,WH10,True,False,"street, name and class","Street in name, community and facility class agree. All five have the same subdistrict code.",True,True,True
+Wuhan zone,WH11,False,False,other class in community,The community also contains a canteen. Assign it only to the canteen row.,,,
+Wuhan zone,WH12,False,False,no link,"No same-street, same-community and same-class name.",,,
+Wuhan zone,WH13,True,False,"street, name and class","Street in name, community and facility class agree. All five have the same subdistrict code.",True,True,True
+Wuhan zone,WH14,False,False,no link,"No same-street, same-community and same-class name.",,,
+Wuhan zone,WH15,True,False,"street, name and class","Street in name, community and facility class agree. All five have the same subdistrict code.",True,True,True
+Wuhan zone,WH16,False,False,no link,"No same-street, same-community and same-class name.",,,

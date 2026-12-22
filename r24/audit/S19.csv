@@ -1,0 +1,4 @@
+Comparison,Pairs,A only,B only,Both,Neither,Net cost
+Stratified,120,90,1,12,17,66
+"Stratified, filled",114,84,1,12,17,66
+Pooled,25,20,0,4,1,31

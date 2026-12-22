@@ -1,0 +1,9 @@
+Scores,Partitions,Sites,People,Rural %,Town %,Centre %
+Straight line,First 100,437,"33,705",55.82,31.86,0.55
+Straight line,Last 100,446,"35,311",56.55,32.92,0.68
+Straight line,First 50 eligible,437,"33,705",55.82,31.86,0.55
+Straight line,All 200,428,"32,855",55.47,30.78,0.53
+Network,First 100,367,"21,959",38.62,19.09,0.44
+Network,Last 100,370,"22,257",39.12,19.43,0.44
+Network,First 50 eligible,367,"21,959",38.62,19.09,0.44
+Network,All 200,362,"21,468",38.08,18.44,0.44

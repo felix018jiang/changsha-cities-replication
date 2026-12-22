@@ -1,23 +1,18 @@
 # Version history
 
-## v2.1.0 — 24 November 2026
+## [v3.0.0](https://github.com/felix018jiang/changsha-cities-replication/releases/tag/v3.0.0) · 22 December 2026
 
-Aligned with `Changsha_Cities_Full_Manuscript_中文完整稿.docx`.
+R24 changes the geographical scope, candidate sets, outcome definitions and file layout. Version 2 results should be reproduced using the corresponding tag.
 
-- Added Figures 4C–E and S2C–D, the geographic generator, manuscript PNGs and vector PDFs.
-- Added offline reproduction of the 16 circles and the pooled row, the Lituo route example, and the cross-boundary venue count.
-- Published Table S2 with stable site IDs and Tables S4–S5 with the manuscript’s selected exclusion and walking-speed scenarios.
-- Recorded the DOCX and its embedded artwork by SHA-256. Documented the rounding difference in the abstract’s residual activity-gap percentage.
+- Compare recruitment rules in 400 Changsha living circles and test a separate community care station pool.
+- Add municipal recruitment, alternative settlement denominators, single refusals, revised invitations and network scoring.
+- Enumerate provider lists from published facility tables in Nanchang County and Wuhan. Restrict the operating evidence to **INSTITUTION_ONLY**.
+- Provide an offline repository check, two table collections, a data dictionary, a source register, ten figures and a separate full numerical archive.
 
-[Versioned release](https://github.com/felix018jiang/changsha-cities-replication/releases/tag/v2.1.0) · [Reproducibility notes](REPRODUCIBILITY.md)
+## [v2.1.0](https://github.com/felix018jiang/changsha-cities-replication/releases/tag/v2.1.0) · 24 November 2026
 
-## v2.0.0 — 17 November 2026
+The earlier Chinese-language study added geographic comparisons, figure checks and a rounding note. [Source tree](https://github.com/felix018jiang/changsha-cities-replication/tree/v2.1.0) · [Original change log](https://github.com/felix018jiang/changsha-cities-replication/blob/v2.1.0/CHANGELOG.md)
 
-Initial public release aligned with `Changsha_Cities_Expanded_Full_Manuscript_v2.docx`.
+## [v2.0.0](https://github.com/felix018jiang/changsha-cities-replication/releases/tag/v2.0.0) · 17 November 2026
 
-- Round-19 site/circle results and frozen-distance inputs, for both existing-service registries.
-- Operator-directory subset, all 199 meal-site exclusions and three walking speeds.
-- Ten-site daytime-activity allocations with circle-breadth requirements and circle-specific floors.
-- Main and supplemental research figures; source provenance, access channels and component licenses.
-- Offline replication with independent optimization checks and comparison against archived results.
-- Raw registry/operator address compilations omitted; numerical matrices and stable site IDs retained.
+First release of the earlier Changsha analysis, including the original site selection, coverage guarantees and sensitivity checks. [Source tree](https://github.com/felix018jiang/changsha-cities-replication/tree/v2.0.0)

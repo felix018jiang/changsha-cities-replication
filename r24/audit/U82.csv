@@ -1,0 +1,6 @@
+Change,Names,Gain,Loss,Both,Neither,Net reach
+"One lead, same order",18,22,5,10,99,"1,092"
+Recalculate order,20,23,11,21,81,"1,390"
+Both changes,27,35,6,9,86,"2,553"
+Individual after lead,24,52,0,44,40,"1,714"
+Remove grid buffer,30,48,2,5,81,"2,871"

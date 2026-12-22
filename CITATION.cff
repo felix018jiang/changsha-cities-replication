@@ -1,17 +1,20 @@
 cff-version: 1.2.0
-message: "Please cite this versioned replication package together with the source datasets and the associated manuscript when published."
-title: "Walking access to meals and daytime activities for older residents in Changsha: replication data and code"
+message: "Please cite this release and the underlying data providers when reusing the data or code."
+title: "Recruiting neighbourhood meal providers for older people in five Chinese municipalities (R24)"
 type: software
-version: 2.1.0
-date-released: 2026-11-24
-url: "https://github.com/felix018jiang/changsha-cities-replication"
-repository-code: "https://github.com/felix018jiang/changsha-cities-replication"
+version: "3.0.0"
+date-released: 2026-12-22
 authors:
   - name: "Changsha Cities replication contributors"
-abstract: "Frozen-distance replication for service siting, meal access gaps, straight-line and walking-network activity access, and circle-level coverage guarantees in 16 Changsha living circles."
+repository-code: "https://github.com/felix018jiang/changsha-cities-replication"
+url: "https://github.com/felix018jiang/changsha-cities-replication/releases/tag/v3.0.0"
+abstract: "Replication code and data for walking access, provider shortlisting, district commitments, single-provider refusals and public institution-level operating comparisons."
 keywords:
-  - older adults
+  - neighbourhood services
+  - older people
   - walking accessibility
-  - maximal coverage
   - facility location
+  - territorial equity
   - Changsha
+  - Wuhan
+  - Nanchang

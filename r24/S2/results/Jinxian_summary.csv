@@ -1,0 +1,13 @@
+method,added,initial,n
+Walk,1,20,200
+Walk,2,179,200
+Walk,3,185,200
+Walk,4,185,200
+Walk,all,186,200
+Direct,1,4,200
+Direct,2,112,200
+Direct,3,178,200
+Direct,4,185,200
+Direct,all,186,200
+Flexible,any,186,200
+Flexible after one county loss,any,142,200

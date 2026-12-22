@@ -1,0 +1,4 @@
+city,province,md5,pbf_timestamp,source,rect_nodes,rect_segments,zero_length,arcs,rect_km,one_way,steps,weak_components,largest_pct
+Changsha,hunan,4ccc23767497deb107688abfa52f1201,2026-12-16T21:21:18Z,https://download.geofabrik.de/asia/china/hunan-latest.osm.pbf,626349,667415,2,1334654,32079.421459,0,712,920,94.8958168689
+Zhuzhou,hunan,4ccc23767497deb107688abfa52f1201,2026-12-16T21:21:18Z,https://download.geofabrik.de/asia/china/hunan-latest.osm.pbf,276507,284530,0,569038,12989.0467534,0,9,391,74.3283171855
+Xiangtan,hunan,4ccc23767497deb107688abfa52f1201,2026-12-16T21:21:18Z,https://download.geofabrik.de/asia/china/hunan-latest.osm.pbf,231317,240753,0,481398,11973.2470117,0,147,377,89.198805103

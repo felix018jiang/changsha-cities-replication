@@ -1,0 +1,17 @@
+id,row,street,kind,approved_visits,positive,score,unit_rate,fraction,proposed_amount,construction_row,construction_record,new_grant,unchanged_class
+WH01,1,Shamao,Canteen,3080,True,93,2,1,6160,1,proposed construction grant,30000,True
+WH02,2,Shamao,Meal point,0,False,85,2,0.95,0,2,no record covering six months,,True
+WH03,3,Shamao,Meal point,31,True,93,2,1,62,3,no record covering six months,,True
+WH04,4,Dongjing Subdistrict (Wuhan),Canteen,9326,True,78,2,0.9,16786.8,4,already paid,,True
+WH05,5,Dongjing Subdistrict (Wuhan),Meal point,0,False,85,2,0.95,0,5,no record covering six months,,True
+WH06,6,Dongjing Subdistrict (Wuhan),Meal point,0,False,85,2,0.95,0,6,no record covering six months,,True
+WH07,7,Junshan,Canteen,3551,True,93,2,1,7102,7,already paid,,True
+WH08,8,Junshan,Meal point,1270,True,87,2,0.95,2413,8,proposed construction grant,10000,True
+WH09,9,Junshan,Canteen,8304,True,96,2,1,16608,9,proposed construction grant,10000,True
+WH10,10,Junshan,Canteen,1712,True,95,2,1,3424,,outside construction table,,
+WH11,11,Zhuankou,Meal point,3425,True,92,2,1,6850,10,proposed construction grant,10000,True
+WH12,12,Zhuankou,Meal point,0,False,0,2,0,0,11,no record covering six months,,True
+WH13,13,Zhuankou,Canteen,7942,True,95,2,1,15884,,outside construction table,,
+WH14,14,Zhuanyang,Meal point,467,True,81,2,0.95,887.3,12,proposed construction grant,10000,True
+WH15,15,Zhuanyang,Canteen,6163,True,84,2,0.95,11709.7,,outside construction table,,
+WH16,16,Zhuanyang,Meal point,343,True,81,2,0.95,651.7,13,no record covering six months,,True

@@ -1,0 +1,5 @@
+scope,percent,combinations,losses,joint,common
+Wuhan,80,11440,16,483,1
+Wuhan,90,11440,16,79,4
+Wuhan,95,11440,16,16,7
+Wuhan,100,11440,16,1,9

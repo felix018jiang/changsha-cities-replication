@@ -1,0 +1,11 @@
+City,Measure,Base,Total,Both,Median,Rural
+Changsha,Walk,200,195,0,7.0,0 / 3
+,Direct,200,200,184,0.0,0 / 3
+Zhuzhou,Walk,1,0,0,3.0,–
+,Direct,1,1,0,2.0,–
+Xiangtan,Walk,0,–,–,–,–
+,Direct,0,–,–,–,–
+Wuhan,Walk,100,100,0,3.0,0 / 96
+,Direct,100,100,0,1.0,0 / 96
+Nanchang,Walk,200,200,0,3.0,0 / 186
+,Direct,200,200,0,2.0,0 / 186

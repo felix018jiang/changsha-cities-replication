@@ -1,0 +1,68 @@
+group,record,linked,specific_address,status,reason,in_district,located,urban
+April roster,NC01,True,True,estate and building,The residential complex and building number agree.,True,True,True
+April roster,NC02,True,False,community,Only the county release has the street number.,True,True,True
+April roster,NC03,True,True,estate and building,A named estate and building agree. The operator label differs.,True,True,True
+April roster,NC04,True,True,estate and building,A commercial complex and building agree.,True,True,True
+April roster,NC05,True,False,community,Different address descriptions. Building number alone is insufficient.,True,True,True
+April roster,NC06,True,False,different numbers,"Same road, conflicting numbers.",True,True,True
+April roster,NC07,True,False,community,Block and unit agree. Estate and road use different descriptions.,True,True,True
+April roster,NC08,False,False,no link,No corresponding area and community name in the retrieved directory.,,,
+April roster,NC09,True,True,street number,Management area and street number agree. Community given in the directory.,True,True,True
+April roster,NC10,False,False,no link,No corresponding area and community name in the retrieved directory.,,,
+April roster,NC11,False,False,no link,No corresponding area and community name in the retrieved directory.,,,
+April roster,NC12,False,False,no link,No corresponding area and community name in the retrieved directory.,,,
+April roster,NC13,True,True,street and building,Street and building agree. Only the county release lists the additional street number.,True,True,True
+April roster,NC14,False,False,no link,No corresponding area and community name in the retrieved directory.,,,
+Other urban,NC15,True,False,community,Not on the April roster. No address compared.,True,True,True
+Other urban,NC16,False,False,no link,No corresponding area and community name in the retrieved directory.,,,
+Other urban,NC17,False,False,no link,No corresponding area and community name in the retrieved directory.,,,
+Other urban,NC18,False,False,no link,No corresponding area and community name in the retrieved directory.,,,
+Other urban,NC19,True,False,community,Not on the April roster. No address compared.,True,True,True
+Other urban,NC20,False,False,no link,No corresponding area and community name in the retrieved directory.,,,
+Rural releases,RN08,False,False,no link,No township and label link.,,,
+Rural releases,RN12,False,False,no link,No township and label link.,,,
+Rural releases,RN10,False,False,no link,No township and label link.,,,
+Rural releases,RN18,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN19,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN17,False,False,other sublocation,Distinct named settlements in the same village.,,,
+Rural releases,RN20,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN21,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN15,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN13,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN14,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN28,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN24,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN27,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN26,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN25,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN32,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN31,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN23,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN29,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN16,False,False,no link,No township and label link.,,,
+Rural releases,RN30,False,False,no link,No township and label link.,,,
+Rural releases,RN01,True,False,township and label,Township and normalised site label agree.,True,False,False
+Rural releases,RN40,False,False,village only,A named sublocation shares the village. The broader label is unresolved.,,,
+Rural releases,RN42,False,False,village only,A named sublocation shares the village. The broader label is unresolved.,,,
+Rural releases,RN41,False,False,village only,A named sublocation shares the village. The broader label is unresolved.,,,
+Rural releases,RN02,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN03,True,False,township and label,Township and normalised site label agree.,True,True,True
+Rural releases,RN34,False,False,no link,No township and label link.,,,
+Rural releases,RN36,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN35,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN37,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN38,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN47,False,False,no link,No township and label link.,,,
+Rural releases,RN44,False,False,no link,No township and label link.,,,
+Rural releases,RN39,False,False,no link,No township and label link.,,,
+Rural releases,RN46,False,False,no link,No township and label link.,,,
+Rural releases,RN07,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN22,False,False,no link,No township and label link.,,,
+Rural releases,RN11,False,False,no link,No township and label link.,,,
+Rural releases,RN33,False,False,no link,No township and label link.,,,
+Rural releases,RN09,False,False,no link,No township and label link.,,,
+Rural releases,RN43,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN45,False,False,no link,No township and label link.,,,
+Rural releases,RN04,True,False,township and label,Township and normalised site label agree.,True,True,False
+Rural releases,RN05,False,False,no link,No township and label link.,,,
+Rural releases,RN06,False,False,no link,No township and label link.,,,

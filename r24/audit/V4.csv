@@ -1,0 +1,13 @@
+City,Minimum,Method,Met,Net gain,Switches,Cases
+Changsha,Districts,Reallocate,200,0,0,0
+Changsha,Districts,Retain,200,0,0,0
+Changsha,Plus rural,Reallocate,0,0,0,0
+Changsha,Plus rural,Retain,0,0,0,0
+Changsha,Common,Reallocate,169–171,+2 to +3,9,2
+Changsha,Common,Retain,166–168,0,0,0
+Wuhan,Districts,Reallocate,100,0,0,0
+Wuhan,Districts,Retain,100,0,0,0
+Wuhan,Plus rural,Reallocate,35–39,−2 to +3,8,4
+Wuhan,Plus rural,Retain,35–39,0 to +1,0,0
+Wuhan,Common,Reallocate,0,0,0,0
+Wuhan,Common,Retain,0,0,0,0

@@ -1,0 +1,1601 @@
+rep,menu,promise,positive,conflict,rate,target,n_list,feasible,robust,state,indispensable,indispensable_ids
+1,grouped,two,False,False,0,16822.5922041,146,False,False,initial failure,,
+1,grouped,rural,False,False,0,16822.5922041,146,False,False,initial failure,,
+1,addresses,two,False,False,0,16822.5922041,146,True,True,robust,0,
+1,addresses,rural,False,False,0,16822.5922041,146,True,True,robust,0,
+1,nominated,two,False,False,0,16822.5922041,146,True,False,fragile,2,449 542
+1,nominated,rural,False,False,0,16822.5922041,146,True,False,fragile,2,449 542
+1,open,two,False,False,0,16822.5922041,284,True,True,robust,0,
+1,open,rural,False,False,0,16822.5922041,284,True,True,robust,0,
+2,grouped,two,True,False,2.13131177009,15055.5725542,149,False,False,initial failure,,
+2,grouped,rural,True,False,2.13131177009,15055.5725542,149,False,False,initial failure,,
+2,addresses,two,True,False,2.13131177009,15055.5725542,149,True,False,fragile,1,314
+2,addresses,rural,True,False,2.13131177009,15055.5725542,149,False,False,initial failure,,
+2,nominated,two,True,False,2.13131177009,15055.5725542,149,True,False,fragile,1,314
+2,nominated,rural,True,False,2.13131177009,15055.5725542,149,False,False,initial failure,,
+2,open,two,True,False,2.13131177009,15055.5725542,284,True,False,fragile,1,314
+2,open,rural,True,False,2.13131177009,15055.5725542,284,True,False,fragile,29,15 20 58 66 71 98 103 104 133 138 141 148 184 308 313 314 319 344 346 404 417 419 429 459 460 461 519 554 558
+3,grouped,two,False,False,0,18206.8734957,160,False,False,initial failure,,
+3,grouped,rural,False,False,0,18206.8734957,160,False,False,initial failure,,
+3,addresses,two,False,False,0,18206.8734957,160,True,False,fragile,2,453 542
+3,addresses,rural,False,False,0,18206.8734957,160,True,False,fragile,2,453 542
+3,nominated,two,False,False,0,18206.8734957,160,True,False,fragile,3,148 453 542
+3,nominated,rural,False,False,0,18206.8734957,160,True,False,fragile,3,148 453 542
+3,open,two,False,False,0,18206.8734957,284,True,False,fragile,2,453 542
+3,open,rural,False,False,0,18206.8734957,284,True,False,fragile,2,453 542
+4,grouped,two,True,True,1.35605910287,17474.9313529,152,False,False,initial failure,,
+4,grouped,rural,True,True,1.35605910287,17474.9313529,152,False,False,initial failure,,
+4,addresses,two,True,True,1.35605910287,17474.9313529,152,False,False,initial failure,,
+4,addresses,rural,True,True,1.35605910287,17474.9313529,152,False,False,initial failure,,
+4,nominated,two,True,True,1.35605910287,17474.9313529,152,True,False,fragile,18,20 88 98 103 133 138 148 219 308 323 417 419 435 437 449 453 461 509
+4,nominated,rural,True,True,1.35605910287,17474.9313529,152,False,False,initial failure,,
+4,open,two,True,True,1.35605910287,17474.9313529,284,True,False,fragile,3,219 449 453
+4,open,rural,True,True,1.35605910287,17474.9313529,284,True,False,fragile,23,20 88 98 103 133 138 141 148 184 218 219 273 308 323 389 417 419 435 437 449 453 461 554
+5,grouped,two,True,True,1.31863896408,17409.7514671,148,False,False,initial failure,,
+5,grouped,rural,True,True,1.31863896408,17409.7514671,148,False,False,initial failure,,
+5,addresses,two,True,True,1.31863896408,17409.7514671,148,True,False,fragile,1,219
+5,addresses,rural,True,True,1.31863896408,17409.7514671,148,False,False,initial failure,,
+5,nominated,two,True,True,1.31863896408,17409.7514671,148,True,True,robust,0,
+5,nominated,rural,True,True,1.31863896408,17409.7514671,148,True,False,fragile,10,55 141 184 328 404 410 449 482 542 554
+5,open,two,True,True,1.31863896408,17409.7514671,284,True,True,robust,0,
+5,open,rural,True,True,1.31863896408,17409.7514671,284,True,True,robust,0,
+6,grouped,two,True,False,1.41205991093,15214.6157251,168,True,False,fragile,1,314
+6,grouped,rural,True,False,1.41205991093,15214.6157251,168,False,False,initial failure,,
+6,addresses,two,True,False,1.41205991093,15214.6157251,168,True,True,robust,0,
+6,addresses,rural,True,False,1.41205991093,15214.6157251,168,False,False,initial failure,,
+6,nominated,two,True,False,1.41205991093,15214.6157251,168,True,True,robust,0,
+6,nominated,rural,True,False,1.41205991093,15214.6157251,168,True,False,fragile,1,66
+6,open,two,True,False,1.41205991093,15214.6157251,284,True,True,robust,0,
+6,open,rural,True,False,1.41205991093,15214.6157251,284,True,True,robust,0,
+7,grouped,two,True,True,0.744583725919,15418.8987699,150,False,False,initial failure,,
+7,grouped,rural,True,True,0.744583725919,15418.8987699,150,False,False,initial failure,,
+7,addresses,two,True,True,0.744583725919,15418.8987699,150,False,False,initial failure,,
+7,addresses,rural,True,True,0.744583725919,15418.8987699,150,False,False,initial failure,,
+7,nominated,two,True,True,0.744583725919,15418.8987699,150,True,False,fragile,1,360
+7,nominated,rural,True,True,0.744583725919,15418.8987699,150,True,False,fragile,1,360
+7,open,two,True,True,0.744583725919,15418.8987699,284,True,False,fragile,1,360
+7,open,rural,True,True,0.744583725919,15418.8987699,284,True,False,fragile,1,360
+8,grouped,two,True,True,0.0139145088926,16666.6254573,156,True,False,fragile,8,20 124 317 319 435 453 460 542
+8,grouped,rural,True,True,0.0139145088926,16666.6254573,156,True,False,fragile,8,20 124 317 319 435 453 460 542
+8,addresses,two,True,True,0.0139145088926,16666.6254573,156,True,False,fragile,1,544
+8,addresses,rural,True,True,0.0139145088926,16666.6254573,156,True,False,fragile,1,544
+8,nominated,two,True,True,0.0139145088926,16666.6254573,156,True,False,fragile,2,453 542
+8,nominated,rural,True,True,0.0139145088926,16666.6254573,156,True,False,fragile,2,453 542
+8,open,two,True,True,0.0139145088926,16666.6254573,284,True,True,robust,0,
+8,open,rural,True,True,0.0139145088926,16666.6254573,284,True,True,robust,0,
+9,grouped,two,True,False,0.62316678607,14408.3457959,157,True,False,fragile,7,98 133 214 435 447 449 542
+9,grouped,rural,True,False,0.62316678607,14408.3457959,157,False,False,initial failure,,
+9,addresses,two,True,False,0.62316678607,14408.3457959,157,True,False,fragile,1,447
+9,addresses,rural,True,False,0.62316678607,14408.3457959,157,False,False,initial failure,,
+9,nominated,two,True,False,0.62316678607,14408.3457959,157,True,False,fragile,1,447
+9,nominated,rural,True,False,0.62316678607,14408.3457959,157,True,False,fragile,1,447
+9,open,two,True,False,0.62316678607,14408.3457959,284,True,False,fragile,1,447
+9,open,rural,True,False,0.62316678607,14408.3457959,284,True,False,fragile,1,447
+10,grouped,two,True,True,0.440641233834,19013.1992419,158,False,False,initial failure,,
+10,grouped,rural,True,True,0.440641233834,19013.1992419,158,False,False,initial failure,,
+10,addresses,two,True,True,0.440641233834,19013.1992419,158,True,False,fragile,3,449 453 544
+10,addresses,rural,True,True,0.440641233834,19013.1992419,158,False,False,initial failure,,
+10,nominated,two,True,True,0.440641233834,19013.1992419,158,True,False,fragile,8,133 148 214 344 449 453 460 468
+10,nominated,rural,True,True,0.440641233834,19013.1992419,158,True,False,fragile,8,133 148 214 344 449 453 460 468
+10,open,two,True,True,0.440641233834,19013.1992419,284,True,False,fragile,2,449 453
+10,open,rural,True,True,0.440641233834,19013.1992419,284,True,False,fragile,2,449 453
+11,grouped,two,True,True,1.08991808511,15738.3642336,154,True,False,fragile,2,317 437
+11,grouped,rural,True,True,1.08991808511,15738.3642336,154,False,False,initial failure,,
+11,addresses,two,True,True,1.08991808511,15738.3642336,154,True,True,robust,0,
+11,addresses,rural,True,True,1.08991808511,15738.3642336,154,False,False,initial failure,,
+11,nominated,two,True,True,1.08991808511,15738.3642336,154,True,True,robust,0,
+11,nominated,rural,True,True,1.08991808511,15738.3642336,154,True,False,fragile,8,15 66 218 328 389 482 532 554
+11,open,two,True,True,1.08991808511,15738.3642336,284,True,True,robust,0,
+11,open,rural,True,True,1.08991808511,15738.3642336,284,True,True,robust,0,
+12,grouped,two,True,False,2.6465561844,17306.7941841,159,False,False,initial failure,,
+12,grouped,rural,True,False,2.6465561844,17306.7941841,159,False,False,initial failure,,
+12,addresses,two,True,False,2.6465561844,17306.7941841,159,True,False,fragile,1,314
+12,addresses,rural,True,False,2.6465561844,17306.7941841,159,False,False,initial failure,,
+12,nominated,two,True,False,2.6465561844,17306.7941841,159,True,False,fragile,3,314 449 453
+12,nominated,rural,True,False,2.6465561844,17306.7941841,159,False,False,initial failure,,
+12,open,two,True,False,2.6465561844,17306.7941841,284,True,False,fragile,1,314
+12,open,rural,True,False,2.6465561844,17306.7941841,284,False,False,initial failure,,
+13,grouped,two,True,True,0.409152288652,15428.1033587,156,False,False,initial failure,,
+13,grouped,rural,True,True,0.409152288652,15428.1033587,156,False,False,initial failure,,
+13,addresses,two,True,True,0.409152288652,15428.1033587,156,True,True,robust,0,
+13,addresses,rural,True,True,0.409152288652,15428.1033587,156,True,False,fragile,2,141 218
+13,nominated,two,True,True,0.409152288652,15428.1033587,156,True,True,robust,0,
+13,nominated,rural,True,True,0.409152288652,15428.1033587,156,True,True,robust,0,
+13,open,two,True,True,0.409152288652,15428.1033587,284,True,True,robust,0,
+13,open,rural,True,True,0.409152288652,15428.1033587,284,True,True,robust,0,
+14,grouped,two,True,True,0.855552350578,14200.2720046,161,True,False,fragile,4,73 148 344 460
+14,grouped,rural,True,True,0.855552350578,14200.2720046,161,False,False,initial failure,,
+14,addresses,two,True,True,0.855552350578,14200.2720046,161,True,True,robust,0,
+14,addresses,rural,True,True,0.855552350578,14200.2720046,161,False,False,initial failure,,
+14,nominated,two,True,True,0.855552350578,14200.2720046,161,True,True,robust,0,
+14,nominated,rural,True,True,0.855552350578,14200.2720046,161,True,True,robust,0,
+14,open,two,True,True,0.855552350578,14200.2720046,284,True,True,robust,0,
+14,open,rural,True,True,0.855552350578,14200.2720046,284,True,True,robust,0,
+15,grouped,two,False,False,0,13872.5693155,153,True,False,fragile,35,20 58 96 97 98 102 109 136 138 153 158 174 179 253 266 273 308 319 342 371 372 384 403 417 420 429 435 457 460 464 487 490 509 541 554
+15,grouped,rural,False,False,0,13872.5693155,153,True,False,fragile,35,20 58 96 97 98 102 109 136 138 153 158 174 179 253 266 273 308 319 342 371 372 384 403 417 420 429 435 457 460 464 487 490 509 541 554
+15,addresses,two,False,False,0,13872.5693155,153,True,True,robust,0,
+15,addresses,rural,False,False,0,13872.5693155,153,True,True,robust,0,
+15,nominated,two,False,False,0,13872.5693155,153,True,True,robust,0,
+15,nominated,rural,False,False,0,13872.5693155,153,True,True,robust,0,
+15,open,two,False,False,0,13872.5693155,284,True,True,robust,0,
+15,open,rural,False,False,0,13872.5693155,284,True,True,robust,0,
+16,grouped,two,True,False,1.88935251896,16151.8878646,150,False,False,initial failure,,
+16,grouped,rural,True,False,1.88935251896,16151.8878646,150,False,False,initial failure,,
+16,addresses,two,True,False,1.88935251896,16151.8878646,150,True,False,fragile,1,314
+16,addresses,rural,True,False,1.88935251896,16151.8878646,150,False,False,initial failure,,
+16,nominated,two,True,False,1.88935251896,16151.8878646,150,True,True,robust,0,
+16,nominated,rural,True,False,1.88935251896,16151.8878646,150,False,False,initial failure,,
+16,open,two,True,False,1.88935251896,16151.8878646,284,True,True,robust,0,
+16,open,rural,True,False,1.88935251896,16151.8878646,284,True,False,fragile,11,66 98 133 148 184 314 404 453 459 460 542
+17,grouped,two,True,True,1.07741351886,15384.0454734,155,True,False,fragile,10,20 71 88 314 317 321 344 435 437 453
+17,grouped,rural,True,True,1.07741351886,15384.0454734,155,False,False,initial failure,,
+17,addresses,two,True,True,1.07741351886,15384.0454734,155,True,False,fragile,1,314
+17,addresses,rural,True,True,1.07741351886,15384.0454734,155,False,False,initial failure,,
+17,nominated,two,True,True,1.07741351886,15384.0454734,155,True,False,fragile,1,453
+17,nominated,rural,True,True,1.07741351886,15384.0454734,155,True,False,fragile,3,66 141 453
+17,open,two,True,True,1.07741351886,15384.0454734,284,True,True,robust,0,
+17,open,rural,True,True,1.07741351886,15384.0454734,284,True,True,robust,0,
+18,grouped,two,True,True,0.730011104289,17910.8419683,161,False,False,initial failure,,
+18,grouped,rural,True,True,0.730011104289,17910.8419683,161,False,False,initial failure,,
+18,addresses,two,True,True,0.730011104289,17910.8419683,161,False,False,initial failure,,
+18,addresses,rural,True,True,0.730011104289,17910.8419683,161,False,False,initial failure,,
+18,nominated,two,True,True,0.730011104289,17910.8419683,161,True,False,fragile,4,360 449 453 460
+18,nominated,rural,True,True,0.730011104289,17910.8419683,161,True,False,fragile,4,360 449 453 460
+18,open,two,True,True,0.730011104289,17910.8419683,284,True,False,fragile,4,360 449 453 460
+18,open,rural,True,True,0.730011104289,17910.8419683,284,True,False,fragile,4,360 449 453 460
+19,grouped,two,True,True,0.0140952260059,17241.1241567,157,False,False,initial failure,,
+19,grouped,rural,True,True,0.0140952260059,17241.1241567,157,False,False,initial failure,,
+19,addresses,two,True,True,0.0140952260059,17241.1241567,157,True,False,fragile,1,1
+19,addresses,rural,True,True,0.0140952260059,17241.1241567,157,True,False,fragile,1,1
+19,nominated,two,True,True,0.0140952260059,17241.1241567,157,True,True,robust,0,
+19,nominated,rural,True,True,0.0140952260059,17241.1241567,157,True,True,robust,0,
+19,open,two,True,True,0.0140952260059,17241.1241567,284,True,True,robust,0,
+19,open,rural,True,True,0.0140952260059,17241.1241567,284,True,True,robust,0,
+20,grouped,two,False,False,0,14937.8293012,139,False,False,initial failure,,
+20,grouped,rural,False,False,0,14937.8293012,139,False,False,initial failure,,
+20,addresses,two,False,False,0,14937.8293012,139,True,True,robust,0,
+20,addresses,rural,False,False,0,14937.8293012,139,True,True,robust,0,
+20,nominated,two,False,False,0,14937.8293012,139,True,True,robust,0,
+20,nominated,rural,False,False,0,14937.8293012,139,True,True,robust,0,
+20,open,two,False,False,0,14937.8293012,284,True,True,robust,0,
+20,open,rural,False,False,0,14937.8293012,284,True,True,robust,0,
+21,grouped,two,True,False,2.39170416942,16876.0867837,163,True,False,fragile,11,20 88 124 214 298 317 425 435 453 460 487
+21,grouped,rural,True,False,2.39170416942,16876.0867837,163,False,False,initial failure,,
+21,addresses,two,True,False,2.39170416942,16876.0867837,163,True,False,fragile,1,435
+21,addresses,rural,True,False,2.39170416942,16876.0867837,163,False,False,initial failure,,
+21,nominated,two,True,False,2.39170416942,16876.0867837,163,True,False,fragile,1,435
+21,nominated,rural,True,False,2.39170416942,16876.0867837,163,False,False,initial failure,,
+21,open,two,True,False,2.39170416942,16876.0867837,284,True,False,fragile,1,435
+21,open,rural,True,False,2.39170416942,16876.0867837,284,False,False,initial failure,,
+22,grouped,two,True,True,0.0137722431295,18951.4800576,156,False,False,initial failure,,
+22,grouped,rural,True,True,0.0137722431295,18951.4800576,156,False,False,initial failure,,
+22,addresses,two,True,True,0.0137722431295,18951.4800576,156,False,False,initial failure,,
+22,addresses,rural,True,True,0.0137722431295,18951.4800576,156,False,False,initial failure,,
+22,nominated,two,True,True,0.0137722431295,18951.4800576,156,True,False,fragile,4,148 344 449 542
+22,nominated,rural,True,True,0.0137722431295,18951.4800576,156,True,False,fragile,4,148 344 449 542
+22,open,two,True,True,0.0137722431295,18951.4800576,284,True,True,robust,0,
+22,open,rural,True,True,0.0137722431295,18951.4800576,284,True,True,robust,0,
+23,grouped,two,True,True,1.1036748603,17128.094602,155,False,False,initial failure,,
+23,grouped,rural,True,True,1.1036748603,17128.094602,155,False,False,initial failure,,
+23,addresses,two,True,True,1.1036748603,17128.094602,155,False,False,initial failure,,
+23,addresses,rural,True,True,1.1036748603,17128.094602,155,False,False,initial failure,,
+23,nominated,two,True,True,1.1036748603,17128.094602,155,True,False,fragile,3,148 344 460
+23,nominated,rural,True,True,1.1036748603,17128.094602,155,True,False,fragile,12,133 141 148 184 214 308 321 344 435 437 460 468
+23,open,two,True,True,1.1036748603,17128.094602,284,True,False,fragile,3,148 344 460
+23,open,rural,True,True,1.1036748603,17128.094602,284,True,False,fragile,7,133 148 214 344 435 460 468
+24,grouped,two,True,True,0.415920885167,14804.1292208,142,False,False,initial failure,,
+24,grouped,rural,True,True,0.415920885167,14804.1292208,142,False,False,initial failure,,
+24,addresses,two,True,True,0.415920885167,14804.1292208,142,True,True,robust,0,
+24,addresses,rural,True,True,0.415920885167,14804.1292208,142,False,False,initial failure,,
+24,nominated,two,True,True,0.415920885167,14804.1292208,142,True,True,robust,0,
+24,nominated,rural,True,True,0.415920885167,14804.1292208,142,True,True,robust,0,
+24,open,two,True,True,0.415920885167,14804.1292208,284,True,True,robust,0,
+24,open,rural,True,True,0.415920885167,14804.1292208,284,True,True,robust,0,
+25,grouped,two,True,False,2.19714540811,19310.2316998,157,False,False,initial failure,,
+25,grouped,rural,True,False,2.19714540811,19310.2316998,157,False,False,initial failure,,
+25,addresses,two,True,False,2.19714540811,19310.2316998,157,True,False,fragile,3,314 453 542
+25,addresses,rural,True,False,2.19714540811,19310.2316998,157,False,False,initial failure,,
+25,nominated,two,True,False,2.19714540811,19310.2316998,157,True,False,fragile,6,314 344 449 453 460 542
+25,nominated,rural,True,False,2.19714540811,19310.2316998,157,False,False,initial failure,,
+25,open,two,True,False,2.19714540811,19310.2316998,284,True,False,fragile,3,314 453 542
+25,open,rural,True,False,2.19714540811,19310.2316998,284,False,False,initial failure,,
+26,grouped,two,True,True,1.70728969543,18826.0030462,159,False,False,initial failure,,
+26,grouped,rural,True,True,1.70728969543,18826.0030462,159,False,False,initial failure,,
+26,addresses,two,True,True,1.70728969543,18826.0030462,159,True,False,fragile,2,219 447
+26,addresses,rural,True,True,1.70728969543,18826.0030462,159,False,False,initial failure,,
+26,nominated,two,True,True,1.70728969543,18826.0030462,159,True,False,fragile,3,449 453 542
+26,nominated,rural,True,True,1.70728969543,18826.0030462,159,True,False,fragile,14,20 66 98 133 141 148 214 317 344 435 449 453 460 542
+26,open,two,True,True,1.70728969543,18826.0030462,284,True,True,robust,0,
+26,open,rural,True,True,1.70728969543,18826.0030462,284,True,False,fragile,3,449 453 542
+27,grouped,two,True,True,0.0141985718498,16590.6740196,167,False,False,initial failure,,
+27,grouped,rural,True,True,0.0141985718498,16590.6740196,167,False,False,initial failure,,
+27,addresses,two,True,True,0.0141985718498,16590.6740196,167,True,False,fragile,3,60 453 542
+27,addresses,rural,True,True,0.0141985718498,16590.6740196,167,True,False,fragile,3,60 453 542
+27,nominated,two,True,True,0.0141985718498,16590.6740196,167,True,False,fragile,3,148 453 542
+27,nominated,rural,True,True,0.0141985718498,16590.6740196,167,True,False,fragile,3,148 453 542
+27,open,two,True,True,0.0141985718498,16590.6740196,284,True,False,fragile,2,453 542
+27,open,rural,True,True,0.0141985718498,16590.6740196,284,True,False,fragile,2,453 542
+28,grouped,two,True,True,1.74799802047,16421.5463737,160,False,False,initial failure,,
+28,grouped,rural,True,True,1.74799802047,16421.5463737,160,False,False,initial failure,,
+28,addresses,two,True,True,1.74799802047,16421.5463737,160,False,False,initial failure,,
+28,addresses,rural,True,True,1.74799802047,16421.5463737,160,False,False,initial failure,,
+28,nominated,two,True,True,1.74799802047,16421.5463737,160,False,False,initial failure,,
+28,nominated,rural,True,True,1.74799802047,16421.5463737,160,False,False,initial failure,,
+28,open,two,True,True,1.74799802047,16421.5463737,284,True,False,fragile,3,219 449 542
+28,open,rural,True,True,1.74799802047,16421.5463737,284,True,False,fragile,43,15 20 58 71 88 103 109 138 139 141 153 174 175 179 218 219 229 239 240 259 263 273 276 284 308 371 372 389 404 412 419 429 435 449 459 461 464 468 487 493 509 519 542
+29,grouped,two,True,False,2.57422029481,18846.1497557,152,False,False,initial failure,,
+29,grouped,rural,True,False,2.57422029481,18846.1497557,152,False,False,initial failure,,
+29,addresses,two,True,False,2.57422029481,18846.1497557,152,True,False,fragile,3,314 449 542
+29,addresses,rural,True,False,2.57422029481,18846.1497557,152,False,False,initial failure,,
+29,nominated,two,True,False,2.57422029481,18846.1497557,152,True,False,fragile,10,98 133 148 314 344 425 449 460 468 542
+29,nominated,rural,True,False,2.57422029481,18846.1497557,152,False,False,initial failure,,
+29,open,two,True,False,2.57422029481,18846.1497557,284,True,False,fragile,2,449 542
+29,open,rural,True,False,2.57422029481,18846.1497557,284,False,False,initial failure,,
+30,grouped,two,True,False,2.56451706976,15444.7662204,161,False,False,initial failure,,
+30,grouped,rural,True,False,2.56451706976,15444.7662204,161,False,False,initial failure,,
+30,addresses,two,True,False,2.56451706976,15444.7662204,161,True,False,fragile,2,219 314
+30,addresses,rural,True,False,2.56451706976,15444.7662204,161,False,False,initial failure,,
+30,nominated,two,True,False,2.56451706976,15444.7662204,161,True,True,robust,0,
+30,nominated,rural,True,False,2.56451706976,15444.7662204,161,False,False,initial failure,,
+30,open,two,True,False,2.56451706976,15444.7662204,284,True,True,robust,0,
+30,open,rural,True,False,2.56451706976,15444.7662204,284,False,False,initial failure,,
+31,grouped,two,True,True,1.09827682301,15531.724474,150,False,False,initial failure,,
+31,grouped,rural,True,True,1.09827682301,15531.724474,150,False,False,initial failure,,
+31,addresses,two,True,True,1.09827682301,15531.724474,150,True,False,fragile,1,219
+31,addresses,rural,True,True,1.09827682301,15531.724474,150,False,False,initial failure,,
+31,nominated,two,True,True,1.09827682301,15531.724474,150,True,False,fragile,1,219
+31,nominated,rural,True,True,1.09827682301,15531.724474,150,True,False,fragile,3,66 141 219
+31,open,two,True,True,1.09827682301,15531.724474,284,True,False,fragile,1,219
+31,open,rural,True,True,1.09827682301,15531.724474,284,True,False,fragile,1,219
+32,grouped,two,True,True,0.430941229735,14475.9721528,154,False,False,initial failure,,
+32,grouped,rural,True,True,0.430941229735,14475.9721528,154,False,False,initial failure,,
+32,addresses,two,True,True,0.430941229735,14475.9721528,154,True,False,fragile,1,544
+32,addresses,rural,True,True,0.430941229735,14475.9721528,154,True,False,fragile,5,15 218 404 544 554
+32,nominated,two,True,True,0.430941229735,14475.9721528,154,True,True,robust,0,
+32,nominated,rural,True,True,0.430941229735,14475.9721528,154,True,True,robust,0,
+32,open,two,True,True,0.430941229735,14475.9721528,284,True,True,robust,0,
+32,open,rural,True,True,0.430941229735,14475.9721528,284,True,True,robust,0,
+33,grouped,two,True,True,0.429229748267,17155.2829592,143,False,False,initial failure,,
+33,grouped,rural,True,True,0.429229748267,17155.2829592,143,False,False,initial failure,,
+33,addresses,two,True,True,0.429229748267,17155.2829592,143,False,False,initial failure,,
+33,addresses,rural,True,True,0.429229748267,17155.2829592,143,False,False,initial failure,,
+33,nominated,two,True,True,0.429229748267,17155.2829592,143,True,False,fragile,1,67
+33,nominated,rural,True,True,0.429229748267,17155.2829592,143,True,False,fragile,1,67
+33,open,two,True,True,0.429229748267,17155.2829592,284,True,False,fragile,1,67
+33,open,rural,True,True,0.429229748267,17155.2829592,284,True,False,fragile,1,67
+34,grouped,two,True,False,2.69981765946,17012.2599037,170,True,False,fragile,8,31 148 314 406 435 437 449 542
+34,grouped,rural,True,False,2.69981765946,17012.2599037,170,False,False,initial failure,,
+34,addresses,two,True,False,2.69981765946,17012.2599037,170,True,False,fragile,3,148 219 314
+34,addresses,rural,True,False,2.69981765946,17012.2599037,170,False,False,initial failure,,
+34,nominated,two,True,False,2.69981765946,17012.2599037,170,True,False,fragile,2,148 542
+34,nominated,rural,True,False,2.69981765946,17012.2599037,170,False,False,initial failure,,
+34,open,two,True,False,2.69981765946,17012.2599037,284,True,False,fragile,1,148
+34,open,rural,True,False,2.69981765946,17012.2599037,284,False,False,initial failure,,
+35,grouped,two,True,True,1.73819670678,19052.2444892,158,False,False,initial failure,,
+35,grouped,rural,True,True,1.73819670678,19052.2444892,158,False,False,initial failure,,
+35,addresses,two,True,True,1.73819670678,19052.2444892,158,True,False,fragile,1,219
+35,addresses,rural,True,True,1.73819670678,19052.2444892,158,False,False,initial failure,,
+35,nominated,two,True,True,1.73819670678,19052.2444892,158,True,True,robust,0,
+35,nominated,rural,True,True,1.73819670678,19052.2444892,158,True,False,fragile,10,66 141 148 184 344 404 410 453 519 542
+35,open,two,True,True,1.73819670678,19052.2444892,284,True,True,robust,0,
+35,open,rural,True,True,1.73819670678,19052.2444892,284,True,False,fragile,2,453 542
+36,grouped,two,True,True,2.14363587444,17276.6571678,149,False,False,initial failure,,
+36,grouped,rural,True,True,2.14363587444,17276.6571678,149,False,False,initial failure,,
+36,addresses,two,True,True,2.14363587444,17276.6571678,149,False,False,initial failure,,
+36,addresses,rural,True,True,2.14363587444,17276.6571678,149,False,False,initial failure,,
+36,nominated,two,True,True,2.14363587444,17276.6571678,149,True,False,fragile,11,88 98 148 219 321 323 344 425 435 453 460
+36,nominated,rural,True,True,2.14363587444,17276.6571678,149,False,False,initial failure,,
+36,open,two,True,True,2.14363587444,17276.6571678,284,True,False,fragile,2,219 453
+36,open,rural,True,True,2.14363587444,17276.6571678,284,False,False,initial failure,,
+37,grouped,two,True,False,2.59140493524,14884.118028,163,False,False,initial failure,,
+37,grouped,rural,True,False,2.59140493524,14884.118028,163,False,False,initial failure,,
+37,addresses,two,True,False,2.59140493524,14884.118028,163,True,False,fragile,2,314 542
+37,addresses,rural,True,False,2.59140493524,14884.118028,163,False,False,initial failure,,
+37,nominated,two,True,False,2.59140493524,14884.118028,163,True,False,fragile,2,314 542
+37,nominated,rural,True,False,2.59140493524,14884.118028,163,False,False,initial failure,,
+37,open,two,True,False,2.59140493524,14884.118028,284,True,False,fragile,2,314 542
+37,open,rural,True,False,2.59140493524,14884.118028,284,False,False,initial failure,,
+38,grouped,two,True,False,4.39160343925,20025.9065304,179,False,False,initial failure,,
+38,grouped,rural,True,False,4.39160343925,20025.9065304,179,False,False,initial failure,,
+38,addresses,two,True,False,4.39160343925,20025.9065304,179,True,False,fragile,4,314 317 409 453
+38,addresses,rural,True,False,4.39160343925,20025.9065304,179,False,False,initial failure,,
+38,nominated,two,True,False,4.39160343925,20025.9065304,179,True,False,fragile,8,148 314 317 344 409 449 453 460
+38,nominated,rural,True,False,4.39160343925,20025.9065304,179,False,False,initial failure,,
+38,open,two,True,False,4.39160343925,20025.9065304,284,True,False,fragile,4,314 317 409 453
+38,open,rural,True,False,4.39160343925,20025.9065304,284,False,False,initial failure,,
+39,grouped,two,True,True,0.741355126903,17007.8196656,155,False,False,initial failure,,
+39,grouped,rural,True,True,0.741355126903,17007.8196656,155,False,False,initial failure,,
+39,addresses,two,True,True,0.741355126903,17007.8196656,155,True,False,fragile,6,1 148 344 449 453 460
+39,addresses,rural,True,True,0.741355126903,17007.8196656,155,False,False,initial failure,,
+39,nominated,two,True,True,0.741355126903,17007.8196656,155,True,False,fragile,20,1 20 52 71 133 138 148 214 273 344 346 417 425 429 435 449 453 460 461 509
+39,nominated,rural,True,True,0.741355126903,17007.8196656,155,True,False,fragile,22,1 20 52 71 133 138 148 153 214 273 344 346 417 425 429 435 449 453 460 461 509 554
+39,open,two,True,True,0.741355126903,17007.8196656,284,True,False,fragile,5,148 344 449 453 460
+39,open,rural,True,True,0.741355126903,17007.8196656,284,True,False,fragile,5,148 344 449 453 460
+40,grouped,two,True,True,1.36232990224,16171.0352178,160,False,False,initial failure,,
+40,grouped,rural,True,True,1.36232990224,16171.0352178,160,False,False,initial failure,,
+40,addresses,two,True,True,1.36232990224,16171.0352178,160,True,True,robust,0,
+40,addresses,rural,True,True,1.36232990224,16171.0352178,160,False,False,initial failure,,
+40,nominated,two,True,True,1.36232990224,16171.0352178,160,True,False,fragile,4,148 344 449 460
+40,nominated,rural,True,True,1.36232990224,16171.0352178,160,True,False,fragile,6,133 141 148 344 449 460
+40,open,two,True,True,1.36232990224,16171.0352178,284,True,True,robust,0,
+40,open,rural,True,True,1.36232990224,16171.0352178,284,True,False,fragile,1,449
+41,grouped,two,True,False,0.609430724472,13785.1835764,176,True,False,fragile,35,20 31 71 73 88 96 109 126 133 138 148 154 174 214 252 258 263 266 273 295 308 310 317 342 371 384 403 404 429 437 457 464 500 539 541
+41,grouped,rural,True,False,0.609430724472,13785.1835764,176,True,False,fragile,38,20 31 71 73 88 96 109 126 133 138 148 154 174 214 252 258 263 266 273 295 308 310 317 342 371 384 403 404 410 429 437 457 464 480 500 519 539 541
+41,addresses,two,True,False,0.609430724472,13785.1835764,176,True,False,fragile,1,447
+41,addresses,rural,True,False,0.609430724472,13785.1835764,176,True,False,fragile,1,447
+41,nominated,two,True,False,0.609430724472,13785.1835764,176,True,True,robust,0,
+41,nominated,rural,True,False,0.609430724472,13785.1835764,176,True,True,robust,0,
+41,open,two,True,False,0.609430724472,13785.1835764,284,True,True,robust,0,
+41,open,rural,True,False,0.609430724472,13785.1835764,284,True,True,robust,0,
+42,grouped,two,True,True,0.989330786219,15545.3123205,159,False,False,initial failure,,
+42,grouped,rural,True,True,0.989330786219,15545.3123205,159,False,False,initial failure,,
+42,addresses,two,True,True,0.989330786219,15545.3123205,159,True,True,robust,0,
+42,addresses,rural,True,True,0.989330786219,15545.3123205,159,False,False,initial failure,,
+42,nominated,two,True,True,0.989330786219,15545.3123205,159,True,True,robust,0,
+42,nominated,rural,True,True,0.989330786219,15545.3123205,159,False,False,initial failure,,
+42,open,two,True,True,0.989330786219,15545.3123205,284,True,True,robust,0,
+42,open,rural,True,True,0.989330786219,15545.3123205,284,True,True,robust,0,
+43,grouped,two,False,False,0,16961.4567087,157,True,False,fragile,28,20 52 71 88 96 133 138 175 179 214 263 273 308 317 321 371 403 419 429 435 460 461 464 468 487 509 542 549
+43,grouped,rural,False,False,0,16961.4567087,157,True,False,fragile,28,20 52 71 88 96 133 138 175 179 214 263 273 308 317 321 371 403 419 429 435 460 461 464 468 487 509 542 549
+43,addresses,two,False,False,0,16961.4567087,157,True,True,robust,0,
+43,addresses,rural,False,False,0,16961.4567087,157,True,True,robust,0,
+43,nominated,two,False,False,0,16961.4567087,157,True,True,robust,0,
+43,nominated,rural,False,False,0,16961.4567087,157,True,True,robust,0,
+43,open,two,False,False,0,16961.4567087,284,True,True,robust,0,
+43,open,rural,False,False,0,16961.4567087,284,True,True,robust,0,
+44,grouped,two,True,False,0.604350252237,20001.6415297,166,True,False,fragile,43,13 20 58 71 88 97 109 126 138 148 150 153 158 174 175 222 230 258 263 273 295 298 308 321 344 350 371 372 384 406 419 429 437 447 449 453 460 464 472 486 487 500 542
+44,grouped,rural,True,False,0.604350252237,20001.6415297,166,False,False,initial failure,,
+44,addresses,two,True,False,0.604350252237,20001.6415297,166,True,False,fragile,1,542
+44,addresses,rural,True,False,0.604350252237,20001.6415297,166,False,False,initial failure,,
+44,nominated,two,True,False,0.604350252237,20001.6415297,166,True,False,fragile,6,148 344 449 453 460 542
+44,nominated,rural,True,False,0.604350252237,20001.6415297,166,True,False,fragile,18,15 20 71 88 138 148 273 321 344 419 429 437 449 453 459 460 519 542
+44,open,two,True,False,0.604350252237,20001.6415297,284,True,False,fragile,1,542
+44,open,rural,True,False,0.604350252237,20001.6415297,284,True,False,fragile,4,148 449 453 542
+45,grouped,two,True,False,2.331948811,19892.2035068,147,False,False,initial failure,,
+45,grouped,rural,True,False,2.331948811,19892.2035068,147,False,False,initial failure,,
+45,addresses,two,True,False,2.331948811,19892.2035068,147,True,False,fragile,1,314
+45,addresses,rural,True,False,2.331948811,19892.2035068,147,False,False,initial failure,,
+45,nominated,two,True,False,2.331948811,19892.2035068,147,True,False,fragile,1,314
+45,nominated,rural,True,False,2.331948811,19892.2035068,147,False,False,initial failure,,
+45,open,two,True,False,2.331948811,19892.2035068,284,True,False,fragile,1,314
+45,open,rural,True,False,2.331948811,19892.2035068,284,False,False,initial failure,,
+46,grouped,two,True,True,0.690064091029,17517.8437939,162,False,False,initial failure,,
+46,grouped,rural,True,True,0.690064091029,17517.8437939,162,False,False,initial failure,,
+46,addresses,two,True,True,0.690064091029,17517.8437939,162,True,True,robust,0,
+46,addresses,rural,True,True,0.690064091029,17517.8437939,162,True,False,fragile,1,141
+46,nominated,two,True,True,0.690064091029,17517.8437939,162,True,True,robust,0,
+46,nominated,rural,True,True,0.690064091029,17517.8437939,162,True,True,robust,0,
+46,open,two,True,True,0.690064091029,17517.8437939,284,True,True,robust,0,
+46,open,rural,True,True,0.690064091029,17517.8437939,284,True,True,robust,0,
+47,grouped,two,True,False,1.46993408517,14772.7582772,148,False,False,initial failure,,
+47,grouped,rural,True,False,1.46993408517,14772.7582772,148,False,False,initial failure,,
+47,addresses,two,True,False,1.46993408517,14772.7582772,148,True,False,fragile,1,458
+47,addresses,rural,True,False,1.46993408517,14772.7582772,148,False,False,initial failure,,
+47,nominated,two,True,False,1.46993408517,14772.7582772,148,True,False,fragile,8,20 98 148 214 321 344 435 460
+47,nominated,rural,True,False,1.46993408517,14772.7582772,148,False,False,initial failure,,
+47,open,two,True,False,1.46993408517,14772.7582772,284,True,True,robust,0,
+47,open,rural,True,False,1.46993408517,14772.7582772,284,True,False,fragile,3,148 344 460
+48,grouped,two,True,True,0.397256351133,15389.6256215,157,False,False,initial failure,,
+48,grouped,rural,True,True,0.397256351133,15389.6256215,157,False,False,initial failure,,
+48,addresses,two,True,True,0.397256351133,15389.6256215,157,True,True,robust,0,
+48,addresses,rural,True,True,0.397256351133,15389.6256215,157,True,True,robust,0,
+48,nominated,two,True,True,0.397256351133,15389.6256215,157,True,True,robust,0,
+48,nominated,rural,True,True,0.397256351133,15389.6256215,157,True,True,robust,0,
+48,open,two,True,True,0.397256351133,15389.6256215,284,True,True,robust,0,
+48,open,rural,True,True,0.397256351133,15389.6256215,284,True,True,robust,0,
+49,grouped,two,False,False,0,15847.8266107,152,True,False,fragile,35,20 31 58 71 98 109 138 148 153 174 175 179 218 263 273 295 298 308 321 323 342 371 372 384 419 429 435 437 460 461 464 487 539 541 554
+49,grouped,rural,False,False,0,15847.8266107,152,True,False,fragile,35,20 31 58 71 98 109 138 148 153 174 175 179 218 263 273 295 298 308 321 323 342 371 372 384 419 429 435 437 460 461 464 487 539 541 554
+49,addresses,two,False,False,0,15847.8266107,152,True,True,robust,0,
+49,addresses,rural,False,False,0,15847.8266107,152,True,True,robust,0,
+49,nominated,two,False,False,0,15847.8266107,152,True,True,robust,0,
+49,nominated,rural,False,False,0,15847.8266107,152,True,True,robust,0,
+49,open,two,False,False,0,15847.8266107,284,True,True,robust,0,
+49,open,rural,False,False,0,15847.8266107,284,True,True,robust,0,
+50,grouped,two,False,False,0,14593.6138776,157,True,False,fragile,4,20 133 453 460
+50,grouped,rural,False,False,0,14593.6138776,157,True,False,fragile,4,20 133 453 460
+50,addresses,two,False,False,0,14593.6138776,157,True,True,robust,0,
+50,addresses,rural,False,False,0,14593.6138776,157,True,True,robust,0,
+50,nominated,two,False,False,0,14593.6138776,157,True,True,robust,0,
+50,nominated,rural,False,False,0,14593.6138776,157,True,True,robust,0,
+50,open,two,False,False,0,14593.6138776,284,True,True,robust,0,
+50,open,rural,False,False,0,14593.6138776,284,True,True,robust,0,
+51,grouped,two,True,True,0.858768135748,17465.4261889,160,False,False,initial failure,,
+51,grouped,rural,True,True,0.858768135748,17465.4261889,160,False,False,initial failure,,
+51,addresses,two,True,True,0.858768135748,17465.4261889,160,False,False,initial failure,,
+51,addresses,rural,True,True,0.858768135748,17465.4261889,160,False,False,initial failure,,
+51,nominated,two,True,True,0.858768135748,17465.4261889,160,True,False,fragile,3,360 449 453
+51,nominated,rural,True,True,0.858768135748,17465.4261889,160,True,False,fragile,3,360 449 453
+51,open,two,True,True,0.858768135748,17465.4261889,284,True,False,fragile,1,360
+51,open,rural,True,True,0.858768135748,17465.4261889,284,True,False,fragile,1,360
+52,grouped,two,True,True,1.32363316296,16781.661376,158,False,False,initial failure,,
+52,grouped,rural,True,True,1.32363316296,16781.661376,158,False,False,initial failure,,
+52,addresses,two,True,True,1.32363316296,16781.661376,158,False,False,initial failure,,
+52,addresses,rural,True,True,1.32363316296,16781.661376,158,False,False,initial failure,,
+52,nominated,two,True,True,1.32363316296,16781.661376,158,True,False,fragile,3,67 542 544
+52,nominated,rural,True,True,1.32363316296,16781.661376,158,True,False,fragile,9,66 67 141 148 449 453 519 542 544
+52,open,two,True,True,1.32363316296,16781.661376,284,True,False,fragile,2,67 544
+52,open,rural,True,True,1.32363316296,16781.661376,284,True,False,fragile,3,67 542 544
+53,grouped,two,True,True,0.800421586571,17628.3059067,163,False,False,initial failure,,
+53,grouped,rural,True,True,0.800421586571,17628.3059067,163,False,False,initial failure,,
+53,addresses,two,True,True,0.800421586571,17628.3059067,163,True,False,fragile,3,409 449 453
+53,addresses,rural,True,True,0.800421586571,17628.3059067,163,True,False,fragile,7,15 141 404 409 449 453 554
+53,nominated,two,True,True,0.800421586571,17628.3059067,163,True,False,fragile,5,148 409 449 453 460
+53,nominated,rural,True,True,0.800421586571,17628.3059067,163,True,False,fragile,5,148 409 449 453 460
+53,open,two,True,True,0.800421586571,17628.3059067,284,True,False,fragile,1,453
+53,open,rural,True,True,0.800421586571,17628.3059067,284,True,False,fragile,2,449 453
+54,grouped,two,True,True,0.559322795258,17703.544854,162,False,False,initial failure,,
+54,grouped,rural,True,True,0.559322795258,17703.544854,162,False,False,initial failure,,
+54,addresses,two,True,True,0.559322795258,17703.544854,162,False,False,initial failure,,
+54,addresses,rural,True,True,0.559322795258,17703.544854,162,False,False,initial failure,,
+54,nominated,two,True,True,0.559322795258,17703.544854,162,True,False,fragile,4,67 297 430 453
+54,nominated,rural,True,True,0.559322795258,17703.544854,162,True,False,fragile,5,67 297 430 449 453
+54,open,two,True,True,0.559322795258,17703.544854,284,True,False,fragile,3,67 297 430
+54,open,rural,True,True,0.559322795258,17703.544854,284,True,False,fragile,3,67 297 430
+55,grouped,two,True,True,2.09342258816,16451.5322985,168,False,False,initial failure,,
+55,grouped,rural,True,True,2.09342258816,16451.5322985,168,False,False,initial failure,,
+55,addresses,two,True,True,2.09342258816,16451.5322985,168,False,False,initial failure,,
+55,addresses,rural,True,True,2.09342258816,16451.5322985,168,False,False,initial failure,,
+55,nominated,two,True,True,2.09342258816,16451.5322985,168,True,False,fragile,11,88 98 148 219 308 321 449 453 456 460 468
+55,nominated,rural,True,True,2.09342258816,16451.5322985,168,False,False,initial failure,,
+55,open,two,True,True,2.09342258816,16451.5322985,284,True,False,fragile,8,98 148 219 449 453 456 460 468
+55,open,rural,True,True,2.09342258816,16451.5322985,284,False,False,initial failure,,
+56,grouped,two,True,False,2.51956666577,19512.2441067,159,False,False,initial failure,,
+56,grouped,rural,True,False,2.51956666577,19512.2441067,159,False,False,initial failure,,
+56,addresses,two,True,False,2.51956666577,19512.2441067,159,True,False,fragile,3,148 314 344
+56,addresses,rural,True,False,2.51956666577,19512.2441067,159,False,False,initial failure,,
+56,nominated,two,True,False,2.51956666577,19512.2441067,159,True,False,fragile,3,148 314 344
+56,nominated,rural,True,False,2.51956666577,19512.2441067,159,False,False,initial failure,,
+56,open,two,True,False,2.51956666577,19512.2441067,284,True,False,fragile,3,148 314 344
+56,open,rural,True,False,2.51956666577,19512.2441067,284,False,False,initial failure,,
+57,grouped,two,True,True,0.0137595541282,14791.2857545,153,False,False,initial failure,,
+57,grouped,rural,True,True,0.0137595541282,14791.2857545,153,False,False,initial failure,,
+57,addresses,two,True,True,0.0137595541282,14791.2857545,153,True,True,robust,0,
+57,addresses,rural,True,True,0.0137595541282,14791.2857545,153,True,True,robust,0,
+57,nominated,two,True,True,0.0137595541282,14791.2857545,153,True,True,robust,0,
+57,nominated,rural,True,True,0.0137595541282,14791.2857545,153,True,True,robust,0,
+57,open,two,True,True,0.0137595541282,14791.2857545,284,True,True,robust,0,
+57,open,rural,True,True,0.0137595541282,14791.2857545,284,True,True,robust,0,
+58,grouped,two,True,False,2.53324523793,16625.5894031,170,False,False,initial failure,,
+58,grouped,rural,True,False,2.53324523793,16625.5894031,170,False,False,initial failure,,
+58,addresses,two,True,False,2.53324523793,16625.5894031,170,True,False,fragile,2,314 435
+58,addresses,rural,True,False,2.53324523793,16625.5894031,170,False,False,initial failure,,
+58,nominated,two,True,False,2.53324523793,16625.5894031,170,True,False,fragile,3,314 435 542
+58,nominated,rural,True,False,2.53324523793,16625.5894031,170,False,False,initial failure,,
+58,open,two,True,False,2.53324523793,16625.5894031,284,True,False,fragile,2,314 435
+58,open,rural,True,False,2.53324523793,16625.5894031,284,False,False,initial failure,,
+59,grouped,two,True,True,0.543544151044,16317.651521,149,False,False,initial failure,,
+59,grouped,rural,True,True,0.543544151044,16317.651521,149,False,False,initial failure,,
+59,addresses,two,True,True,0.543544151044,16317.651521,149,False,False,initial failure,,
+59,addresses,rural,True,True,0.543544151044,16317.651521,149,False,False,initial failure,,
+59,nominated,two,True,True,0.543544151044,16317.651521,149,True,False,fragile,2,67 542
+59,nominated,rural,True,True,0.543544151044,16317.651521,149,True,False,fragile,2,67 542
+59,open,two,True,True,0.543544151044,16317.651521,284,True,False,fragile,1,67
+59,open,rural,True,True,0.543544151044,16317.651521,284,True,False,fragile,1,67
+60,grouped,two,True,False,2.3700875718,15111.516913,157,False,False,initial failure,,
+60,grouped,rural,True,False,2.3700875718,15111.516913,157,False,False,initial failure,,
+60,addresses,two,True,False,2.3700875718,15111.516913,157,True,False,fragile,1,314
+60,addresses,rural,True,False,2.3700875718,15111.516913,157,False,False,initial failure,,
+60,nominated,two,True,False,2.3700875718,15111.516913,157,True,False,fragile,1,314
+60,nominated,rural,True,False,2.3700875718,15111.516913,157,False,False,initial failure,,
+60,open,two,True,False,2.3700875718,15111.516913,284,True,False,fragile,1,314
+60,open,rural,True,False,2.3700875718,15111.516913,284,False,False,initial failure,,
+61,grouped,two,True,True,2.6367316064,19092.6058998,165,False,False,initial failure,,
+61,grouped,rural,True,True,2.6367316064,19092.6058998,165,False,False,initial failure,,
+61,addresses,two,True,True,2.6367316064,19092.6058998,165,False,False,initial failure,,
+61,addresses,rural,True,True,2.6367316064,19092.6058998,165,False,False,initial failure,,
+61,nominated,two,True,True,2.6367316064,19092.6058998,165,True,False,fragile,27,20 58 67 71 88 97 104 133 148 214 219 273 308 321 323 344 406 417 425 429 437 453 460 461 509 542 544
+61,nominated,rural,True,True,2.6367316064,19092.6058998,165,False,False,initial failure,,
+61,open,two,True,True,2.6367316064,19092.6058998,284,True,False,fragile,8,67 148 219 344 453 460 542 544
+61,open,rural,True,True,2.6367316064,19092.6058998,284,False,False,initial failure,,
+62,grouped,two,True,True,0.0138445160537,17523.4575094,148,False,False,initial failure,,
+62,grouped,rural,True,True,0.0138445160537,17523.4575094,148,False,False,initial failure,,
+62,addresses,two,True,True,0.0138445160537,17523.4575094,148,True,False,fragile,1,409
+62,addresses,rural,True,True,0.0138445160537,17523.4575094,148,True,False,fragile,1,409
+62,nominated,two,True,True,0.0138445160537,17523.4575094,148,True,True,robust,0,
+62,nominated,rural,True,True,0.0138445160537,17523.4575094,148,True,True,robust,0,
+62,open,two,True,True,0.0138445160537,17523.4575094,284,True,True,robust,0,
+62,open,rural,True,True,0.0138445160537,17523.4575094,284,True,True,robust,0,
+63,grouped,two,True,False,0.845159468822,16728.7315448,154,False,False,initial failure,,
+63,grouped,rural,True,False,0.845159468822,16728.7315448,154,False,False,initial failure,,
+63,addresses,two,True,False,0.845159468822,16728.7315448,154,True,True,robust,0,
+63,addresses,rural,True,False,0.845159468822,16728.7315448,154,False,False,initial failure,,
+63,nominated,two,True,False,0.845159468822,16728.7315448,154,True,False,fragile,2,148 344
+63,nominated,rural,True,False,0.845159468822,16728.7315448,154,True,False,fragile,2,148 344
+63,open,two,True,False,0.845159468822,16728.7315448,284,True,True,robust,0,
+63,open,rural,True,False,0.845159468822,16728.7315448,284,True,True,robust,0,
+64,grouped,two,True,True,0.837475919488,16908.8954024,151,True,False,fragile,24,20 71 88 98 133 138 148 153 214 308 317 321 406 417 419 429 435 437 447 449 453 461 509 543
+64,grouped,rural,True,True,0.837475919488,16908.8954024,151,False,False,initial failure,,
+64,addresses,two,True,True,0.837475919488,16908.8954024,151,False,False,initial failure,,
+64,addresses,rural,True,True,0.837475919488,16908.8954024,151,False,False,initial failure,,
+64,nominated,two,True,True,0.837475919488,16908.8954024,151,True,False,fragile,4,148 317 449 453
+64,nominated,rural,True,True,0.837475919488,16908.8954024,151,True,False,fragile,4,148 317 449 453
+64,open,two,True,True,0.837475919488,16908.8954024,284,True,True,robust,0,
+64,open,rural,True,True,0.837475919488,16908.8954024,284,True,True,robust,0,
+65,grouped,two,True,True,1.44878030428,16664.8155403,187,False,False,initial failure,,
+65,grouped,rural,True,True,1.44878030428,16664.8155403,187,False,False,initial failure,,
+65,addresses,two,True,True,1.44878030428,16664.8155403,187,True,False,fragile,4,1 219 344 542
+65,addresses,rural,True,True,1.44878030428,16664.8155403,187,False,False,initial failure,,
+65,nominated,two,True,True,1.44878030428,16664.8155403,187,True,False,fragile,3,219 344 542
+65,nominated,rural,True,True,1.44878030428,16664.8155403,187,False,False,initial failure,,
+65,open,two,True,True,1.44878030428,16664.8155403,284,True,False,fragile,3,219 344 542
+65,open,rural,True,True,1.44878030428,16664.8155403,284,False,False,initial failure,,
+66,grouped,two,True,True,0.780133106201,15803.9660883,143,False,False,initial failure,,
+66,grouped,rural,True,True,0.780133106201,15803.9660883,143,False,False,initial failure,,
+66,addresses,two,True,True,0.780133106201,15803.9660883,143,True,True,robust,0,
+66,addresses,rural,True,True,0.780133106201,15803.9660883,143,False,False,initial failure,,
+66,nominated,two,True,True,0.780133106201,15803.9660883,143,True,False,fragile,2,148 449
+66,nominated,rural,True,True,0.780133106201,15803.9660883,143,True,False,fragile,2,148 449
+66,open,two,True,True,0.780133106201,15803.9660883,284,True,True,robust,0,
+66,open,rural,True,True,0.780133106201,15803.9660883,284,True,True,robust,0,
+67,grouped,two,True,False,2.60663231782,16424.0508129,173,False,False,initial failure,,
+67,grouped,rural,True,False,2.60663231782,16424.0508129,173,False,False,initial failure,,
+67,addresses,two,True,False,2.60663231782,16424.0508129,173,True,False,fragile,2,314 344
+67,addresses,rural,True,False,2.60663231782,16424.0508129,173,False,False,initial failure,,
+67,nominated,two,True,False,2.60663231782,16424.0508129,173,True,False,fragile,5,133 314 321 344 468
+67,nominated,rural,True,False,2.60663231782,16424.0508129,173,False,False,initial failure,,
+67,open,two,True,False,2.60663231782,16424.0508129,284,True,False,fragile,2,314 344
+67,open,rural,True,False,2.60663231782,16424.0508129,284,False,False,initial failure,,
+68,grouped,two,True,True,0.115020237889,14441.5222305,149,False,False,initial failure,,
+68,grouped,rural,True,True,0.115020237889,14441.5222305,149,False,False,initial failure,,
+68,addresses,two,True,True,0.115020237889,14441.5222305,149,True,True,robust,0,
+68,addresses,rural,True,True,0.115020237889,14441.5222305,149,True,True,robust,0,
+68,nominated,two,True,True,0.115020237889,14441.5222305,149,True,True,robust,0,
+68,nominated,rural,True,True,0.115020237889,14441.5222305,149,True,True,robust,0,
+68,open,two,True,True,0.115020237889,14441.5222305,284,True,True,robust,0,
+68,open,rural,True,True,0.115020237889,14441.5222305,284,True,True,robust,0,
+69,grouped,two,True,True,1.31585663094,15511.8293852,164,False,False,initial failure,,
+69,grouped,rural,True,True,1.31585663094,15511.8293852,164,False,False,initial failure,,
+69,addresses,two,True,True,1.31585663094,15511.8293852,164,True,False,fragile,3,219 297 453
+69,addresses,rural,True,True,1.31585663094,15511.8293852,164,False,False,initial failure,,
+69,nominated,two,True,True,1.31585663094,15511.8293852,164,True,False,fragile,2,453 460
+69,nominated,rural,True,True,1.31585663094,15511.8293852,164,False,False,initial failure,,
+69,open,two,True,True,1.31585663094,15511.8293852,284,True,True,robust,0,
+69,open,rural,True,True,1.31585663094,15511.8293852,284,False,False,initial failure,,
+70,grouped,two,True,False,1.33986093143,18479.9158533,158,False,False,initial failure,,
+70,grouped,rural,True,False,1.33986093143,18479.9158533,158,False,False,initial failure,,
+70,addresses,two,True,False,1.33986093143,18479.9158533,158,True,True,robust,0,
+70,addresses,rural,True,False,1.33986093143,18479.9158533,158,False,False,initial failure,,
+70,nominated,two,True,False,1.33986093143,18479.9158533,158,True,False,fragile,1,542
+70,nominated,rural,True,False,1.33986093143,18479.9158533,158,True,False,fragile,2,453 542
+70,open,two,True,False,1.33986093143,18479.9158533,284,True,True,robust,0,
+70,open,rural,True,False,1.33986093143,18479.9158533,284,True,True,robust,0,
+71,grouped,two,True,True,1.13805066694,17359.1182047,157,False,False,initial failure,,
+71,grouped,rural,True,True,1.13805066694,17359.1182047,157,False,False,initial failure,,
+71,addresses,two,True,True,1.13805066694,17359.1182047,157,True,False,fragile,1,409
+71,addresses,rural,True,True,1.13805066694,17359.1182047,157,False,False,initial failure,,
+71,nominated,two,True,True,1.13805066694,17359.1182047,157,True,True,robust,0,
+71,nominated,rural,True,True,1.13805066694,17359.1182047,157,True,False,fragile,3,141 453 542
+71,open,two,True,True,1.13805066694,17359.1182047,284,True,True,robust,0,
+71,open,rural,True,True,1.13805066694,17359.1182047,284,True,True,robust,0,
+72,grouped,two,True,False,2.62574434823,15125.2889459,146,False,False,initial failure,,
+72,grouped,rural,True,False,2.62574434823,15125.2889459,146,False,False,initial failure,,
+72,addresses,two,True,False,2.62574434823,15125.2889459,146,True,False,fragile,2,148 314
+72,addresses,rural,True,False,2.62574434823,15125.2889459,146,False,False,initial failure,,
+72,nominated,two,True,False,2.62574434823,15125.2889459,146,True,False,fragile,2,148 314
+72,nominated,rural,True,False,2.62574434823,15125.2889459,146,False,False,initial failure,,
+72,open,two,True,False,2.62574434823,15125.2889459,284,True,False,fragile,2,148 314
+72,open,rural,True,False,2.62574434823,15125.2889459,284,False,False,initial failure,,
+73,grouped,two,True,True,1.30350122042,17048.9372966,154,True,False,fragile,5,73 148 317 449 460
+73,grouped,rural,True,True,1.30350122042,17048.9372966,154,False,False,initial failure,,
+73,addresses,two,True,True,1.30350122042,17048.9372966,154,True,False,fragile,1,219
+73,addresses,rural,True,True,1.30350122042,17048.9372966,154,False,False,initial failure,,
+73,nominated,two,True,True,1.30350122042,17048.9372966,154,True,True,robust,0,
+73,nominated,rural,True,True,1.30350122042,17048.9372966,154,False,False,initial failure,,
+73,open,two,True,True,1.30350122042,17048.9372966,284,True,True,robust,0,
+73,open,rural,True,True,1.30350122042,17048.9372966,284,True,True,robust,0,
+74,grouped,two,True,False,2.05571850795,17230.9748153,152,False,False,initial failure,,
+74,grouped,rural,True,False,2.05571850795,17230.9748153,152,False,False,initial failure,,
+74,addresses,two,True,False,2.05571850795,17230.9748153,152,True,False,fragile,2,148 314
+74,addresses,rural,True,False,2.05571850795,17230.9748153,152,False,False,initial failure,,
+74,nominated,two,True,False,2.05571850795,17230.9748153,152,True,False,fragile,8,20 133 148 314 321 449 453 460
+74,nominated,rural,True,False,2.05571850795,17230.9748153,152,False,False,initial failure,,
+74,open,two,True,False,2.05571850795,17230.9748153,284,True,False,fragile,1,148
+74,open,rural,True,False,2.05571850795,17230.9748153,284,False,False,initial failure,,
+75,grouped,two,True,False,2.55051285824,18862.3882518,162,False,False,initial failure,,
+75,grouped,rural,True,False,2.55051285824,18862.3882518,162,False,False,initial failure,,
+75,addresses,two,True,False,2.55051285824,18862.3882518,162,True,False,fragile,3,314 453 542
+75,addresses,rural,True,False,2.55051285824,18862.3882518,162,False,False,initial failure,,
+75,nominated,two,True,False,2.55051285824,18862.3882518,162,True,False,fragile,5,148 449 453 460 542
+75,nominated,rural,True,False,2.55051285824,18862.3882518,162,False,False,initial failure,,
+75,open,two,True,False,2.55051285824,18862.3882518,284,True,False,fragile,2,453 542
+75,open,rural,True,False,2.55051285824,18862.3882518,284,False,False,initial failure,,
+76,grouped,two,True,True,1.30490945217,18032.1398425,148,False,False,initial failure,,
+76,grouped,rural,True,True,1.30490945217,18032.1398425,148,False,False,initial failure,,
+76,addresses,two,True,True,1.30490945217,18032.1398425,148,False,False,initial failure,,
+76,addresses,rural,True,True,1.30490945217,18032.1398425,148,False,False,initial failure,,
+76,nominated,two,True,True,1.30490945217,18032.1398425,148,True,False,fragile,2,453 542
+76,nominated,rural,True,True,1.30490945217,18032.1398425,148,False,False,initial failure,,
+76,open,two,True,True,1.30490945217,18032.1398425,284,True,True,robust,0,
+76,open,rural,True,True,1.30490945217,18032.1398425,284,True,False,fragile,6,66 141 344 453 460 542
+77,grouped,two,True,True,1.69265495213,17964.5056088,141,False,False,initial failure,,
+77,grouped,rural,True,True,1.69265495213,17964.5056088,141,False,False,initial failure,,
+77,addresses,two,True,True,1.69265495213,17964.5056088,141,True,True,robust,0,
+77,addresses,rural,True,True,1.69265495213,17964.5056088,141,False,False,initial failure,,
+77,nominated,two,True,True,1.69265495213,17964.5056088,141,True,True,robust,0,
+77,nominated,rural,True,True,1.69265495213,17964.5056088,141,False,False,initial failure,,
+77,open,two,True,True,1.69265495213,17964.5056088,284,True,True,robust,0,
+77,open,rural,True,True,1.69265495213,17964.5056088,284,True,False,fragile,1,453
+78,grouped,two,True,False,1.63807231844,15724.1754603,148,False,False,initial failure,,
+78,grouped,rural,True,False,1.63807231844,15724.1754603,148,False,False,initial failure,,
+78,addresses,two,True,False,1.63807231844,15724.1754603,148,True,False,fragile,1,453
+78,addresses,rural,True,False,1.63807231844,15724.1754603,148,False,False,initial failure,,
+78,nominated,two,True,False,1.63807231844,15724.1754603,148,True,False,fragile,5,31 148 344 453 468
+78,nominated,rural,True,False,1.63807231844,15724.1754603,148,False,False,initial failure,,
+78,open,two,True,False,1.63807231844,15724.1754603,284,True,False,fragile,1,453
+78,open,rural,True,False,1.63807231844,15724.1754603,284,True,False,fragile,4,31 148 344 453
+79,grouped,two,True,True,1.70605672749,18305.8551004,158,False,False,initial failure,,
+79,grouped,rural,True,True,1.70605672749,18305.8551004,158,False,False,initial failure,,
+79,addresses,two,True,True,1.70605672749,18305.8551004,158,True,False,fragile,1,409
+79,addresses,rural,True,True,1.70605672749,18305.8551004,158,False,False,initial failure,,
+79,nominated,two,True,True,1.70605672749,18305.8551004,158,True,True,robust,0,
+79,nominated,rural,True,True,1.70605672749,18305.8551004,158,False,False,initial failure,,
+79,open,two,True,True,1.70605672749,18305.8551004,284,True,True,robust,0,
+79,open,rural,True,True,1.70605672749,18305.8551004,284,True,False,fragile,5,141 148 449 453 542
+80,grouped,two,True,False,2.39887417251,13466.8418223,158,False,False,initial failure,,
+80,grouped,rural,True,False,2.39887417251,13466.8418223,158,False,False,initial failure,,
+80,addresses,two,True,False,2.39887417251,13466.8418223,158,True,True,robust,0,
+80,addresses,rural,True,False,2.39887417251,13466.8418223,158,False,False,initial failure,,
+80,nominated,two,True,False,2.39887417251,13466.8418223,158,True,True,robust,0,
+80,nominated,rural,True,False,2.39887417251,13466.8418223,158,False,False,initial failure,,
+80,open,two,True,False,2.39887417251,13466.8418223,284,True,True,robust,0,
+80,open,rural,True,False,2.39887417251,13466.8418223,284,False,False,initial failure,,
+81,grouped,two,True,True,0.668374462962,17760.0397631,149,False,False,initial failure,,
+81,grouped,rural,True,True,0.668374462962,17760.0397631,149,False,False,initial failure,,
+81,addresses,two,True,True,0.668374462962,17760.0397631,149,True,False,fragile,1,409
+81,addresses,rural,True,True,0.668374462962,17760.0397631,149,True,False,fragile,4,141 404 409 554
+81,nominated,two,True,True,0.668374462962,17760.0397631,149,True,False,fragile,1,453
+81,nominated,rural,True,True,0.668374462962,17760.0397631,149,True,False,fragile,1,453
+81,open,two,True,True,0.668374462962,17760.0397631,284,True,True,robust,0,
+81,open,rural,True,True,0.668374462962,17760.0397631,284,True,True,robust,0,
+82,grouped,two,True,False,1.80717331669,15762.6858151,152,False,False,initial failure,,
+82,grouped,rural,True,False,1.80717331669,15762.6858151,152,False,False,initial failure,,
+82,addresses,two,True,False,1.80717331669,15762.6858151,152,True,False,fragile,1,314
+82,addresses,rural,True,False,1.80717331669,15762.6858151,152,False,False,initial failure,,
+82,nominated,two,True,False,1.80717331669,15762.6858151,152,True,True,robust,0,
+82,nominated,rural,True,False,1.80717331669,15762.6858151,152,False,False,initial failure,,
+82,open,two,True,False,1.80717331669,15762.6858151,284,True,True,robust,0,
+82,open,rural,True,False,1.80717331669,15762.6858151,284,True,False,fragile,1,141
+83,grouped,two,True,True,0.713896500695,15994.5526072,158,True,False,fragile,5,31 344 449 453 460
+83,grouped,rural,True,True,0.713896500695,15994.5526072,158,True,False,fragile,5,31 344 449 453 460
+83,addresses,two,True,True,0.713896500695,15994.5526072,158,True,True,robust,0,
+83,addresses,rural,True,True,0.713896500695,15994.5526072,158,True,False,fragile,1,141
+83,nominated,two,True,True,0.713896500695,15994.5526072,158,True,True,robust,0,
+83,nominated,rural,True,True,0.713896500695,15994.5526072,158,True,True,robust,0,
+83,open,two,True,True,0.713896500695,15994.5526072,284,True,True,robust,0,
+83,open,rural,True,True,0.713896500695,15994.5526072,284,True,True,robust,0,
+84,grouped,two,True,True,2.00918632726,19333.6120775,147,False,False,initial failure,,
+84,grouped,rural,True,True,2.00918632726,19333.6120775,147,False,False,initial failure,,
+84,addresses,two,True,True,2.00918632726,19333.6120775,147,True,False,fragile,1,409
+84,addresses,rural,True,True,2.00918632726,19333.6120775,147,False,False,initial failure,,
+84,nominated,two,True,True,2.00918632726,19333.6120775,147,True,False,fragile,1,542
+84,nominated,rural,True,True,2.00918632726,19333.6120775,147,False,False,initial failure,,
+84,open,two,True,True,2.00918632726,19333.6120775,284,True,True,robust,0,
+84,open,rural,True,True,2.00918632726,19333.6120775,284,False,False,initial failure,,
+85,grouped,two,True,True,1.93617394213,18703.6340816,155,False,False,initial failure,,
+85,grouped,rural,True,True,1.93617394213,18703.6340816,155,False,False,initial failure,,
+85,addresses,two,True,True,1.93617394213,18703.6340816,155,False,False,initial failure,,
+85,addresses,rural,True,True,1.93617394213,18703.6340816,155,False,False,initial failure,,
+85,nominated,two,True,True,1.93617394213,18703.6340816,155,False,False,initial failure,,
+85,nominated,rural,True,True,1.93617394213,18703.6340816,155,False,False,initial failure,,
+85,open,two,True,True,1.93617394213,18703.6340816,284,True,False,fragile,8,20 133 148 219 344 449 453 456
+85,open,rural,True,True,1.93617394213,18703.6340816,284,False,False,initial failure,,
+86,grouped,two,True,True,2.1836774865,17916.5025148,161,False,False,initial failure,,
+86,grouped,rural,True,True,2.1836774865,17916.5025148,161,False,False,initial failure,,
+86,addresses,two,True,True,2.1836774865,17916.5025148,161,True,False,fragile,2,219 544
+86,addresses,rural,True,True,2.1836774865,17916.5025148,161,False,False,initial failure,,
+86,nominated,two,True,True,2.1836774865,17916.5025148,161,True,False,fragile,3,344 449 542
+86,nominated,rural,True,True,2.1836774865,17916.5025148,161,False,False,initial failure,,
+86,open,two,True,True,2.1836774865,17916.5025148,284,True,True,robust,0,
+86,open,rural,True,True,2.1836774865,17916.5025148,284,False,False,initial failure,,
+87,grouped,two,True,True,0.903253647445,15346.8798429,156,False,False,initial failure,,
+87,grouped,rural,True,True,0.903253647445,15346.8798429,156,False,False,initial failure,,
+87,addresses,two,True,True,0.903253647445,15346.8798429,156,True,False,fragile,1,544
+87,addresses,rural,True,True,0.903253647445,15346.8798429,156,False,False,initial failure,,
+87,nominated,two,True,True,0.903253647445,15346.8798429,156,True,False,fragile,1,544
+87,nominated,rural,True,True,0.903253647445,15346.8798429,156,True,False,fragile,1,544
+87,open,two,True,True,0.903253647445,15346.8798429,284,True,False,fragile,1,544
+87,open,rural,True,True,0.903253647445,15346.8798429,284,True,False,fragile,1,544
+88,grouped,two,True,True,0.415082274766,17805.8672028,160,True,False,fragile,21,67 71 88 133 138 148 259 308 313 319 323 344 419 425 429 437 449 460 461 509 542
+88,grouped,rural,True,True,0.415082274766,17805.8672028,160,True,False,fragile,21,67 71 88 133 138 148 259 308 313 319 323 344 419 425 429 437 449 460 461 509 542
+88,addresses,two,True,True,0.415082274766,17805.8672028,160,True,False,fragile,2,409 542
+88,addresses,rural,True,True,0.415082274766,17805.8672028,160,True,False,fragile,2,409 542
+88,nominated,two,True,True,0.415082274766,17805.8672028,160,True,False,fragile,16,71 88 133 138 148 308 319 323 344 419 425 437 449 460 461 542
+88,nominated,rural,True,True,0.415082274766,17805.8672028,160,True,False,fragile,16,71 88 133 138 148 308 319 323 344 419 425 437 449 460 461 542
+88,open,two,True,True,0.415082274766,17805.8672028,284,True,False,fragile,1,542
+88,open,rural,True,True,0.415082274766,17805.8672028,284,True,False,fragile,1,542
+89,grouped,two,True,True,0.128225614429,18786.2428101,154,False,False,initial failure,,
+89,grouped,rural,True,True,0.128225614429,18786.2428101,154,False,False,initial failure,,
+89,addresses,two,True,True,0.128225614429,18786.2428101,154,True,False,fragile,1,447
+89,addresses,rural,True,True,0.128225614429,18786.2428101,154,True,False,fragile,1,447
+89,nominated,two,True,True,0.128225614429,18786.2428101,154,True,False,fragile,4,148 344 449 460
+89,nominated,rural,True,True,0.128225614429,18786.2428101,154,True,False,fragile,4,148 344 449 460
+89,open,two,True,True,0.128225614429,18786.2428101,284,True,True,robust,0,
+89,open,rural,True,True,0.128225614429,18786.2428101,284,True,True,robust,0,
+90,grouped,two,True,True,1.97679496896,16327.2300556,162,False,False,initial failure,,
+90,grouped,rural,True,True,1.97679496896,16327.2300556,162,False,False,initial failure,,
+90,addresses,two,True,True,1.97679496896,16327.2300556,162,True,False,fragile,9,98 103 133 148 168 219 449 468 542
+90,addresses,rural,True,True,1.97679496896,16327.2300556,162,False,False,initial failure,,
+90,nominated,two,True,True,1.97679496896,16327.2300556,162,True,False,fragile,20,58 71 98 103 133 138 148 168 219 273 308 321 403 429 437 449 461 468 509 542
+90,nominated,rural,True,True,1.97679496896,16327.2300556,162,False,False,initial failure,,
+90,open,two,True,True,1.97679496896,16327.2300556,284,True,False,fragile,5,103 148 449 468 542
+90,open,rural,True,True,1.97679496896,16327.2300556,284,False,False,initial failure,,
+91,grouped,two,True,True,2.12329480508,18323.6310895,161,False,False,initial failure,,
+91,grouped,rural,True,True,2.12329480508,18323.6310895,161,False,False,initial failure,,
+91,addresses,two,True,True,2.12329480508,18323.6310895,161,True,False,fragile,3,409 449 453
+91,addresses,rural,True,True,2.12329480508,18323.6310895,161,False,False,initial failure,,
+91,nominated,two,True,True,2.12329480508,18323.6310895,161,True,False,fragile,3,449 453 460
+91,nominated,rural,True,True,2.12329480508,18323.6310895,161,False,False,initial failure,,
+91,open,two,True,True,2.12329480508,18323.6310895,284,True,False,fragile,2,449 453
+91,open,rural,True,True,2.12329480508,18323.6310895,284,False,False,initial failure,,
+92,grouped,two,True,True,1.30314149533,16740.0740025,145,False,False,initial failure,,
+92,grouped,rural,True,True,1.30314149533,16740.0740025,145,False,False,initial failure,,
+92,addresses,two,True,True,1.30314149533,16740.0740025,145,True,False,fragile,2,219 542
+92,addresses,rural,True,True,1.30314149533,16740.0740025,145,False,False,initial failure,,
+92,nominated,two,True,True,1.30314149533,16740.0740025,145,True,False,fragile,26,20 58 71 98 104 109 133 138 214 273 308 319 323 344 371 419 429 435 437 460 461 464 468 542 549 554
+92,nominated,rural,True,True,1.30314149533,16740.0740025,145,False,False,initial failure,,
+92,open,two,True,True,1.30314149533,16740.0740025,284,True,False,fragile,1,542
+92,open,rural,True,True,1.30314149533,16740.0740025,284,True,False,fragile,4,141 344 460 542
+93,grouped,two,True,True,0.792431464628,16980.2032896,155,False,False,initial failure,,
+93,grouped,rural,True,True,0.792431464628,16980.2032896,155,False,False,initial failure,,
+93,addresses,two,True,True,0.792431464628,16980.2032896,155,False,False,initial failure,,
+93,addresses,rural,True,True,0.792431464628,16980.2032896,155,False,False,initial failure,,
+93,nominated,two,True,True,0.792431464628,16980.2032896,155,True,False,fragile,3,148 449 542
+93,nominated,rural,True,True,0.792431464628,16980.2032896,155,True,False,fragile,4,148 344 449 542
+93,open,two,True,True,0.792431464628,16980.2032896,284,True,True,robust,0,
+93,open,rural,True,True,0.792431464628,16980.2032896,284,True,False,fragile,1,542
+94,grouped,two,True,True,0.428480203767,18285.6793942,154,False,False,initial failure,,
+94,grouped,rural,True,True,0.428480203767,18285.6793942,154,False,False,initial failure,,
+94,addresses,two,True,True,0.428480203767,18285.6793942,154,False,False,initial failure,,
+94,addresses,rural,True,True,0.428480203767,18285.6793942,154,False,False,initial failure,,
+94,nominated,two,True,True,0.428480203767,18285.6793942,154,True,False,fragile,3,67 449 453
+94,nominated,rural,True,True,0.428480203767,18285.6793942,154,True,False,fragile,4,67 449 453 460
+94,open,two,True,True,0.428480203767,18285.6793942,284,True,False,fragile,1,67
+94,open,rural,True,True,0.428480203767,18285.6793942,284,True,False,fragile,1,67
+95,grouped,two,True,False,0.892858455918,15749.316786,158,False,False,initial failure,,
+95,grouped,rural,True,False,0.892858455918,15749.316786,158,False,False,initial failure,,
+95,addresses,two,True,False,0.892858455918,15749.316786,158,True,False,fragile,1,544
+95,addresses,rural,True,False,0.892858455918,15749.316786,158,False,False,initial failure,,
+95,nominated,two,True,False,0.892858455918,15749.316786,158,True,True,robust,0,
+95,nominated,rural,True,False,0.892858455918,15749.316786,158,True,True,robust,0,
+95,open,two,True,False,0.892858455918,15749.316786,284,True,True,robust,0,
+95,open,rural,True,False,0.892858455918,15749.316786,284,True,True,robust,0,
+96,grouped,two,True,False,2.48795061804,17377.9738944,151,False,False,initial failure,,
+96,grouped,rural,True,False,2.48795061804,17377.9738944,151,False,False,initial failure,,
+96,addresses,two,True,False,2.48795061804,17377.9738944,151,True,False,fragile,3,148 344 542
+96,addresses,rural,True,False,2.48795061804,17377.9738944,151,False,False,initial failure,,
+96,nominated,two,True,False,2.48795061804,17377.9738944,151,True,False,fragile,27,20 52 58 88 96 97 98 109 133 138 139 148 153 175 214 252 273 308 314 344 371 429 437 461 472 509 542
+96,nominated,rural,True,False,2.48795061804,17377.9738944,151,False,False,initial failure,,
+96,open,two,True,False,2.48795061804,17377.9738944,284,True,False,fragile,3,148 344 542
+96,open,rural,True,False,2.48795061804,17377.9738944,284,False,False,initial failure,,
+97,grouped,two,True,True,1.63023088618,14436.4926524,167,False,False,initial failure,,
+97,grouped,rural,True,True,1.63023088618,14436.4926524,167,False,False,initial failure,,
+97,addresses,two,True,True,1.63023088618,14436.4926524,167,True,False,fragile,1,314
+97,addresses,rural,True,True,1.63023088618,14436.4926524,167,False,False,initial failure,,
+97,nominated,two,True,True,1.63023088618,14436.4926524,167,True,True,robust,0,
+97,nominated,rural,True,True,1.63023088618,14436.4926524,167,False,False,initial failure,,
+97,open,two,True,True,1.63023088618,14436.4926524,284,True,True,robust,0,
+97,open,rural,True,True,1.63023088618,14436.4926524,284,True,False,fragile,12,20 71 141 308 314 319 321 404 435 437 460 468
+98,grouped,two,True,False,3.11931129311,15741.8674786,178,False,False,initial failure,,
+98,grouped,rural,True,False,3.11931129311,15741.8674786,178,False,False,initial failure,,
+98,addresses,two,True,False,3.11931129311,15741.8674786,178,True,False,fragile,3,219 314 453
+98,addresses,rural,True,False,3.11931129311,15741.8674786,178,False,False,initial failure,,
+98,nominated,two,True,False,3.11931129311,15741.8674786,178,True,False,fragile,3,148 344 453
+98,nominated,rural,True,False,3.11931129311,15741.8674786,178,False,False,initial failure,,
+98,open,two,True,False,3.11931129311,15741.8674786,284,True,False,fragile,1,453
+98,open,rural,True,False,3.11931129311,15741.8674786,284,False,False,initial failure,,
+99,grouped,two,True,True,2.11774822622,16657.6596727,157,False,False,initial failure,,
+99,grouped,rural,True,True,2.11774822622,16657.6596727,157,False,False,initial failure,,
+99,addresses,two,True,True,2.11774822622,16657.6596727,157,False,False,initial failure,,
+99,addresses,rural,True,True,2.11774822622,16657.6596727,157,False,False,initial failure,,
+99,nominated,two,True,True,2.11774822622,16657.6596727,157,True,False,fragile,6,219 344 430 449 456 460
+99,nominated,rural,True,True,2.11774822622,16657.6596727,157,False,False,initial failure,,
+99,open,two,True,True,2.11774822622,16657.6596727,284,True,False,fragile,3,219 430 456
+99,open,rural,True,True,2.11774822622,16657.6596727,284,True,False,fragile,21,66 133 141 184 219 229 308 321 344 404 419 425 430 435 449 456 459 460 461 468 554
+100,grouped,two,True,True,1.61037699544,15534.0509547,153,True,False,fragile,12,1 20 67 98 133 148 223 317 344 447 449 468
+100,grouped,rural,True,True,1.61037699544,15534.0509547,153,False,False,initial failure,,
+100,addresses,two,True,True,1.61037699544,15534.0509547,153,True,False,fragile,1,544
+100,addresses,rural,True,True,1.61037699544,15534.0509547,153,False,False,initial failure,,
+100,nominated,two,True,True,1.61037699544,15534.0509547,153,True,True,robust,0,
+100,nominated,rural,True,True,1.61037699544,15534.0509547,153,False,False,initial failure,,
+100,open,two,True,True,1.61037699544,15534.0509547,284,True,True,robust,0,
+100,open,rural,True,True,1.61037699544,15534.0509547,284,True,True,robust,0,
+101,grouped,two,True,True,1.85607750636,17326.738316,157,False,False,initial failure,,
+101,grouped,rural,True,True,1.85607750636,17326.738316,157,False,False,initial failure,,
+101,addresses,two,True,True,1.85607750636,17326.738316,157,False,False,initial failure,,
+101,addresses,rural,True,True,1.85607750636,17326.738316,157,False,False,initial failure,,
+101,nominated,two,True,True,1.85607750636,17326.738316,157,True,False,fragile,3,219 453 542
+101,nominated,rural,True,True,1.85607750636,17326.738316,157,False,False,initial failure,,
+101,open,two,True,True,1.85607750636,17326.738316,284,True,False,fragile,1,219
+101,open,rural,True,True,1.85607750636,17326.738316,284,False,False,initial failure,,
+102,grouped,two,True,False,2.58120671444,18920.2438968,158,False,False,initial failure,,
+102,grouped,rural,True,False,2.58120671444,18920.2438968,158,False,False,initial failure,,
+102,addresses,two,True,False,2.58120671444,18920.2438968,158,True,False,fragile,4,314 449 453 542
+102,addresses,rural,True,False,2.58120671444,18920.2438968,158,False,False,initial failure,,
+102,nominated,two,True,False,2.58120671444,18920.2438968,158,True,False,fragile,10,20 98 133 148 314 344 435 449 453 542
+102,nominated,rural,True,False,2.58120671444,18920.2438968,158,False,False,initial failure,,
+102,open,two,True,False,2.58120671444,18920.2438968,284,True,False,fragile,4,314 449 453 542
+102,open,rural,True,False,2.58120671444,18920.2438968,284,False,False,initial failure,,
+103,grouped,two,True,True,1.32796960761,15775.369352,151,False,False,initial failure,,
+103,grouped,rural,True,True,1.32796960761,15775.369352,151,False,False,initial failure,,
+103,addresses,two,True,True,1.32796960761,15775.369352,151,True,False,fragile,3,360 453 542
+103,addresses,rural,True,True,1.32796960761,15775.369352,151,False,False,initial failure,,
+103,nominated,two,True,True,1.32796960761,15775.369352,151,True,False,fragile,6,133 344 360 435 453 542
+103,nominated,rural,True,True,1.32796960761,15775.369352,151,True,False,fragile,27,15 58 109 133 138 141 153 168 175 184 218 253 273 308 313 344 360 371 404 419 429 435 453 461 464 472 542
+103,open,two,True,True,1.32796960761,15775.369352,284,True,False,fragile,3,360 453 542
+103,open,rural,True,True,1.32796960761,15775.369352,284,True,False,fragile,4,344 360 453 542
+104,grouped,two,True,False,2.59414762797,19634.7972759,157,False,False,initial failure,,
+104,grouped,rural,True,False,2.59414762797,19634.7972759,157,False,False,initial failure,,
+104,addresses,two,True,False,2.59414762797,19634.7972759,157,True,False,fragile,1,314
+104,addresses,rural,True,False,2.59414762797,19634.7972759,157,False,False,initial failure,,
+104,nominated,two,True,False,2.59414762797,19634.7972759,157,True,False,fragile,3,314 449 542
+104,nominated,rural,True,False,2.59414762797,19634.7972759,157,False,False,initial failure,,
+104,open,two,True,False,2.59414762797,19634.7972759,284,True,False,fragile,1,314
+104,open,rural,True,False,2.59414762797,19634.7972759,284,False,False,initial failure,,
+105,grouped,two,True,True,1.09929523508,18533.0088593,166,False,False,initial failure,,
+105,grouped,rural,True,True,1.09929523508,18533.0088593,166,False,False,initial failure,,
+105,addresses,two,True,True,1.09929523508,18533.0088593,166,True,True,robust,0,
+105,addresses,rural,True,True,1.09929523508,18533.0088593,166,False,False,initial failure,,
+105,nominated,two,True,True,1.09929523508,18533.0088593,166,True,True,robust,0,
+105,nominated,rural,True,True,1.09929523508,18533.0088593,166,True,True,robust,0,
+105,open,two,True,True,1.09929523508,18533.0088593,284,True,True,robust,0,
+105,open,rural,True,True,1.09929523508,18533.0088593,284,True,True,robust,0,
+106,grouped,two,True,True,0.440328471843,17225.7575587,163,False,False,initial failure,,
+106,grouped,rural,True,True,0.440328471843,17225.7575587,163,False,False,initial failure,,
+106,addresses,two,True,True,0.440328471843,17225.7575587,163,True,True,robust,0,
+106,addresses,rural,True,True,0.440328471843,17225.7575587,163,False,False,initial failure,,
+106,nominated,two,True,True,0.440328471843,17225.7575587,163,True,False,fragile,1,148
+106,nominated,rural,True,True,0.440328471843,17225.7575587,163,True,False,fragile,2,148 344
+106,open,two,True,True,0.440328471843,17225.7575587,284,True,True,robust,0,
+106,open,rural,True,True,0.440328471843,17225.7575587,284,True,True,robust,0,
+107,grouped,two,True,True,1.38345497489,15814.3441607,144,False,False,initial failure,,
+107,grouped,rural,True,True,1.38345497489,15814.3441607,144,False,False,initial failure,,
+107,addresses,two,True,True,1.38345497489,15814.3441607,144,True,False,fragile,2,360 456
+107,addresses,rural,True,True,1.38345497489,15814.3441607,144,False,False,initial failure,,
+107,nominated,two,True,True,1.38345497489,15814.3441607,144,True,False,fragile,1,449
+107,nominated,rural,True,True,1.38345497489,15814.3441607,144,False,False,initial failure,,
+107,open,two,True,True,1.38345497489,15814.3441607,284,True,True,robust,0,
+107,open,rural,True,True,1.38345497489,15814.3441607,284,True,False,fragile,12,20 133 148 184 218 308 344 417 419 437 449 468
+108,grouped,two,True,True,0.0140503149794,18546.6567763,151,False,False,initial failure,,
+108,grouped,rural,True,True,0.0140503149794,18546.6567763,151,False,False,initial failure,,
+108,addresses,two,True,True,0.0140503149794,18546.6567763,151,True,False,fragile,1,544
+108,addresses,rural,True,True,0.0140503149794,18546.6567763,151,True,False,fragile,1,544
+108,nominated,two,True,True,0.0140503149794,18546.6567763,151,True,True,robust,0,
+108,nominated,rural,True,True,0.0140503149794,18546.6567763,151,True,True,robust,0,
+108,open,two,True,True,0.0140503149794,18546.6567763,284,True,True,robust,0,
+108,open,rural,True,True,0.0140503149794,18546.6567763,284,True,True,robust,0,
+109,grouped,two,True,False,2.63182435349,15994.0673241,165,True,False,fragile,24,20 31 58 71 97 103 109 133 138 153 253 273 308 314 319 321 344 425 429 437 453 461 509 554
+109,grouped,rural,True,False,2.63182435349,15994.0673241,165,False,False,initial failure,,
+109,addresses,two,True,False,2.63182435349,15994.0673241,165,True,False,fragile,2,314 344
+109,addresses,rural,True,False,2.63182435349,15994.0673241,165,False,False,initial failure,,
+109,nominated,two,True,False,2.63182435349,15994.0673241,165,True,False,fragile,3,314 344 453
+109,nominated,rural,True,False,2.63182435349,15994.0673241,165,False,False,initial failure,,
+109,open,two,True,False,2.63182435349,15994.0673241,284,True,False,fragile,2,314 344
+109,open,rural,True,False,2.63182435349,15994.0673241,284,False,False,initial failure,,
+110,grouped,two,True,False,2.24400074153,18331.6990806,160,False,False,initial failure,,
+110,grouped,rural,True,False,2.24400074153,18331.6990806,160,False,False,initial failure,,
+110,addresses,two,True,False,2.24400074153,18331.6990806,160,True,False,fragile,1,314
+110,addresses,rural,True,False,2.24400074153,18331.6990806,160,False,False,initial failure,,
+110,nominated,two,True,False,2.24400074153,18331.6990806,160,True,False,fragile,1,314
+110,nominated,rural,True,False,2.24400074153,18331.6990806,160,False,False,initial failure,,
+110,open,two,True,False,2.24400074153,18331.6990806,284,True,False,fragile,1,314
+110,open,rural,True,False,2.24400074153,18331.6990806,284,False,False,initial failure,,
+111,grouped,two,True,True,1.31397454458,16732.1604814,161,False,False,initial failure,,
+111,grouped,rural,True,True,1.31397454458,16732.1604814,161,False,False,initial failure,,
+111,addresses,two,True,True,1.31397454458,16732.1604814,161,True,False,fragile,1,219
+111,addresses,rural,True,True,1.31397454458,16732.1604814,161,False,False,initial failure,,
+111,nominated,two,True,True,1.31397454458,16732.1604814,161,True,True,robust,0,
+111,nominated,rural,True,True,1.31397454458,16732.1604814,161,False,False,initial failure,,
+111,open,two,True,True,1.31397454458,16732.1604814,284,True,True,robust,0,
+111,open,rural,True,True,1.31397454458,16732.1604814,284,True,True,robust,0,
+112,grouped,two,True,True,0.727668118958,16177.7321214,153,False,False,initial failure,,
+112,grouped,rural,True,True,0.727668118958,16177.7321214,153,False,False,initial failure,,
+112,addresses,two,True,True,0.727668118958,16177.7321214,153,True,False,fragile,2,1 449
+112,addresses,rural,True,True,0.727668118958,16177.7321214,153,True,False,fragile,6,1 15 141 218 389 449
+112,nominated,two,True,True,0.727668118958,16177.7321214,153,True,False,fragile,6,20 88 435 449 460 468
+112,nominated,rural,True,True,0.727668118958,16177.7321214,153,True,False,fragile,6,20 88 435 449 460 468
+112,open,two,True,True,0.727668118958,16177.7321214,284,True,False,fragile,1,449
+112,open,rural,True,True,0.727668118958,16177.7321214,284,True,False,fragile,1,449
+113,grouped,two,True,True,0.784154596954,16327.4013338,159,False,False,initial failure,,
+113,grouped,rural,True,True,0.784154596954,16327.4013338,159,False,False,initial failure,,
+113,addresses,two,True,True,0.784154596954,16327.4013338,159,True,False,fragile,1,409
+113,addresses,rural,True,True,0.784154596954,16327.4013338,159,False,False,initial failure,,
+113,nominated,two,True,True,0.784154596954,16327.4013338,159,True,True,robust,0,
+113,nominated,rural,True,True,0.784154596954,16327.4013338,159,True,False,fragile,6,55 218 404 410 542 554
+113,open,two,True,True,0.784154596954,16327.4013338,284,True,True,robust,0,
+113,open,rural,True,True,0.784154596954,16327.4013338,284,True,False,fragile,1,542
+114,grouped,two,True,True,1.06064305621,14741.3432069,150,False,False,initial failure,,
+114,grouped,rural,True,True,1.06064305621,14741.3432069,150,False,False,initial failure,,
+114,addresses,two,True,True,1.06064305621,14741.3432069,150,True,False,fragile,3,219 453 472
+114,addresses,rural,True,True,1.06064305621,14741.3432069,150,False,False,initial failure,,
+114,nominated,two,True,True,1.06064305621,14741.3432069,150,True,False,fragile,4,133 148 453 460
+114,nominated,rural,True,True,1.06064305621,14741.3432069,150,True,False,fragile,35,55 66 88 96 97 109 133 134 138 141 148 151 174 218 219 253 273 295 308 321 346 371 404 406 419 435 437 453 460 461 464 472 482 509 549
+114,open,two,True,True,1.06064305621,14741.3432069,284,True,True,robust,0,
+114,open,rural,True,True,1.06064305621,14741.3432069,284,True,False,fragile,1,453
+115,grouped,two,True,True,2.17557577831,13878.8494801,153,False,False,initial failure,,
+115,grouped,rural,True,True,2.17557577831,13878.8494801,153,False,False,initial failure,,
+115,addresses,two,True,True,2.17557577831,13878.8494801,153,True,False,fragile,3,219 447 544
+115,addresses,rural,True,True,2.17557577831,13878.8494801,153,False,False,initial failure,,
+115,nominated,two,True,True,2.17557577831,13878.8494801,153,True,True,robust,0,
+115,nominated,rural,True,True,2.17557577831,13878.8494801,153,False,False,initial failure,,
+115,open,two,True,True,2.17557577831,13878.8494801,284,True,True,robust,0,
+115,open,rural,True,True,2.17557577831,13878.8494801,284,False,False,initial failure,,
+116,grouped,two,False,False,0,17105.564515,155,True,False,fragile,24,20 58 71 88 97 98 109 133 138 252 273 308 321 323 344 372 417 435 449 460 487 509 542 554
+116,grouped,rural,False,False,0,17105.564515,155,True,False,fragile,24,20 58 71 88 97 98 109 133 138 252 273 308 321 323 344 372 417 435 449 460 487 509 542 554
+116,addresses,two,False,False,0,17105.564515,155,True,True,robust,0,
+116,addresses,rural,False,False,0,17105.564515,155,True,True,robust,0,
+116,nominated,two,False,False,0,17105.564515,155,True,False,fragile,1,542
+116,nominated,rural,False,False,0,17105.564515,155,True,False,fragile,1,542
+116,open,two,False,False,0,17105.564515,284,True,True,robust,0,
+116,open,rural,False,False,0,17105.564515,284,True,True,robust,0,
+117,grouped,two,False,False,0,18446.8480731,165,True,True,robust,0,
+117,grouped,rural,False,False,0,18446.8480731,165,True,True,robust,0,
+117,addresses,two,False,False,0,18446.8480731,165,True,True,robust,0,
+117,addresses,rural,False,False,0,18446.8480731,165,True,True,robust,0,
+117,nominated,two,False,False,0,18446.8480731,165,True,True,robust,0,
+117,nominated,rural,False,False,0,18446.8480731,165,True,True,robust,0,
+117,open,two,False,False,0,18446.8480731,284,True,True,robust,0,
+117,open,rural,False,False,0,18446.8480731,284,True,True,robust,0,
+118,grouped,two,True,True,0.723869441752,16409.4202411,158,False,False,initial failure,,
+118,grouped,rural,True,True,0.723869441752,16409.4202411,158,False,False,initial failure,,
+118,addresses,two,True,True,0.723869441752,16409.4202411,158,True,False,fragile,1,409
+118,addresses,rural,True,True,0.723869441752,16409.4202411,158,True,False,fragile,2,141 409
+118,nominated,two,True,True,0.723869441752,16409.4202411,158,True,True,robust,0,
+118,nominated,rural,True,True,0.723869441752,16409.4202411,158,True,True,robust,0,
+118,open,two,True,True,0.723869441752,16409.4202411,284,True,True,robust,0,
+118,open,rural,True,True,0.723869441752,16409.4202411,284,True,True,robust,0,
+119,grouped,two,True,True,1.33117050427,16684.0813426,147,False,False,initial failure,,
+119,grouped,rural,True,True,1.33117050427,16684.0813426,147,False,False,initial failure,,
+119,addresses,two,True,True,1.33117050427,16684.0813426,147,True,False,fragile,1,219
+119,addresses,rural,True,True,1.33117050427,16684.0813426,147,False,False,initial failure,,
+119,nominated,two,True,True,1.33117050427,16684.0813426,147,True,False,fragile,1,219
+119,nominated,rural,True,True,1.33117050427,16684.0813426,147,True,False,fragile,1,219
+119,open,two,True,True,1.33117050427,16684.0813426,284,True,False,fragile,1,219
+119,open,rural,True,True,1.33117050427,16684.0813426,284,True,False,fragile,1,219
+120,grouped,two,True,False,2.51777230248,15157.7856556,149,False,False,initial failure,,
+120,grouped,rural,True,False,2.51777230248,15157.7856556,149,False,False,initial failure,,
+120,addresses,two,True,False,2.51777230248,15157.7856556,149,True,False,fragile,1,314
+120,addresses,rural,True,False,2.51777230248,15157.7856556,149,False,False,initial failure,,
+120,nominated,two,True,False,2.51777230248,15157.7856556,149,True,False,fragile,1,314
+120,nominated,rural,True,False,2.51777230248,15157.7856556,149,False,False,initial failure,,
+120,open,two,True,False,2.51777230248,15157.7856556,284,True,False,fragile,1,314
+120,open,rural,True,False,2.51777230248,15157.7856556,284,False,False,initial failure,,
+121,grouped,two,True,True,2.00446718317,17051.9357006,148,False,False,initial failure,,
+121,grouped,rural,True,True,2.00446718317,17051.9357006,148,False,False,initial failure,,
+121,addresses,two,True,True,2.00446718317,17051.9357006,148,True,False,fragile,5,140 219 447 449 453
+121,addresses,rural,True,True,2.00446718317,17051.9357006,148,False,False,initial failure,,
+121,nominated,two,True,True,2.00446718317,17051.9357006,148,True,False,fragile,3,219 449 453
+121,nominated,rural,True,True,2.00446718317,17051.9357006,148,False,False,initial failure,,
+121,open,two,True,True,2.00446718317,17051.9357006,284,True,False,fragile,2,219 453
+121,open,rural,True,True,2.00446718317,17051.9357006,284,False,False,initial failure,,
+122,grouped,two,False,False,0,20097.2126882,148,False,False,initial failure,,
+122,grouped,rural,False,False,0,20097.2126882,148,False,False,initial failure,,
+122,addresses,two,False,False,0,20097.2126882,148,True,True,robust,0,
+122,addresses,rural,False,False,0,20097.2126882,148,True,True,robust,0,
+122,nominated,two,False,False,0,20097.2126882,148,True,False,fragile,16,20 88 133 148 214 308 321 344 417 435 449 453 460 461 468 542
+122,nominated,rural,False,False,0,20097.2126882,148,True,False,fragile,16,20 88 133 148 214 308 321 344 417 435 449 453 460 461 468 542
+122,open,two,False,False,0,20097.2126882,284,True,True,robust,0,
+122,open,rural,False,False,0,20097.2126882,284,True,True,robust,0,
+123,grouped,two,True,True,1.74391389405,15551.8081371,157,False,False,initial failure,,
+123,grouped,rural,True,True,1.74391389405,15551.8081371,157,False,False,initial failure,,
+123,addresses,two,True,True,1.74391389405,15551.8081371,157,False,False,initial failure,,
+123,addresses,rural,True,True,1.74391389405,15551.8081371,157,False,False,initial failure,,
+123,nominated,two,True,True,1.74391389405,15551.8081371,157,True,True,robust,0,
+123,nominated,rural,True,True,1.74391389405,15551.8081371,157,False,False,initial failure,,
+123,open,two,True,True,1.74391389405,15551.8081371,284,True,True,robust,0,
+123,open,rural,True,True,1.74391389405,15551.8081371,284,False,False,initial failure,,
+124,grouped,two,True,True,1.70159455336,17915.0524358,156,False,False,initial failure,,
+124,grouped,rural,True,True,1.70159455336,17915.0524358,156,False,False,initial failure,,
+124,addresses,two,True,True,1.70159455336,17915.0524358,156,True,False,fragile,1,409
+124,addresses,rural,True,True,1.70159455336,17915.0524358,156,False,False,initial failure,,
+124,nominated,two,True,True,1.70159455336,17915.0524358,156,True,True,robust,0,
+124,nominated,rural,True,True,1.70159455336,17915.0524358,156,False,False,initial failure,,
+124,open,two,True,True,1.70159455336,17915.0524358,284,True,True,robust,0,
+124,open,rural,True,True,1.70159455336,17915.0524358,284,True,False,fragile,2,141 542
+125,grouped,two,True,True,0.730011104289,15599.7432456,149,False,False,initial failure,,
+125,grouped,rural,True,True,0.730011104289,15599.7432456,149,False,False,initial failure,,
+125,addresses,two,True,True,0.730011104289,15599.7432456,149,False,False,initial failure,,
+125,addresses,rural,True,True,0.730011104289,15599.7432456,149,False,False,initial failure,,
+125,nominated,two,True,True,0.730011104289,15599.7432456,149,True,False,fragile,4,344 360 449 460
+125,nominated,rural,True,True,0.730011104289,15599.7432456,149,True,False,fragile,4,344 360 449 460
+125,open,two,True,True,0.730011104289,15599.7432456,284,True,False,fragile,1,360
+125,open,rural,True,True,0.730011104289,15599.7432456,284,True,False,fragile,1,360
+126,grouped,two,True,False,1.64733496316,15840.9195717,145,False,False,initial failure,,
+126,grouped,rural,True,False,1.64733496316,15840.9195717,145,False,False,initial failure,,
+126,addresses,two,True,False,1.64733496316,15840.9195717,145,True,False,fragile,2,314 435
+126,addresses,rural,True,False,1.64733496316,15840.9195717,145,False,False,initial failure,,
+126,nominated,two,True,False,1.64733496316,15840.9195717,145,True,False,fragile,2,314 449
+126,nominated,rural,True,False,1.64733496316,15840.9195717,145,False,False,initial failure,,
+126,open,two,True,False,1.64733496316,15840.9195717,284,True,False,fragile,1,314
+126,open,rural,True,False,1.64733496316,15840.9195717,284,True,False,fragile,2,314 449
+127,grouped,two,True,True,1.54729581645,16053.4496699,169,False,False,initial failure,,
+127,grouped,rural,True,True,1.54729581645,16053.4496699,169,False,False,initial failure,,
+127,addresses,two,True,True,1.54729581645,16053.4496699,169,True,False,fragile,1,542
+127,addresses,rural,True,True,1.54729581645,16053.4496699,169,False,False,initial failure,,
+127,nominated,two,True,True,1.54729581645,16053.4496699,169,True,False,fragile,1,542
+127,nominated,rural,True,True,1.54729581645,16053.4496699,169,False,False,initial failure,,
+127,open,two,True,True,1.54729581645,16053.4496699,284,True,False,fragile,1,542
+127,open,rural,True,True,1.54729581645,16053.4496699,284,False,False,initial failure,,
+128,grouped,two,True,True,0.687900162964,16263.3756734,152,False,False,initial failure,,
+128,grouped,rural,True,True,0.687900162964,16263.3756734,152,False,False,initial failure,,
+128,addresses,two,True,True,0.687900162964,16263.3756734,152,False,False,initial failure,,
+128,addresses,rural,True,True,0.687900162964,16263.3756734,152,False,False,initial failure,,
+128,nominated,two,True,True,0.687900162964,16263.3756734,152,True,False,fragile,2,453 456
+128,nominated,rural,True,True,0.687900162964,16263.3756734,152,True,False,fragile,2,453 456
+128,open,two,True,True,0.687900162964,16263.3756734,284,True,False,fragile,1,456
+128,open,rural,True,True,0.687900162964,16263.3756734,284,True,False,fragile,1,456
+129,grouped,two,True,True,1.72645617428,18590.3266771,149,False,False,initial failure,,
+129,grouped,rural,True,True,1.72645617428,18590.3266771,149,False,False,initial failure,,
+129,addresses,two,True,True,1.72645617428,18590.3266771,149,True,True,robust,0,
+129,addresses,rural,True,True,1.72645617428,18590.3266771,149,False,False,initial failure,,
+129,nominated,two,True,True,1.72645617428,18590.3266771,149,True,True,robust,0,
+129,nominated,rural,True,True,1.72645617428,18590.3266771,149,False,False,initial failure,,
+129,open,two,True,True,1.72645617428,18590.3266771,284,True,True,robust,0,
+129,open,rural,True,True,1.72645617428,18590.3266771,284,False,False,initial failure,,
+130,grouped,two,True,False,2.38297678723,16953.6905105,173,False,False,initial failure,,
+130,grouped,rural,True,False,2.38297678723,16953.6905105,173,False,False,initial failure,,
+130,addresses,two,True,False,2.38297678723,16953.6905105,173,True,False,fragile,5,103 323 344 453 460
+130,addresses,rural,True,False,2.38297678723,16953.6905105,173,False,False,initial failure,,
+130,nominated,two,True,False,2.38297678723,16953.6905105,173,False,False,initial failure,,
+130,nominated,rural,True,False,2.38297678723,16953.6905105,173,False,False,initial failure,,
+130,open,two,True,False,2.38297678723,16953.6905105,284,True,False,fragile,4,103 344 453 460
+130,open,rural,True,False,2.38297678723,16953.6905105,284,False,False,initial failure,,
+131,grouped,two,True,True,0.451410838124,14347.0973142,157,False,False,initial failure,,
+131,grouped,rural,True,True,0.451410838124,14347.0973142,157,False,False,initial failure,,
+131,addresses,two,True,True,0.451410838124,14347.0973142,157,True,False,fragile,2,409 449
+131,addresses,rural,True,True,0.451410838124,14347.0973142,157,False,False,initial failure,,
+131,nominated,two,True,True,0.451410838124,14347.0973142,157,True,False,fragile,1,449
+131,nominated,rural,True,True,0.451410838124,14347.0973142,157,True,False,fragile,1,449
+131,open,two,True,True,0.451410838124,14347.0973142,284,True,False,fragile,1,449
+131,open,rural,True,True,0.451410838124,14347.0973142,284,True,False,fragile,1,449
+132,grouped,two,True,True,0.410857810093,18508.4192716,155,False,False,initial failure,,
+132,grouped,rural,True,True,0.410857810093,18508.4192716,155,False,False,initial failure,,
+132,addresses,two,True,True,0.410857810093,18508.4192716,155,True,False,fragile,1,1
+132,addresses,rural,True,True,0.410857810093,18508.4192716,155,True,False,fragile,1,1
+132,nominated,two,True,True,0.410857810093,18508.4192716,155,True,True,robust,0,
+132,nominated,rural,True,True,0.410857810093,18508.4192716,155,True,True,robust,0,
+132,open,two,True,True,0.410857810093,18508.4192716,284,True,True,robust,0,
+132,open,rural,True,True,0.410857810093,18508.4192716,284,True,True,robust,0,
+133,grouped,two,True,True,0.705280048643,16678.6137217,163,False,False,initial failure,,
+133,grouped,rural,True,True,0.705280048643,16678.6137217,163,False,False,initial failure,,
+133,addresses,two,True,True,0.705280048643,16678.6137217,163,False,False,initial failure,,
+133,addresses,rural,True,True,0.705280048643,16678.6137217,163,False,False,initial failure,,
+133,nominated,two,True,True,0.705280048643,16678.6137217,163,False,False,initial failure,,
+133,nominated,rural,True,True,0.705280048643,16678.6137217,163,False,False,initial failure,,
+133,open,two,True,True,0.705280048643,16678.6137217,284,True,False,fragile,4,148 344 449 456
+133,open,rural,True,True,0.705280048643,16678.6137217,284,True,False,fragile,7,20 133 148 214 344 449 456
+134,grouped,two,True,True,0.0139903034532,18229.5374299,155,False,False,initial failure,,
+134,grouped,rural,True,True,0.0139903034532,18229.5374299,155,False,False,initial failure,,
+134,addresses,two,True,True,0.0139903034532,18229.5374299,155,True,False,fragile,1,1
+134,addresses,rural,True,True,0.0139903034532,18229.5374299,155,True,False,fragile,1,1
+134,nominated,two,True,True,0.0139903034532,18229.5374299,155,True,False,fragile,2,453 542
+134,nominated,rural,True,True,0.0139903034532,18229.5374299,155,True,False,fragile,2,453 542
+134,open,two,True,True,0.0139903034532,18229.5374299,284,True,True,robust,0,
+134,open,rural,True,True,0.0139903034532,18229.5374299,284,True,True,robust,0,
+135,grouped,two,True,True,0.417064837541,17666.1220447,155,False,False,initial failure,,
+135,grouped,rural,True,True,0.417064837541,17666.1220447,155,False,False,initial failure,,
+135,addresses,two,True,True,0.417064837541,17666.1220447,155,True,False,fragile,1,409
+135,addresses,rural,True,True,0.417064837541,17666.1220447,155,True,False,fragile,2,141 409
+135,nominated,two,True,True,0.417064837541,17666.1220447,155,True,False,fragile,3,344 453 460
+135,nominated,rural,True,True,0.417064837541,17666.1220447,155,True,False,fragile,3,344 453 460
+135,open,two,True,True,0.417064837541,17666.1220447,284,True,True,robust,0,
+135,open,rural,True,True,0.417064837541,17666.1220447,284,True,True,robust,0,
+136,grouped,two,True,True,1.09467391166,16053.2558902,149,False,False,initial failure,,
+136,grouped,rural,True,True,1.09467391166,16053.2558902,149,False,False,initial failure,,
+136,addresses,two,True,True,1.09467391166,16053.2558902,149,False,False,initial failure,,
+136,addresses,rural,True,True,1.09467391166,16053.2558902,149,False,False,initial failure,,
+136,nominated,two,True,True,1.09467391166,16053.2558902,149,True,True,robust,0,
+136,nominated,rural,True,True,1.09467391166,16053.2558902,149,True,False,fragile,7,15 55 66 218 389 404 519
+136,open,two,True,True,1.09467391166,16053.2558902,284,True,True,robust,0,
+136,open,rural,True,True,1.09467391166,16053.2558902,284,True,True,robust,0,
+137,grouped,two,True,True,0.413542584644,17235.9370243,151,False,False,initial failure,,
+137,grouped,rural,True,True,0.413542584644,17235.9370243,151,False,False,initial failure,,
+137,addresses,two,True,True,0.413542584644,17235.9370243,151,True,True,robust,0,
+137,addresses,rural,True,True,0.413542584644,17235.9370243,151,True,False,fragile,3,218 384 404
+137,nominated,two,True,True,0.413542584644,17235.9370243,151,True,False,fragile,2,453 542
+137,nominated,rural,True,True,0.413542584644,17235.9370243,151,True,False,fragile,2,453 542
+137,open,two,True,True,0.413542584644,17235.9370243,284,True,True,robust,0,
+137,open,rural,True,True,0.413542584644,17235.9370243,284,True,True,robust,0,
+138,grouped,two,True,True,0.415406330716,15325.6013664,171,True,False,fragile,8,20 31 148 214 344 435 460 468
+138,grouped,rural,True,True,0.415406330716,15325.6013664,171,True,False,fragile,9,20 31 141 148 214 344 435 460 468
+138,addresses,two,True,True,0.415406330716,15325.6013664,171,True,True,robust,0,
+138,addresses,rural,True,True,0.415406330716,15325.6013664,171,True,False,fragile,2,141 554
+138,nominated,two,True,True,0.415406330716,15325.6013664,171,True,True,robust,0,
+138,nominated,rural,True,True,0.415406330716,15325.6013664,171,True,True,robust,0,
+138,open,two,True,True,0.415406330716,15325.6013664,284,True,True,robust,0,
+138,open,rural,True,True,0.415406330716,15325.6013664,284,True,True,robust,0,
+139,grouped,two,False,False,0,16380.1011537,137,False,False,initial failure,,
+139,grouped,rural,False,False,0,16380.1011537,137,False,False,initial failure,,
+139,addresses,two,False,False,0,16380.1011537,137,True,False,fragile,1,449
+139,addresses,rural,False,False,0,16380.1011537,137,True,False,fragile,1,449
+139,nominated,two,False,False,0,16380.1011537,137,True,False,fragile,3,344 449 460
+139,nominated,rural,False,False,0,16380.1011537,137,True,False,fragile,3,344 449 460
+139,open,two,False,False,0,16380.1011537,284,True,True,robust,0,
+139,open,rural,False,False,0,16380.1011537,284,True,True,robust,0,
+140,grouped,two,True,True,1.73555810989,16165.7799473,160,False,False,initial failure,,
+140,grouped,rural,True,True,1.73555810989,16165.7799473,160,False,False,initial failure,,
+140,addresses,two,True,True,1.73555810989,16165.7799473,160,False,False,initial failure,,
+140,addresses,rural,True,True,1.73555810989,16165.7799473,160,False,False,initial failure,,
+140,nominated,two,True,True,1.73555810989,16165.7799473,160,True,False,fragile,2,219 456
+140,nominated,rural,True,True,1.73555810989,16165.7799473,160,False,False,initial failure,,
+140,open,two,True,True,1.73555810989,16165.7799473,284,True,False,fragile,2,219 456
+140,open,rural,True,True,1.73555810989,16165.7799473,284,False,False,initial failure,,
+141,grouped,two,True,True,0.421280976016,18150.5572255,145,False,False,initial failure,,
+141,grouped,rural,True,True,0.421280976016,18150.5572255,145,False,False,initial failure,,
+141,addresses,two,True,True,0.421280976016,18150.5572255,145,True,False,fragile,1,544
+141,addresses,rural,True,True,0.421280976016,18150.5572255,145,True,False,fragile,1,544
+141,nominated,two,True,True,0.421280976016,18150.5572255,145,True,True,robust,0,
+141,nominated,rural,True,True,0.421280976016,18150.5572255,145,True,True,robust,0,
+141,open,two,True,True,0.421280976016,18150.5572255,284,True,True,robust,0,
+141,open,rural,True,True,0.421280976016,18150.5572255,284,True,True,robust,0,
+142,grouped,two,True,True,0.730845594872,16311.4576648,162,False,False,initial failure,,
+142,grouped,rural,True,True,0.730845594872,16311.4576648,162,False,False,initial failure,,
+142,addresses,two,True,True,0.730845594872,16311.4576648,162,False,False,initial failure,,
+142,addresses,rural,True,True,0.730845594872,16311.4576648,162,False,False,initial failure,,
+142,nominated,two,True,True,0.730845594872,16311.4576648,162,True,False,fragile,1,360
+142,nominated,rural,True,True,0.730845594872,16311.4576648,162,True,False,fragile,1,360
+142,open,two,True,True,0.730845594872,16311.4576648,284,True,False,fragile,1,360
+142,open,rural,True,True,0.730845594872,16311.4576648,284,True,False,fragile,1,360
+143,grouped,two,True,True,0.420299429727,16588.505271,148,False,False,initial failure,,
+143,grouped,rural,True,True,0.420299429727,16588.505271,148,False,False,initial failure,,
+143,addresses,two,True,True,0.420299429727,16588.505271,148,True,False,fragile,2,219 542
+143,addresses,rural,True,True,0.420299429727,16588.505271,148,False,False,initial failure,,
+143,nominated,two,True,True,0.420299429727,16588.505271,148,True,False,fragile,4,148 219 449 542
+143,nominated,rural,True,True,0.420299429727,16588.505271,148,True,False,fragile,4,148 219 449 542
+143,open,two,True,True,0.420299429727,16588.505271,284,True,False,fragile,2,219 542
+143,open,rural,True,True,0.420299429727,16588.505271,284,True,False,fragile,2,219 542
+144,grouped,two,True,False,2.35146713709,13969.4424785,165,False,False,initial failure,,
+144,grouped,rural,True,False,2.35146713709,13969.4424785,165,False,False,initial failure,,
+144,addresses,two,True,False,2.35146713709,13969.4424785,165,True,True,robust,0,
+144,addresses,rural,True,False,2.35146713709,13969.4424785,165,False,False,initial failure,,
+144,nominated,two,True,False,2.35146713709,13969.4424785,165,True,True,robust,0,
+144,nominated,rural,True,False,2.35146713709,13969.4424785,165,False,False,initial failure,,
+144,open,two,True,False,2.35146713709,13969.4424785,284,True,True,robust,0,
+144,open,rural,True,False,2.35146713709,13969.4424785,284,False,False,initial failure,,
+145,grouped,two,True,True,0.443922400931,18323.867535,156,False,False,initial failure,,
+145,grouped,rural,True,True,0.443922400931,18323.867535,156,False,False,initial failure,,
+145,addresses,two,True,True,0.443922400931,18323.867535,156,False,False,initial failure,,
+145,addresses,rural,True,True,0.443922400931,18323.867535,156,False,False,initial failure,,
+145,nominated,two,True,True,0.443922400931,18323.867535,156,True,False,fragile,29,20 58 67 71 96 98 103 109 133 138 148 175 214 229 273 319 321 323 344 346 406 419 429 435 437 453 464 509 554
+145,nominated,rural,True,True,0.443922400931,18323.867535,156,False,False,initial failure,,
+145,open,two,True,True,0.443922400931,18323.867535,284,True,False,fragile,3,67 148 453
+145,open,rural,True,True,0.443922400931,18323.867535,284,True,False,fragile,4,67 148 344 453
+146,grouped,two,True,True,0.41437734721,16725.4887281,150,False,False,initial failure,,
+146,grouped,rural,True,True,0.41437734721,16725.4887281,150,False,False,initial failure,,
+146,addresses,two,True,True,0.41437734721,16725.4887281,150,True,False,fragile,1,409
+146,addresses,rural,True,True,0.41437734721,16725.4887281,150,False,False,initial failure,,
+146,nominated,two,True,True,0.41437734721,16725.4887281,150,True,False,fragile,4,148 344 449 542
+146,nominated,rural,True,True,0.41437734721,16725.4887281,150,True,False,fragile,4,148 344 449 542
+146,open,two,True,True,0.41437734721,16725.4887281,284,True,True,robust,0,
+146,open,rural,True,True,0.41437734721,16725.4887281,284,True,True,robust,0,
+147,grouped,two,True,True,0.414887194685,12954.3737084,147,False,False,initial failure,,
+147,grouped,rural,True,True,0.414887194685,12954.3737084,147,False,False,initial failure,,
+147,addresses,two,True,True,0.414887194685,12954.3737084,147,True,True,robust,0,
+147,addresses,rural,True,True,0.414887194685,12954.3737084,147,True,False,fragile,1,141
+147,nominated,two,True,True,0.414887194685,12954.3737084,147,True,True,robust,0,
+147,nominated,rural,True,True,0.414887194685,12954.3737084,147,True,True,robust,0,
+147,open,two,True,True,0.414887194685,12954.3737084,284,True,True,robust,0,
+147,open,rural,True,True,0.414887194685,12954.3737084,284,True,True,robust,0,
+148,grouped,two,True,True,0.698644948949,15195.0101424,157,False,False,initial failure,,
+148,grouped,rural,True,True,0.698644948949,15195.0101424,157,False,False,initial failure,,
+148,addresses,two,True,True,0.698644948949,15195.0101424,157,True,True,robust,0,
+148,addresses,rural,True,True,0.698644948949,15195.0101424,157,False,False,initial failure,,
+148,nominated,two,True,True,0.698644948949,15195.0101424,157,True,True,robust,0,
+148,nominated,rural,True,True,0.698644948949,15195.0101424,157,True,True,robust,0,
+148,open,two,True,True,0.698644948949,15195.0101424,284,True,True,robust,0,
+148,open,rural,True,True,0.698644948949,15195.0101424,284,True,True,robust,0,
+149,grouped,two,True,True,0.998688269395,14800.9429052,160,False,False,initial failure,,
+149,grouped,rural,True,True,0.998688269395,14800.9429052,160,False,False,initial failure,,
+149,addresses,two,True,True,0.998688269395,14800.9429052,160,False,False,initial failure,,
+149,addresses,rural,True,True,0.998688269395,14800.9429052,160,False,False,initial failure,,
+149,nominated,two,True,True,0.998688269395,14800.9429052,160,True,False,fragile,4,148 344 449 542
+149,nominated,rural,True,True,0.998688269395,14800.9429052,160,True,False,fragile,6,20 141 148 344 449 542
+149,open,two,True,True,0.998688269395,14800.9429052,284,True,True,robust,0,
+149,open,rural,True,True,0.998688269395,14800.9429052,284,True,False,fragile,1,542
+150,grouped,two,True,True,0.699429890965,15127.8921182,161,False,False,initial failure,,
+150,grouped,rural,True,True,0.699429890965,15127.8921182,161,False,False,initial failure,,
+150,addresses,two,True,True,0.699429890965,15127.8921182,161,False,False,initial failure,,
+150,addresses,rural,True,True,0.699429890965,15127.8921182,161,False,False,initial failure,,
+150,nominated,two,True,True,0.699429890965,15127.8921182,161,True,True,robust,0,
+150,nominated,rural,True,True,0.699429890965,15127.8921182,161,True,False,fragile,1,449
+150,open,two,True,True,0.699429890965,15127.8921182,284,True,True,robust,0,
+150,open,rural,True,True,0.699429890965,15127.8921182,284,True,True,robust,0,
+151,grouped,two,True,True,0.0137603058928,16206.9622561,156,True,False,fragile,39,13 58 71 88 109 148 149 158 168 174 179 218 258 263 266 273 298 308 342 344 370 371 372 384 403 425 437 447 453 457 460 461 464 487 500 509 539 542 549
+151,grouped,rural,True,True,0.0137603058928,16206.9622561,156,True,False,fragile,39,13 58 71 88 109 148 149 158 168 174 179 218 258 263 266 273 298 308 342 344 370 371 372 384 403 425 437 447 453 457 460 461 464 487 500 509 539 542 549
+151,addresses,two,True,True,0.0137603058928,16206.9622561,156,True,True,robust,0,
+151,addresses,rural,True,True,0.0137603058928,16206.9622561,156,True,True,robust,0,
+151,nominated,two,True,True,0.0137603058928,16206.9622561,156,True,True,robust,0,
+151,nominated,rural,True,True,0.0137603058928,16206.9622561,156,True,True,robust,0,
+151,open,two,True,True,0.0137603058928,16206.9622561,284,True,True,robust,0,
+151,open,rural,True,True,0.0137603058928,16206.9622561,284,True,True,robust,0,
+152,grouped,two,True,True,1.34645269717,14411.5988515,148,False,False,initial failure,,
+152,grouped,rural,True,True,1.34645269717,14411.5988515,148,False,False,initial failure,,
+152,addresses,two,True,True,1.34645269717,14411.5988515,148,True,False,fragile,1,219
+152,addresses,rural,True,True,1.34645269717,14411.5988515,148,False,False,initial failure,,
+152,nominated,two,True,True,1.34645269717,14411.5988515,148,True,False,fragile,1,219
+152,nominated,rural,True,True,1.34645269717,14411.5988515,148,True,False,fragile,6,66 141 184 219 453 519
+152,open,two,True,True,1.34645269717,14411.5988515,284,True,False,fragile,1,219
+152,open,rural,True,True,1.34645269717,14411.5988515,284,True,False,fragile,1,219
+153,grouped,two,True,True,2.1228811199,18809.1743875,166,False,False,initial failure,,
+153,grouped,rural,True,True,2.1228811199,18809.1743875,166,False,False,initial failure,,
+153,addresses,two,True,True,2.1228811199,18809.1743875,166,False,False,initial failure,,
+153,addresses,rural,True,True,2.1228811199,18809.1743875,166,False,False,initial failure,,
+153,nominated,two,True,True,2.1228811199,18809.1743875,166,True,False,fragile,7,148 219 344 449 453 456 460
+153,nominated,rural,True,True,2.1228811199,18809.1743875,166,False,False,initial failure,,
+153,open,two,True,True,2.1228811199,18809.1743875,284,True,False,fragile,2,219 456
+153,open,rural,True,True,2.1228811199,18809.1743875,284,False,False,initial failure,,
+154,grouped,two,True,True,1.56872603805,17109.953076,170,False,False,initial failure,,
+154,grouped,rural,True,True,1.56872603805,17109.953076,170,False,False,initial failure,,
+154,addresses,two,True,True,1.56872603805,17109.953076,170,True,False,fragile,6,148 344 449 453 460 544
+154,addresses,rural,True,True,1.56872603805,17109.953076,170,False,False,initial failure,,
+154,nominated,two,True,True,1.56872603805,17109.953076,170,True,False,fragile,5,148 344 449 453 460
+154,nominated,rural,True,True,1.56872603805,17109.953076,170,False,False,initial failure,,
+154,open,two,True,True,1.56872603805,17109.953076,284,True,False,fragile,5,148 344 449 453 460
+154,open,rural,True,True,1.56872603805,17109.953076,284,False,False,initial failure,,
+155,grouped,two,False,False,0,14389.6286858,146,False,False,initial failure,,
+155,grouped,rural,False,False,0,14389.6286858,146,False,False,initial failure,,
+155,addresses,two,False,False,0,14389.6286858,146,True,True,robust,0,
+155,addresses,rural,False,False,0,14389.6286858,146,True,True,robust,0,
+155,nominated,two,False,False,0,14389.6286858,146,True,True,robust,0,
+155,nominated,rural,False,False,0,14389.6286858,146,True,True,robust,0,
+155,open,two,False,False,0,14389.6286858,284,True,True,robust,0,
+155,open,rural,False,False,0,14389.6286858,284,True,True,robust,0,
+156,grouped,two,True,True,2.87069220802,17223.1528351,159,False,False,initial failure,,
+156,grouped,rural,True,True,2.87069220802,17223.1528351,159,False,False,initial failure,,
+156,addresses,two,True,True,2.87069220802,17223.1528351,159,True,True,robust,0,
+156,addresses,rural,True,True,2.87069220802,17223.1528351,159,False,False,initial failure,,
+156,nominated,two,True,True,2.87069220802,17223.1528351,159,True,True,robust,0,
+156,nominated,rural,True,True,2.87069220802,17223.1528351,159,False,False,initial failure,,
+156,open,two,True,True,2.87069220802,17223.1528351,284,True,True,robust,0,
+156,open,rural,True,True,2.87069220802,17223.1528351,284,False,False,initial failure,,
+157,grouped,two,True,True,0.431322095554,14797.453353,151,False,False,initial failure,,
+157,grouped,rural,True,True,0.431322095554,14797.453353,151,False,False,initial failure,,
+157,addresses,two,True,True,0.431322095554,14797.453353,151,True,True,robust,0,
+157,addresses,rural,True,True,0.431322095554,14797.453353,151,True,True,robust,0,
+157,nominated,two,True,True,0.431322095554,14797.453353,151,True,False,fragile,6,20 98 133 453 460 468
+157,nominated,rural,True,True,0.431322095554,14797.453353,151,True,False,fragile,6,20 98 133 453 460 468
+157,open,two,True,True,0.431322095554,14797.453353,284,True,True,robust,0,
+157,open,rural,True,True,0.431322095554,14797.453353,284,True,True,robust,0,
+158,grouped,two,True,True,1.76751673414,18025.7860535,164,False,False,initial failure,,
+158,grouped,rural,True,True,1.76751673414,18025.7860535,164,False,False,initial failure,,
+158,addresses,two,True,True,1.76751673414,18025.7860535,164,True,False,fragile,3,219 542 544
+158,addresses,rural,True,True,1.76751673414,18025.7860535,164,False,False,initial failure,,
+158,nominated,two,True,True,1.76751673414,18025.7860535,164,True,False,fragile,12,20 133 148 214 219 317 344 449 460 468 542 544
+158,nominated,rural,True,True,1.76751673414,18025.7860535,164,False,False,initial failure,,
+158,open,two,True,True,1.76751673414,18025.7860535,284,True,False,fragile,3,219 542 544
+158,open,rural,True,True,1.76751673414,18025.7860535,284,False,False,initial failure,,
+159,grouped,two,True,False,2.56495929532,13810.0504826,155,True,False,fragile,3,314 344 429
+159,grouped,rural,True,False,2.56495929532,13810.0504826,155,False,False,initial failure,,
+159,addresses,two,True,False,2.56495929532,13810.0504826,155,True,False,fragile,1,344
+159,addresses,rural,True,False,2.56495929532,13810.0504826,155,False,False,initial failure,,
+159,nominated,two,True,False,2.56495929532,13810.0504826,155,True,False,fragile,1,344
+159,nominated,rural,True,False,2.56495929532,13810.0504826,155,False,False,initial failure,,
+159,open,two,True,False,2.56495929532,13810.0504826,284,True,False,fragile,1,344
+159,open,rural,True,False,2.56495929532,13810.0504826,284,False,False,initial failure,,
+160,grouped,two,True,True,1.18685442384,17288.7885029,147,False,False,initial failure,,
+160,grouped,rural,True,True,1.18685442384,17288.7885029,147,False,False,initial failure,,
+160,addresses,two,True,True,1.18685442384,17288.7885029,147,False,False,initial failure,,
+160,addresses,rural,True,True,1.18685442384,17288.7885029,147,False,False,initial failure,,
+160,nominated,two,True,True,1.18685442384,17288.7885029,147,True,False,fragile,6,20 148 344 449 453 460
+160,nominated,rural,True,True,1.18685442384,17288.7885029,147,False,False,initial failure,,
+160,open,two,True,True,1.18685442384,17288.7885029,284,True,True,robust,0,
+160,open,rural,True,True,1.18685442384,17288.7885029,284,True,False,fragile,3,449 453 460
+161,grouped,two,False,False,0,14980.4197156,140,False,False,initial failure,,
+161,grouped,rural,False,False,0,14980.4197156,140,False,False,initial failure,,
+161,addresses,two,False,False,0,14980.4197156,140,True,True,robust,0,
+161,addresses,rural,False,False,0,14980.4197156,140,True,True,robust,0,
+161,nominated,two,False,False,0,14980.4197156,140,True,False,fragile,1,542
+161,nominated,rural,False,False,0,14980.4197156,140,True,False,fragile,1,542
+161,open,two,False,False,0,14980.4197156,284,True,True,robust,0,
+161,open,rural,False,False,0,14980.4197156,284,True,True,robust,0,
+162,grouped,two,True,True,1.31233245575,17690.3124769,154,False,False,initial failure,,
+162,grouped,rural,True,True,1.31233245575,17690.3124769,154,False,False,initial failure,,
+162,addresses,two,True,True,1.31233245575,17690.3124769,154,True,False,fragile,1,219
+162,addresses,rural,True,True,1.31233245575,17690.3124769,154,False,False,initial failure,,
+162,nominated,two,True,True,1.31233245575,17690.3124769,154,True,True,robust,0,
+162,nominated,rural,True,True,1.31233245575,17690.3124769,154,False,False,initial failure,,
+162,open,two,True,True,1.31233245575,17690.3124769,284,True,True,robust,0,
+162,open,rural,True,True,1.31233245575,17690.3124769,284,True,False,fragile,1,449
+163,grouped,two,True,True,0.801984208903,16630.3663295,163,False,False,initial failure,,
+163,grouped,rural,True,True,0.801984208903,16630.3663295,163,False,False,initial failure,,
+163,addresses,two,True,True,0.801984208903,16630.3663295,163,True,False,fragile,16,20 71 88 103 133 148 308 319 344 403 425 437 447 449 456 461
+163,addresses,rural,True,True,0.801984208903,16630.3663295,163,True,False,fragile,16,20 71 88 103 133 148 308 319 344 403 425 437 447 449 456 461
+163,nominated,two,True,True,0.801984208903,16630.3663295,163,True,False,fragile,29,20 58 71 88 103 109 127 133 138 139 148 153 222 252 259 308 313 319 344 403 404 406 425 429 437 449 456 461 554
+163,nominated,rural,True,True,0.801984208903,16630.3663295,163,True,False,fragile,29,20 58 71 88 103 109 127 133 138 139 148 153 222 252 259 308 313 319 344 403 404 406 425 429 437 449 456 461 554
+163,open,two,True,True,0.801984208903,16630.3663295,284,True,False,fragile,15,20 71 88 103 133 148 308 319 344 403 425 437 449 456 461
+163,open,rural,True,True,0.801984208903,16630.3663295,284,True,False,fragile,15,20 71 88 103 133 148 308 319 344 403 425 437 449 456 461
+164,grouped,two,True,True,0.422300262985,15199.9443877,149,False,False,initial failure,,
+164,grouped,rural,True,True,0.422300262985,15199.9443877,149,False,False,initial failure,,
+164,addresses,two,True,True,0.422300262985,15199.9443877,149,False,False,initial failure,,
+164,addresses,rural,True,True,0.422300262985,15199.9443877,149,False,False,initial failure,,
+164,nominated,two,True,True,0.422300262985,15199.9443877,149,True,True,robust,0,
+164,nominated,rural,True,True,0.422300262985,15199.9443877,149,True,False,fragile,5,15 134 218 305 532
+164,open,two,True,True,0.422300262985,15199.9443877,284,True,True,robust,0,
+164,open,rural,True,True,0.422300262985,15199.9443877,284,True,True,robust,0,
+165,grouped,two,True,True,1.51407062983,13792.1586298,163,False,False,initial failure,,
+165,grouped,rural,True,True,1.51407062983,13792.1586298,163,False,False,initial failure,,
+165,addresses,two,True,True,1.51407062983,13792.1586298,163,True,False,fragile,2,409 449
+165,addresses,rural,True,True,1.51407062983,13792.1586298,163,False,False,initial failure,,
+165,nominated,two,True,True,1.51407062983,13792.1586298,163,True,False,fragile,16,20 52 58 71 222 273 308 321 344 371 419 435 449 461 468 509
+165,nominated,rural,True,True,1.51407062983,13792.1586298,163,False,False,initial failure,,
+165,open,two,True,True,1.51407062983,13792.1586298,284,True,True,robust,0,
+165,open,rural,True,True,1.51407062983,13792.1586298,284,True,False,fragile,3,141 344 449
+166,grouped,two,True,True,0.670001067712,18666.629982,168,False,False,initial failure,,
+166,grouped,rural,True,True,0.670001067712,18666.629982,168,False,False,initial failure,,
+166,addresses,two,True,True,0.670001067712,18666.629982,168,True,False,fragile,3,449 453 542
+166,addresses,rural,True,True,0.670001067712,18666.629982,168,True,False,fragile,4,141 449 453 542
+166,nominated,two,True,True,0.670001067712,18666.629982,168,True,False,fragile,5,344 449 453 460 542
+166,nominated,rural,True,True,0.670001067712,18666.629982,168,True,False,fragile,5,344 449 453 460 542
+166,open,two,True,True,0.670001067712,18666.629982,284,True,False,fragile,3,449 453 542
+166,open,rural,True,True,0.670001067712,18666.629982,284,True,False,fragile,3,449 453 542
+167,grouped,two,True,True,2.71313178121,17983.0078609,177,False,False,initial failure,,
+167,grouped,rural,True,True,2.71313178121,17983.0078609,177,False,False,initial failure,,
+167,addresses,two,True,True,2.71313178121,17983.0078609,177,True,False,fragile,2,449 453
+167,addresses,rural,True,True,2.71313178121,17983.0078609,177,False,False,initial failure,,
+167,nominated,two,True,True,2.71313178121,17983.0078609,177,True,False,fragile,3,449 453 460
+167,nominated,rural,True,True,2.71313178121,17983.0078609,177,False,False,initial failure,,
+167,open,two,True,True,2.71313178121,17983.0078609,284,True,False,fragile,2,449 453
+167,open,rural,True,True,2.71313178121,17983.0078609,284,False,False,initial failure,,
+168,grouped,two,True,True,2.32287139851,19310.6566697,170,True,False,fragile,17,20 71 168 252 308 323 344 403 417 419 435 437 453 460 461 468 542
+168,grouped,rural,True,True,2.32287139851,19310.6566697,170,False,False,initial failure,,
+168,addresses,two,True,True,2.32287139851,19310.6566697,170,True,False,fragile,2,453 542
+168,addresses,rural,True,True,2.32287139851,19310.6566697,170,False,False,initial failure,,
+168,nominated,two,True,True,2.32287139851,19310.6566697,170,True,False,fragile,6,20 344 453 460 468 542
+168,nominated,rural,True,True,2.32287139851,19310.6566697,170,False,False,initial failure,,
+168,open,two,True,True,2.32287139851,19310.6566697,284,True,False,fragile,2,453 542
+168,open,rural,True,True,2.32287139851,19310.6566697,284,False,False,initial failure,,
+169,grouped,two,True,False,0.893252219185,15629.2148487,169,False,False,initial failure,,
+169,grouped,rural,True,False,0.893252219185,15629.2148487,169,False,False,initial failure,,
+169,addresses,two,True,False,0.893252219185,15629.2148487,169,True,False,fragile,1,544
+169,addresses,rural,True,False,0.893252219185,15629.2148487,169,False,False,initial failure,,
+169,nominated,two,True,False,0.893252219185,15629.2148487,169,True,False,fragile,1,453
+169,nominated,rural,True,False,0.893252219185,15629.2148487,169,True,False,fragile,1,453
+169,open,two,True,False,0.893252219185,15629.2148487,284,True,True,robust,0,
+169,open,rural,True,False,0.893252219185,15629.2148487,284,True,True,robust,0,
+170,grouped,two,True,True,1.34455384908,15755.7629594,154,False,False,initial failure,,
+170,grouped,rural,True,True,1.34455384908,15755.7629594,154,False,False,initial failure,,
+170,addresses,two,True,True,1.34455384908,15755.7629594,154,True,False,fragile,1,219
+170,addresses,rural,True,True,1.34455384908,15755.7629594,154,False,False,initial failure,,
+170,nominated,two,True,True,1.34455384908,15755.7629594,154,True,False,fragile,5,148 219 344 449 453
+170,nominated,rural,True,True,1.34455384908,15755.7629594,154,True,False,fragile,13,20 66 141 148 214 219 321 344 389 410 449 453 519
+170,open,two,True,True,1.34455384908,15755.7629594,284,True,False,fragile,1,219
+170,open,rural,True,True,1.34455384908,15755.7629594,284,True,False,fragile,4,148 219 449 453
+171,grouped,two,True,True,0.682008536719,16977.6277036,154,False,False,initial failure,,
+171,grouped,rural,True,True,0.682008536719,16977.6277036,154,False,False,initial failure,,
+171,addresses,two,True,True,0.682008536719,16977.6277036,154,True,True,robust,0,
+171,addresses,rural,True,True,0.682008536719,16977.6277036,154,False,False,initial failure,,
+171,nominated,two,True,True,0.682008536719,16977.6277036,154,True,True,robust,0,
+171,nominated,rural,True,True,0.682008536719,16977.6277036,154,True,False,fragile,1,453
+171,open,two,True,True,0.682008536719,16977.6277036,284,True,True,robust,0,
+171,open,rural,True,True,0.682008536719,16977.6277036,284,True,True,robust,0,
+172,grouped,two,True,True,1.20362074179,18615.0489633,157,False,False,initial failure,,
+172,grouped,rural,True,True,1.20362074179,18615.0489633,157,False,False,initial failure,,
+172,addresses,two,True,True,1.20362074179,18615.0489633,157,True,False,fragile,8,98 148 344 449 453 460 468 542
+172,addresses,rural,True,True,1.20362074179,18615.0489633,157,False,False,initial failure,,
+172,nominated,two,True,True,1.20362074179,18615.0489633,157,True,False,fragile,19,71 98 138 148 222 273 308 319 321 323 344 425 449 453 460 461 468 509 542
+172,nominated,rural,True,True,1.20362074179,18615.0489633,157,False,False,initial failure,,
+172,open,two,True,True,1.20362074179,18615.0489633,284,True,False,fragile,8,98 148 344 449 453 460 468 542
+172,open,rural,True,True,1.20362074179,18615.0489633,284,True,False,fragile,19,71 98 138 141 148 259 273 319 321 323 344 425 449 453 460 461 468 509 542
+173,grouped,two,True,True,1.65817689247,15979.5326206,149,True,False,fragile,4,73 317 449 542
+173,grouped,rural,True,True,1.65817689247,15979.5326206,149,False,False,initial failure,,
+173,addresses,two,True,True,1.65817689247,15979.5326206,149,True,False,fragile,2,219 544
+173,addresses,rural,True,True,1.65817689247,15979.5326206,149,False,False,initial failure,,
+173,nominated,two,True,True,1.65817689247,15979.5326206,149,True,False,fragile,2,449 542
+173,nominated,rural,True,True,1.65817689247,15979.5326206,149,False,False,initial failure,,
+173,open,two,True,True,1.65817689247,15979.5326206,284,True,True,robust,0,
+173,open,rural,True,True,1.65817689247,15979.5326206,284,False,False,initial failure,,
+174,grouped,two,True,True,1.34815427936,16438.6821298,172,False,False,initial failure,,
+174,grouped,rural,True,True,1.34815427936,16438.6821298,172,False,False,initial failure,,
+174,addresses,two,True,True,1.34815427936,16438.6821298,172,True,False,fragile,4,133 148 219 344
+174,addresses,rural,True,True,1.34815427936,16438.6821298,172,False,False,initial failure,,
+174,nominated,two,True,True,1.34815427936,16438.6821298,172,True,False,fragile,7,88 133 148 219 344 435 437
+174,nominated,rural,True,True,1.34815427936,16438.6821298,172,False,False,initial failure,,
+174,open,two,True,True,1.34815427936,16438.6821298,284,True,False,fragile,4,133 148 219 344
+174,open,rural,True,True,1.34815427936,16438.6821298,284,False,False,initial failure,,
+175,grouped,two,True,True,1.43707197527,18528.2102194,157,False,False,initial failure,,
+175,grouped,rural,True,True,1.43707197527,18528.2102194,157,False,False,initial failure,,
+175,addresses,two,True,True,1.43707197527,18528.2102194,157,False,False,initial failure,,
+175,addresses,rural,True,True,1.43707197527,18528.2102194,157,False,False,initial failure,,
+175,nominated,two,True,True,1.43707197527,18528.2102194,157,True,False,fragile,3,449 453 542
+175,nominated,rural,True,True,1.43707197527,18528.2102194,157,False,False,initial failure,,
+175,open,two,True,True,1.43707197527,18528.2102194,284,True,True,robust,0,
+175,open,rural,True,True,1.43707197527,18528.2102194,284,False,False,initial failure,,
+176,grouped,two,True,True,0.825184674775,14448.7821217,157,True,False,fragile,32,20 58 73 88 97 109 141 168 174 179 218 263 266 273 295 308 319 371 384 417 419 425 429 435 437 453 460 461 464 509 549 554
+176,grouped,rural,True,True,0.825184674775,14448.7821217,157,False,False,initial failure,,
+176,addresses,two,True,True,0.825184674775,14448.7821217,157,True,False,fragile,2,1 140
+176,addresses,rural,True,True,0.825184674775,14448.7821217,157,True,False,fragile,3,1 140 141
+176,nominated,two,True,True,0.825184674775,14448.7821217,157,True,True,robust,0,
+176,nominated,rural,True,True,0.825184674775,14448.7821217,157,True,True,robust,0,
+176,open,two,True,True,0.825184674775,14448.7821217,284,True,True,robust,0,
+176,open,rural,True,True,0.825184674775,14448.7821217,284,True,True,robust,0,
+177,grouped,two,True,True,1.27049804492,17380.2575144,148,False,False,initial failure,,
+177,grouped,rural,True,True,1.27049804492,17380.2575144,148,False,False,initial failure,,
+177,addresses,two,True,True,1.27049804492,17380.2575144,148,False,False,initial failure,,
+177,addresses,rural,True,True,1.27049804492,17380.2575144,148,False,False,initial failure,,
+177,nominated,two,True,True,1.27049804492,17380.2575144,148,True,False,fragile,5,67 360 430 453 542
+177,nominated,rural,True,True,1.27049804492,17380.2575144,148,False,False,initial failure,,
+177,open,two,True,True,1.27049804492,17380.2575144,284,True,False,fragile,5,67 360 430 453 542
+177,open,rural,True,True,1.27049804492,17380.2575144,284,True,False,fragile,18,67 71 138 141 148 273 308 317 323 344 360 417 430 437 453 460 468 542
+178,grouped,two,False,False,0,16126.0521924,142,False,False,initial failure,,
+178,grouped,rural,False,False,0,16126.0521924,142,False,False,initial failure,,
+178,addresses,two,False,False,0,16126.0521924,142,True,True,robust,0,
+178,addresses,rural,False,False,0,16126.0521924,142,True,True,robust,0,
+178,nominated,two,False,False,0,16126.0521924,142,True,False,fragile,10,20 133 148 214 321 344 435 437 460 468
+178,nominated,rural,False,False,0,16126.0521924,142,True,False,fragile,10,20 133 148 214 321 344 435 437 460 468
+178,open,two,False,False,0,16126.0521924,284,True,True,robust,0,
+178,open,rural,False,False,0,16126.0521924,284,True,True,robust,0,
+179,grouped,two,True,True,0.686734193242,19072.7612215,173,False,False,initial failure,,
+179,grouped,rural,True,True,0.686734193242,19072.7612215,173,False,False,initial failure,,
+179,addresses,two,True,True,0.686734193242,19072.7612215,173,True,False,fragile,4,148 453 456 460
+179,addresses,rural,True,True,0.686734193242,19072.7612215,173,False,False,initial failure,,
+179,nominated,two,True,True,0.686734193242,19072.7612215,173,True,False,fragile,33,20 52 58 71 88 96 98 109 138 148 214 229 252 253 273 313 319 323 344 404 406 417 419 437 453 456 460 461 464 487 509 549 554
+179,nominated,rural,True,True,0.686734193242,19072.7612215,173,True,False,fragile,40,15 20 52 58 71 88 96 98 109 127 138 148 150 174 184 214 229 252 253 263 273 313 319 323 342 344 404 406 417 419 437 453 456 460 461 464 487 509 549 554
+179,open,two,True,True,0.686734193242,19072.7612215,284,True,False,fragile,3,148 453 460
+179,open,rural,True,True,0.686734193242,19072.7612215,284,True,False,fragile,4,148 344 453 460
+180,grouped,two,True,True,1.71561918834,18500.4050662,152,False,False,initial failure,,
+180,grouped,rural,True,True,1.71561918834,18500.4050662,152,False,False,initial failure,,
+180,addresses,two,True,True,1.71561918834,18500.4050662,152,False,False,initial failure,,
+180,addresses,rural,True,True,1.71561918834,18500.4050662,152,False,False,initial failure,,
+180,nominated,two,True,True,1.71561918834,18500.4050662,152,True,False,fragile,2,219 360
+180,nominated,rural,True,True,1.71561918834,18500.4050662,152,False,False,initial failure,,
+180,open,two,True,True,1.71561918834,18500.4050662,284,True,False,fragile,2,219 360
+180,open,rural,True,True,1.71561918834,18500.4050662,284,False,False,initial failure,,
+181,grouped,two,True,False,1.4850906374,15975.5653186,162,True,False,fragile,3,31 73 103
+181,grouped,rural,True,False,1.4850906374,15975.5653186,162,False,False,initial failure,,
+181,addresses,two,True,False,1.4850906374,15975.5653186,162,True,False,fragile,2,447 544
+181,addresses,rural,True,False,1.4850906374,15975.5653186,162,False,False,initial failure,,
+181,nominated,two,True,False,1.4850906374,15975.5653186,162,True,True,robust,0,
+181,nominated,rural,True,False,1.4850906374,15975.5653186,162,False,False,initial failure,,
+181,open,two,True,False,1.4850906374,15975.5653186,284,True,True,robust,0,
+181,open,rural,True,False,1.4850906374,15975.5653186,284,True,False,fragile,3,141 148 460
+182,grouped,two,True,True,0.437223614279,18799.4090142,161,False,False,initial failure,,
+182,grouped,rural,True,True,0.437223614279,18799.4090142,161,False,False,initial failure,,
+182,addresses,two,True,True,0.437223614279,18799.4090142,161,True,False,fragile,8,148 214 321 435 449 453 460 468
+182,addresses,rural,True,True,0.437223614279,18799.4090142,161,True,False,fragile,9,141 148 214 321 435 449 453 460 468
+182,nominated,two,True,True,0.437223614279,18799.4090142,161,False,False,initial failure,,
+182,nominated,rural,True,True,0.437223614279,18799.4090142,161,False,False,initial failure,,
+182,open,two,True,True,0.437223614279,18799.4090142,284,True,False,fragile,7,148 214 435 449 453 460 468
+182,open,rural,True,True,0.437223614279,18799.4090142,284,True,False,fragile,8,148 214 321 435 449 453 460 468
+183,grouped,two,True,False,2.58019332006,15549.9200168,154,False,False,initial failure,,
+183,grouped,rural,True,False,2.58019332006,15549.9200168,154,False,False,initial failure,,
+183,addresses,two,True,False,2.58019332006,15549.9200168,154,True,False,fragile,1,314
+183,addresses,rural,True,False,2.58019332006,15549.9200168,154,False,False,initial failure,,
+183,nominated,two,True,False,2.58019332006,15549.9200168,154,True,False,fragile,1,314
+183,nominated,rural,True,False,2.58019332006,15549.9200168,154,False,False,initial failure,,
+183,open,two,True,False,2.58019332006,15549.9200168,284,True,False,fragile,1,314
+183,open,rural,True,False,2.58019332006,15549.9200168,284,False,False,initial failure,,
+184,grouped,two,False,False,0,15111.0672232,155,False,False,initial failure,,
+184,grouped,rural,False,False,0,15111.0672232,155,False,False,initial failure,,
+184,addresses,two,False,False,0,15111.0672232,155,True,True,robust,0,
+184,addresses,rural,False,False,0,15111.0672232,155,True,True,robust,0,
+184,nominated,two,False,False,0,15111.0672232,155,True,False,fragile,3,148 460 542
+184,nominated,rural,False,False,0,15111.0672232,155,True,False,fragile,3,148 460 542
+184,open,two,False,False,0,15111.0672232,284,True,True,robust,0,
+184,open,rural,False,False,0,15111.0672232,284,True,True,robust,0,
+185,grouped,two,True,True,0.0140712020173,15864.9831726,165,False,False,initial failure,,
+185,grouped,rural,True,True,0.0140712020173,15864.9831726,165,False,False,initial failure,,
+185,addresses,two,True,True,0.0140712020173,15864.9831726,165,True,False,fragile,1,1
+185,addresses,rural,True,True,0.0140712020173,15864.9831726,165,True,False,fragile,1,1
+185,nominated,two,True,True,0.0140712020173,15864.9831726,165,True,True,robust,0,
+185,nominated,rural,True,True,0.0140712020173,15864.9831726,165,True,True,robust,0,
+185,open,two,True,True,0.0140712020173,15864.9831726,284,True,True,robust,0,
+185,open,rural,True,True,0.0140712020173,15864.9831726,284,True,True,robust,0,
+186,grouped,two,True,True,0.706854978276,18344.6310658,156,False,False,initial failure,,
+186,grouped,rural,True,True,0.706854978276,18344.6310658,156,False,False,initial failure,,
+186,addresses,two,True,True,0.706854978276,18344.6310658,156,True,False,fragile,1,409
+186,addresses,rural,True,True,0.706854978276,18344.6310658,156,True,False,fragile,3,141 404 409
+186,nominated,two,True,True,0.706854978276,18344.6310658,156,True,False,fragile,2,449 453
+186,nominated,rural,True,True,0.706854978276,18344.6310658,156,True,False,fragile,2,449 453
+186,open,two,True,True,0.706854978276,18344.6310658,284,True,True,robust,0,
+186,open,rural,True,True,0.706854978276,18344.6310658,284,True,True,robust,0,
+187,grouped,two,True,True,1.71171886698,15524.2404602,162,False,False,initial failure,,
+187,grouped,rural,True,True,1.71171886698,15524.2404602,162,False,False,initial failure,,
+187,addresses,two,True,True,1.71171886698,15524.2404602,162,True,False,fragile,1,409
+187,addresses,rural,True,True,1.71171886698,15524.2404602,162,False,False,initial failure,,
+187,nominated,two,True,True,1.71171886698,15524.2404602,162,True,False,fragile,1,449
+187,nominated,rural,True,True,1.71171886698,15524.2404602,162,False,False,initial failure,,
+187,open,two,True,True,1.71171886698,15524.2404602,284,True,True,robust,0,
+187,open,rural,True,True,1.71171886698,15524.2404602,284,True,False,fragile,1,449
+188,grouped,two,False,False,0,13627.1287451,151,False,False,initial failure,,
+188,grouped,rural,False,False,0,13627.1287451,151,False,False,initial failure,,
+188,addresses,two,False,False,0,13627.1287451,151,True,True,robust,0,
+188,addresses,rural,False,False,0,13627.1287451,151,True,True,robust,0,
+188,nominated,two,False,False,0,13627.1287451,151,True,True,robust,0,
+188,nominated,rural,False,False,0,13627.1287451,151,True,True,robust,0,
+188,open,two,False,False,0,13627.1287451,284,True,True,robust,0,
+188,open,rural,False,False,0,13627.1287451,284,True,True,robust,0,
+189,grouped,two,False,False,0,16354.2099619,161,False,False,initial failure,,
+189,grouped,rural,False,False,0,16354.2099619,161,False,False,initial failure,,
+189,addresses,two,False,False,0,16354.2099619,161,True,True,robust,0,
+189,addresses,rural,False,False,0,16354.2099619,161,True,True,robust,0,
+189,nominated,two,False,False,0,16354.2099619,161,True,False,fragile,3,148 344 449
+189,nominated,rural,False,False,0,16354.2099619,161,True,False,fragile,3,148 344 449
+189,open,two,False,False,0,16354.2099619,284,True,True,robust,0,
+189,open,rural,False,False,0,16354.2099619,284,True,True,robust,0,
+190,grouped,two,True,False,1.53627303187,19558.5221417,154,False,False,initial failure,,
+190,grouped,rural,True,False,1.53627303187,19558.5221417,154,False,False,initial failure,,
+190,addresses,two,True,False,1.53627303187,19558.5221417,154,True,False,fragile,2,31 542
+190,addresses,rural,True,False,1.53627303187,19558.5221417,154,False,False,initial failure,,
+190,nominated,two,True,False,1.53627303187,19558.5221417,154,True,False,fragile,23,20 31 58 71 88 133 138 148 153 273 308 319 321 344 429 435 437 449 453 460 461 509 542
+190,nominated,rural,True,False,1.53627303187,19558.5221417,154,False,False,initial failure,,
+190,open,two,True,False,1.53627303187,19558.5221417,284,True,False,fragile,1,542
+190,open,rural,True,False,1.53627303187,19558.5221417,284,False,False,initial failure,,
+191,grouped,two,True,True,0.685558263097,15699.3145595,144,False,False,initial failure,,
+191,grouped,rural,True,True,0.685558263097,15699.3145595,144,False,False,initial failure,,
+191,addresses,two,True,True,0.685558263097,15699.3145595,144,False,False,initial failure,,
+191,addresses,rural,True,True,0.685558263097,15699.3145595,144,False,False,initial failure,,
+191,nominated,two,True,True,0.685558263097,15699.3145595,144,True,False,fragile,6,20 133 344 435 449 460
+191,nominated,rural,True,True,0.685558263097,15699.3145595,144,True,False,fragile,7,20 133 321 344 435 449 460
+191,open,two,True,True,0.685558263097,15699.3145595,284,True,False,fragile,1,449
+191,open,rural,True,True,0.685558263097,15699.3145595,284,True,False,fragile,1,449
+192,grouped,two,True,True,0.542772328054,17225.0321007,154,False,False,initial failure,,
+192,grouped,rural,True,True,0.542772328054,17225.0321007,154,False,False,initial failure,,
+192,addresses,two,True,True,0.542772328054,17225.0321007,154,False,False,initial failure,,
+192,addresses,rural,True,True,0.542772328054,17225.0321007,154,False,False,initial failure,,
+192,nominated,two,True,True,0.542772328054,17225.0321007,154,True,False,fragile,3,148 449 542
+192,nominated,rural,True,True,0.542772328054,17225.0321007,154,True,False,fragile,3,148 449 542
+192,open,two,True,True,0.542772328054,17225.0321007,284,True,False,fragile,2,449 542
+192,open,rural,True,True,0.542772328054,17225.0321007,284,True,False,fragile,2,449 542
+193,grouped,two,False,False,0,16946.2805998,145,False,False,initial failure,,
+193,grouped,rural,False,False,0,16946.2805998,145,False,False,initial failure,,
+193,addresses,two,False,False,0,16946.2805998,145,True,True,robust,0,
+193,addresses,rural,False,False,0,16946.2805998,145,True,True,robust,0,
+193,nominated,two,False,False,0,16946.2805998,145,True,False,fragile,1,542
+193,nominated,rural,False,False,0,16946.2805998,145,True,False,fragile,1,542
+193,open,two,False,False,0,16946.2805998,284,True,True,robust,0,
+193,open,rural,False,False,0,16946.2805998,284,True,True,robust,0,
+194,grouped,two,True,False,1.78369733167,14191.2853242,151,False,False,initial failure,,
+194,grouped,rural,True,False,1.78369733167,14191.2853242,151,False,False,initial failure,,
+194,addresses,two,True,False,1.78369733167,14191.2853242,151,True,True,robust,0,
+194,addresses,rural,True,False,1.78369733167,14191.2853242,151,False,False,initial failure,,
+194,nominated,two,True,False,1.78369733167,14191.2853242,151,True,True,robust,0,
+194,nominated,rural,True,False,1.78369733167,14191.2853242,151,False,False,initial failure,,
+194,open,two,True,False,1.78369733167,14191.2853242,284,True,True,robust,0,
+194,open,rural,True,False,1.78369733167,14191.2853242,284,True,False,fragile,1,449
+195,grouped,two,True,True,0.801173265691,15164.5576932,156,True,False,fragile,9,43 148 248 269 344 393 460 507 542
+195,grouped,rural,True,True,0.801173265691,15164.5576932,156,False,False,initial failure,,
+195,addresses,two,True,True,0.801173265691,15164.5576932,156,True,True,robust,0,
+195,addresses,rural,True,True,0.801173265691,15164.5576932,156,False,False,initial failure,,
+195,nominated,two,True,True,0.801173265691,15164.5576932,156,True,True,robust,0,
+195,nominated,rural,True,True,0.801173265691,15164.5576932,156,True,True,robust,0,
+195,open,two,True,True,0.801173265691,15164.5576932,284,True,True,robust,0,
+195,open,rural,True,True,0.801173265691,15164.5576932,284,True,True,robust,0,
+196,grouped,two,True,True,1.41452395057,18663.3954685,160,False,False,initial failure,,
+196,grouped,rural,True,True,1.41452395057,18663.3954685,160,False,False,initial failure,,
+196,addresses,two,True,True,1.41452395057,18663.3954685,160,False,False,initial failure,,
+196,addresses,rural,True,True,1.41452395057,18663.3954685,160,False,False,initial failure,,
+196,nominated,two,True,True,1.41452395057,18663.3954685,160,True,False,fragile,8,20 98 148 435 449 453 460 542
+196,nominated,rural,True,True,1.41452395057,18663.3954685,160,False,False,initial failure,,
+196,open,two,True,True,1.41452395057,18663.3954685,284,True,False,fragile,1,542
+196,open,rural,True,True,1.41452395057,18663.3954685,284,True,False,fragile,6,66 148 449 453 460 542
+197,grouped,two,True,True,0.416692442026,17182.757321,149,False,False,initial failure,,
+197,grouped,rural,True,True,0.416692442026,17182.757321,149,False,False,initial failure,,
+197,addresses,two,True,True,0.416692442026,17182.757321,149,True,False,fragile,1,409
+197,addresses,rural,True,True,0.416692442026,17182.757321,149,True,False,fragile,2,141 409
+197,nominated,two,True,True,0.416692442026,17182.757321,149,True,True,robust,0,
+197,nominated,rural,True,True,0.416692442026,17182.757321,149,True,True,robust,0,
+197,open,two,True,True,0.416692442026,17182.757321,284,True,True,robust,0,
+197,open,rural,True,True,0.416692442026,17182.757321,284,True,True,robust,0,
+198,grouped,two,True,False,1.68548716949,19719.0711791,159,False,False,initial failure,,
+198,grouped,rural,True,False,1.68548716949,19719.0711791,159,False,False,initial failure,,
+198,addresses,two,True,False,1.68548716949,19719.0711791,159,True,False,fragile,1,314
+198,addresses,rural,True,False,1.68548716949,19719.0711791,159,False,False,initial failure,,
+198,nominated,two,True,False,1.68548716949,19719.0711791,159,True,True,robust,0,
+198,nominated,rural,True,False,1.68548716949,19719.0711791,159,True,False,fragile,4,66 141 449 453
+198,open,two,True,False,1.68548716949,19719.0711791,284,True,True,robust,0,
+198,open,rural,True,False,1.68548716949,19719.0711791,284,True,True,robust,0,
+199,grouped,two,True,True,2.02047588267,18051.5651804,170,False,False,initial failure,,
+199,grouped,rural,True,True,2.02047588267,18051.5651804,170,False,False,initial failure,,
+199,addresses,two,True,True,2.02047588267,18051.5651804,170,True,False,fragile,7,103 148 360 453 456 460 542
+199,addresses,rural,True,True,2.02047588267,18051.5651804,170,False,False,initial failure,,
+199,nominated,two,True,True,2.02047588267,18051.5651804,170,True,False,fragile,17,71 88 103 104 148 214 308 321 360 419 435 437 453 456 460 468 542
+199,nominated,rural,True,True,2.02047588267,18051.5651804,170,False,False,initial failure,,
+199,open,two,True,True,2.02047588267,18051.5651804,284,True,False,fragile,6,148 360 453 456 460 542
+199,open,rural,True,True,2.02047588267,18051.5651804,284,False,False,initial failure,,
+200,grouped,two,True,True,1.3071231706,15448.9633711,148,False,False,initial failure,,
+200,grouped,rural,True,True,1.3071231706,15448.9633711,148,False,False,initial failure,,
+200,addresses,two,True,True,1.3071231706,15448.9633711,148,True,True,robust,0,
+200,addresses,rural,True,True,1.3071231706,15448.9633711,148,False,False,initial failure,,
+200,nominated,two,True,True,1.3071231706,15448.9633711,148,True,False,fragile,3,449 453 460
+200,nominated,rural,True,True,1.3071231706,15448.9633711,148,False,False,initial failure,,
+200,open,two,True,True,1.3071231706,15448.9633711,284,True,True,robust,0,
+200,open,rural,True,True,1.3071231706,15448.9633711,284,True,True,robust,0,

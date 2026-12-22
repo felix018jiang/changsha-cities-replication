@@ -1,0 +1,10 @@
+City,Test,Cases,G,Buffer,Local,N
+Changsha,Base,200,28 / 171,2 / 197,19 / 180,151 / 45
+Changsha,Rate,3,0 / 2,1 / 2,1 / 2,0 / 1
+Zhuzhou,Base,1,0 / 1,0 / 1,0 / 1,1 / 0
+Zhuzhou,More,192,2 / 44,6 / 82,3 / 154,192 / 0
+Xiangtan,More,199,0 / 55,0 / 135,0 / 90,197 / 1
+Wuhan,Base,100,0 / 33,0 / 76,97 / 3,100 / 0
+Wuhan,Rate,96,0 / 33,0 / 75,94 / 2,95 / 1
+Nanchang,Base,200,0 / 98,0 / 192,0 / 196,200 / 0
+Nanchang,Rate,186,0 / 114,10 / 171,6 / 180,185 / 1

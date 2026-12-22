@@ -1,0 +1,61 @@
+rep,scope,menu,standard,method,bound
+3,July out,O,rural_half,direct integer,1.03669860955
+3,July out with address,O,rural_half,direct integer,1.03669860955
+15,July out,O,rural_half,direct integer,1.0283782018
+15,July out with address,O,rural_half,direct integer,1.0283782018
+15,July out,N,rural_half,direct integer,1.0283782018
+15,July out with address,N,rural_half,direct integer,1.0283782018
+17,July out,O,rural_half,direct integer,1.02759639872
+17,July out with address,O,rural_half,direct integer,1.02759639872
+17,July out,N,rural_half,direct integer,1.02759639872
+17,July out with address,N,rural_half,direct integer,1.02759639872
+18,July out,O,rural_half,direct integer,1.00702592744
+18,July out with address,O,rural_half,direct integer,1.00702592744
+18,July out,N,rural_half,direct integer,1.00702592744
+18,July out with address,N,rural_half,direct integer,1.00702592744
+39,July out,O,district_half,direct integer,1.02687152708
+39,July out with address,O,district_half,direct integer,1.02687152708
+39,July out,N,district_half,direct integer,1.02464375563
+39,July out with address,N,district_half,direct integer,1.02464375563
+44,July out,O,rural_half,direct integer,1.00669685579
+44,July out with address,O,rural_half,direct integer,1.00669685579
+44,July out,N,rural_half,direct integer,1.00669685579
+44,July out with address,N,rural_half,direct integer,1.00669685579
+71,July out,O,rural_half,direct integer,1.02806362636
+71,July out with address,O,rural_half,direct integer,1.02806362636
+71,July out,N,rural_half,direct integer,1.02806362636
+71,July out with address,N,rural_half,direct integer,1.02806362636
+77,July out,O,rural_half,LP dual,0.998171764726
+77,July out with address,O,rural_half,LP dual,0.998171764726
+77,July out,N,rural_half,LP dual,0.998171764726
+77,July out with address,N,rural_half,LP dual,0.998171764726
+97,July out,O,rural_half,direct integer,1.00470189906
+97,July out with address,O,rural_half,direct integer,1.00470189906
+97,July out,N,rural_half,direct integer,1.00470189906
+97,July out with address,N,rural_half,direct integer,1.00470189906
+102,July out,O,rural_half,direct integer,1.01133252372
+102,July out with address,O,rural_half,direct integer,1.01133252372
+102,July out,N,rural_half,direct integer,1.01133252372
+102,July out with address,N,rural_half,direct integer,1.01133252372
+130,July out,O,rural_half,direct integer,1.00153787236
+130,July out with address,O,rural_half,direct integer,1.00153787236
+144,July out,O,district_half,direct integer,1.03161696681
+144,July out with address,O,district_half,direct integer,1.03161696681
+144,July out,N,district_half,direct integer,1.03161696681
+144,July out with address,N,district_half,direct integer,1.03161696681
+148,July out,O,district_half,direct integer,1.03242197635
+148,July out with address,O,district_half,direct integer,1.03242197635
+148,July out,N,district_half,direct integer,1.03242197635
+148,July out with address,N,district_half,direct integer,1.03242197635
+159,July out,O,rural_half,direct integer,1.01684916099
+159,July out with address,O,rural_half,direct integer,1.01684916099
+159,July out,N,rural_half,direct integer,1.01684916099
+159,July out with address,N,rural_half,direct integer,1.01684916099
+179,July out,O,rural_half,direct integer,1.01060301727
+179,July out with address,O,rural_half,direct integer,1.01060301727
+179,July out,N,rural_half,direct integer,1.01060301727
+179,July out with address,N,rural_half,direct integer,1.01060301727
+200,July out,O,rural_half,direct integer,1.0178203489
+200,July out with address,O,rural_half,direct integer,1.0178203489
+200,July out,N,rural_half,direct integer,1.01069582318
+200,July out with address,N,rural_half,direct integer,1.01069582318

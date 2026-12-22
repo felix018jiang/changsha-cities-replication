@@ -1,0 +1,17 @@
+series,promise,positive,menu,trials,feasible,robust
+matched,rural,False,addresses,18,18,16
+matched,rural,False,grouped,18,6,1
+matched,rural,False,nominated,18,18,8
+matched,rural,False,open,18,18,17
+matched,rural,True,addresses,182,35,5
+matched,rural,True,grouped,182,6,0
+matched,rural,True,nominated,182,92,26
+matched,rural,True,open,182,125,57
+matched,two,False,addresses,18,18,16
+matched,two,False,grouped,18,6,1
+matched,two,False,nominated,18,18,8
+matched,two,False,open,18,18,17
+matched,two,True,addresses,182,142,32
+matched,two,True,grouped,182,24,0
+matched,two,True,nominated,182,177,57
+matched,two,True,open,182,182,91

@@ -1,0 +1,9 @@
+Eligibility,Sites,Visits,Scored,Exceptions,Proposed,CNY
+All,14,288,231,0,4,"50,000"
+Appeared,13,148,91,0,4,"50,000"
+Four scores,10,6,0,1,3,"30,000"
+Omit switch,13,148,91,0,3,"30,000"
+Both conditions,12,57,0,1,3,"30,000"
+Same label,4,0,0,5,0,0
+Legal suffix,5,0,0,5,0,0
+Similar,9,0,0,3,2,"20,000"

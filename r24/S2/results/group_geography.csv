@@ -1,0 +1,5 @@
+mode,places,inside_circle,units,used,median_size,max_size,memberships,median_groups,no_unit,multiple,maximum
+shared,566,547,400,328,4,42,1933,3,8,536,8
+lead,566,547,400,226,2,12,558,1,8,0,1
+grid,566,547,191,191,2,20,566,1,0,0,1
+buffer,566,547,295,295,3,54,1614,3,0,524,4

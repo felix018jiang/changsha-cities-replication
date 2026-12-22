@@ -1,0 +1,193 @@
+scope,threshold,omitted,menu,pairs,joint,conflict,floor_fails,total_fails,both_fail
+all,one,Changsha County,addresses,200,149,0,51,0,0
+all,one,Changsha County,grouped,200,36,0,68,20,76
+all,one,Changsha County,nominated,200,181,1,13,4,1
+all,one,Changsha County,open,200,186,0,14,0,0
+all,one,Furong,addresses,200,199,0,1,0,0
+all,one,Furong,grouped,200,84,1,19,54,42
+all,one,Furong,nominated,200,195,0,0,5,0
+all,one,Furong,open,200,200,0,0,0,0
+all,one,Kaifu,addresses,200,149,0,51,0,0
+all,one,Kaifu,grouped,200,36,0,68,20,76
+all,one,Kaifu,nominated,200,181,1,13,4,1
+all,one,Kaifu,open,200,186,0,14,0,0
+all,one,Tianxin,addresses,200,149,0,51,0,0
+all,one,Tianxin,grouped,200,36,0,68,20,76
+all,one,Tianxin,nominated,200,181,1,13,4,1
+all,one,Tianxin,open,200,186,0,14,0,0
+all,one,Wangcheng,addresses,200,149,0,51,0,0
+all,one,Wangcheng,grouped,200,37,0,67,26,70
+all,one,Wangcheng,nominated,200,181,1,13,4,1
+all,one,Wangcheng,open,200,186,0,14,0,0
+all,one,Yuelu,addresses,200,150,0,50,0,0
+all,one,Yuelu,grouped,200,42,0,62,29,67
+all,one,Yuelu,nominated,200,181,1,13,4,1
+all,one,Yuelu,open,200,186,0,14,0,0
+all,one,Yuhua,addresses,200,149,0,51,0,0
+all,one,Yuhua,grouped,200,36,0,68,20,76
+all,one,Yuhua,nominated,200,181,1,13,4,1
+all,one,Yuhua,open,200,186,0,14,0,0
+all,one,none,addresses,200,149,0,51,0,0
+all,one,none,grouped,200,36,0,68,20,76
+all,one,none,nominated,200,181,1,13,4,1
+all,one,none,open,200,186,0,14,0,0
+all,paired,Changsha County,addresses,200,160,0,40,0,0
+all,paired,Changsha County,grouped,200,30,3,71,30,66
+all,paired,Changsha County,nominated,200,195,0,0,5,0
+all,paired,Changsha County,open,200,200,0,0,0,0
+all,paired,Furong,addresses,200,199,0,1,0,0
+all,paired,Furong,grouped,200,68,3,33,56,40
+all,paired,Furong,nominated,200,195,0,0,5,0
+all,paired,Furong,open,200,200,0,0,0,0
+all,paired,Kaifu,addresses,200,160,0,40,0,0
+all,paired,Kaifu,grouped,200,30,3,71,30,66
+all,paired,Kaifu,nominated,200,195,0,0,5,0
+all,paired,Kaifu,open,200,200,0,0,0,0
+all,paired,Tianxin,addresses,200,160,0,40,0,0
+all,paired,Tianxin,grouped,200,30,3,71,30,66
+all,paired,Tianxin,nominated,200,195,0,0,5,0
+all,paired,Tianxin,open,200,200,0,0,0,0
+all,paired,Wangcheng,addresses,200,160,0,40,0,0
+all,paired,Wangcheng,grouped,200,33,3,68,34,62
+all,paired,Wangcheng,nominated,200,195,0,0,5,0
+all,paired,Wangcheng,open,200,200,0,0,0,0
+all,paired,Yuelu,addresses,200,161,0,39,0,0
+all,paired,Yuelu,grouped,200,44,2,58,45,51
+all,paired,Yuelu,nominated,200,195,0,0,5,0
+all,paired,Yuelu,open,200,200,0,0,0,0
+all,paired,Yuhua,addresses,200,160,0,40,0,0
+all,paired,Yuhua,grouped,200,30,3,71,30,66
+all,paired,Yuhua,nominated,200,195,0,0,5,0
+all,paired,Yuhua,open,200,200,0,0,0,0
+all,paired,none,addresses,200,160,0,40,0,0
+all,paired,none,grouped,200,30,3,71,30,66
+all,paired,none,nominated,200,195,0,0,5,0
+all,paired,none,open,200,200,0,0,0,0
+all,two,Changsha County,addresses,200,116,0,84,0,0
+all,two,Changsha County,grouped,200,15,3,86,7,89
+all,two,Changsha County,nominated,200,152,1,42,3,2
+all,two,Changsha County,open,200,158,0,42,0,0
+all,two,Furong,addresses,200,195,0,5,0,0
+all,two,Furong,grouped,200,48,7,49,24,72
+all,two,Furong,nominated,200,193,1,1,5,0
+all,two,Furong,open,200,200,0,0,0,0
+all,two,Kaifu,addresses,200,116,0,84,0,0
+all,two,Kaifu,grouped,200,15,3,86,7,89
+all,two,Kaifu,nominated,200,152,1,42,3,2
+all,two,Kaifu,open,200,158,0,42,0,0
+all,two,Tianxin,addresses,200,116,0,84,0,0
+all,two,Tianxin,grouped,200,15,3,86,7,89
+all,two,Tianxin,nominated,200,152,1,42,3,2
+all,two,Tianxin,open,200,158,0,42,0,0
+all,two,Wangcheng,addresses,200,116,0,84,0,0
+all,two,Wangcheng,grouped,200,17,3,84,9,87
+all,two,Wangcheng,nominated,200,152,1,42,3,2
+all,two,Wangcheng,open,200,158,0,42,0,0
+all,two,Yuelu,addresses,200,120,0,80,0,0
+all,two,Yuelu,grouped,200,30,0,74,19,77
+all,two,Yuelu,nominated,200,154,0,41,3,2
+all,two,Yuelu,open,200,158,0,42,0,0
+all,two,Yuhua,addresses,200,116,0,84,0,0
+all,two,Yuhua,grouped,200,15,3,86,7,89
+all,two,Yuhua,nominated,200,152,1,42,3,2
+all,two,Yuhua,open,200,158,0,42,0,0
+all,two,none,addresses,200,116,0,84,0,0
+all,two,none,grouped,200,15,3,86,7,89
+all,two,none,nominated,200,152,1,42,3,2
+all,two,none,open,200,158,0,42,0,0
+trade,one,Changsha County,addresses,136,93,0,43,0,0
+trade,one,Changsha County,grouped,136,15,0,57,10,54
+trade,one,Changsha County,nominated,136,122,1,9,3,1
+trade,one,Changsha County,open,136,126,0,10,0,0
+trade,one,Furong,addresses,136,135,0,1,0,0
+trade,one,Furong,grouped,136,58,1,13,38,26
+trade,one,Furong,nominated,136,132,0,0,4,0
+trade,one,Furong,open,136,136,0,0,0,0
+trade,one,Kaifu,addresses,136,93,0,43,0,0
+trade,one,Kaifu,grouped,136,15,0,57,10,54
+trade,one,Kaifu,nominated,136,122,1,9,3,1
+trade,one,Kaifu,open,136,126,0,10,0,0
+trade,one,Tianxin,addresses,136,93,0,43,0,0
+trade,one,Tianxin,grouped,136,15,0,57,10,54
+trade,one,Tianxin,nominated,136,122,1,9,3,1
+trade,one,Tianxin,open,136,126,0,10,0,0
+trade,one,Wangcheng,addresses,136,93,0,43,0,0
+trade,one,Wangcheng,grouped,136,16,0,56,13,51
+trade,one,Wangcheng,nominated,136,122,1,9,3,1
+trade,one,Wangcheng,open,136,126,0,10,0,0
+trade,one,Yuelu,addresses,136,94,0,42,0,0
+trade,one,Yuelu,grouped,136,18,0,54,11,53
+trade,one,Yuelu,nominated,136,122,1,9,3,1
+trade,one,Yuelu,open,136,126,0,10,0,0
+trade,one,Yuhua,addresses,136,93,0,43,0,0
+trade,one,Yuhua,grouped,136,15,0,57,10,54
+trade,one,Yuhua,nominated,136,122,1,9,3,1
+trade,one,Yuhua,open,136,126,0,10,0,0
+trade,one,none,addresses,136,93,0,43,0,0
+trade,one,none,grouped,136,15,0,57,10,54
+trade,one,none,nominated,136,122,1,9,3,1
+trade,one,none,open,136,126,0,10,0,0
+trade,paired,Changsha County,addresses,136,96,0,40,0,0
+trade,paired,Changsha County,grouped,136,15,3,54,16,48
+trade,paired,Changsha County,nominated,136,132,0,0,4,0
+trade,paired,Changsha County,open,136,136,0,0,0,0
+trade,paired,Furong,addresses,136,135,0,1,0,0
+trade,paired,Furong,grouped,136,52,3,17,41,23
+trade,paired,Furong,nominated,136,132,0,0,4,0
+trade,paired,Furong,open,136,136,0,0,0,0
+trade,paired,Kaifu,addresses,136,96,0,40,0,0
+trade,paired,Kaifu,grouped,136,15,3,54,16,48
+trade,paired,Kaifu,nominated,136,132,0,0,4,0
+trade,paired,Kaifu,open,136,136,0,0,0,0
+trade,paired,Tianxin,addresses,136,96,0,40,0,0
+trade,paired,Tianxin,grouped,136,15,3,54,16,48
+trade,paired,Tianxin,nominated,136,132,0,0,4,0
+trade,paired,Tianxin,open,136,136,0,0,0,0
+trade,paired,Wangcheng,addresses,136,96,0,40,0,0
+trade,paired,Wangcheng,grouped,136,15,3,54,19,45
+trade,paired,Wangcheng,nominated,136,132,0,0,4,0
+trade,paired,Wangcheng,open,136,136,0,0,0,0
+trade,paired,Yuelu,addresses,136,97,0,39,0,0
+trade,paired,Yuelu,grouped,136,19,1,52,18,46
+trade,paired,Yuelu,nominated,136,132,0,0,4,0
+trade,paired,Yuelu,open,136,136,0,0,0,0
+trade,paired,Yuhua,addresses,136,96,0,40,0,0
+trade,paired,Yuhua,grouped,136,15,3,54,16,48
+trade,paired,Yuhua,nominated,136,132,0,0,4,0
+trade,paired,Yuhua,open,136,136,0,0,0,0
+trade,paired,none,addresses,136,96,0,40,0,0
+trade,paired,none,grouped,136,15,3,54,16,48
+trade,paired,none,nominated,136,132,0,0,4,0
+trade,paired,none,open,136,136,0,0,0,0
+trade,two,Changsha County,addresses,136,65,0,71,0,0
+trade,two,Changsha County,grouped,136,2,2,68,2,62
+trade,two,Changsha County,nominated,136,96,1,35,2,2
+trade,two,Changsha County,open,136,101,0,35,0,0
+trade,two,Furong,addresses,136,132,0,4,0,0
+trade,two,Furong,grouped,136,32,6,34,17,47
+trade,two,Furong,nominated,136,130,1,1,4,0
+trade,two,Furong,open,136,136,0,0,0,0
+trade,two,Kaifu,addresses,136,65,0,71,0,0
+trade,two,Kaifu,grouped,136,2,2,68,2,62
+trade,two,Kaifu,nominated,136,96,1,35,2,2
+trade,two,Kaifu,open,136,101,0,35,0,0
+trade,two,Tianxin,addresses,136,65,0,71,0,0
+trade,two,Tianxin,grouped,136,2,2,68,2,62
+trade,two,Tianxin,nominated,136,96,1,35,2,2
+trade,two,Tianxin,open,136,101,0,35,0,0
+trade,two,Wangcheng,addresses,136,65,0,71,0,0
+trade,two,Wangcheng,grouped,136,3,2,67,3,61
+trade,two,Wangcheng,nominated,136,96,1,35,2,2
+trade,two,Wangcheng,open,136,101,0,35,0,0
+trade,two,Yuelu,addresses,136,68,0,68,0,0
+trade,two,Yuelu,grouped,136,7,0,65,2,62
+trade,two,Yuelu,nominated,136,98,0,34,2,2
+trade,two,Yuelu,open,136,101,0,35,0,0
+trade,two,Yuhua,addresses,136,65,0,71,0,0
+trade,two,Yuhua,grouped,136,2,2,68,2,62
+trade,two,Yuhua,nominated,136,96,1,35,2,2
+trade,two,Yuhua,open,136,101,0,35,0,0
+trade,two,none,addresses,136,65,0,71,0,0
+trade,two,none,grouped,136,2,2,68,2,62
+trade,two,none,nominated,136,96,1,35,2,2
+trade,two,none,open,136,101,0,35,0,0

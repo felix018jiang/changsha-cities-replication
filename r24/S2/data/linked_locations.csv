@@ -1,0 +1,19 @@
+city,region,region_index,record,location,status,reported_offset_m,members
+Nanchang,360121,6,NC01,79,Location retained,0,1
+Nanchang,360121,6,NC02,111,Location retained,0,1
+Nanchang,360121,6,NC03,23,Location retained,0,1
+Nanchang,360121,6,NC04,117,Location retained,0,1
+Nanchang,360121,6,NC05,36,Location retained,0,1
+Nanchang,360121,6,NC06,249,Location retained,0,1
+Nanchang,360121,6,NC07,180,Location retained,0,1
+Nanchang,360121,6,NC09,229,Location retained,0,1
+Nanchang,360121,6,NC13,221,Location retained,0,1
+Wuhan,420113,8,WH04,531,Location retained,,1
+Wuhan,420113,8,WH07,277,Location retained,,1
+Wuhan,420113,8,WH10,223,Location retained,,1
+Wuhan,420113,8,WH13,520,Location retained,,1
+Wuhan,420113,8,WH15,356,Location retained,,1
+Xiangtan,430302,0,Jiangjundu,19,Location retained,0,1
+Xiangtan,430302,0,Taoyuan Road,9,Location retained,0,1
+Xiangtan,430302,0,Letang,,Reported district offset >1 km,34028,
+Xiangtan,430302,0,Guliang Lane,17,Location retained,0,1

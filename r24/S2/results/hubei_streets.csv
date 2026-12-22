@@ -1,0 +1,2 @@
+city,province,md5,pbf_timestamp,source,rect_nodes,rect_segments,zero_length,arcs,rect_km,one_way,steps,weak_components,largest_pct
+Wuhan,hubei,f798c65683b38297c352b52819050621,2026-12-16T21:21:18Z,https://download.geofabrik.de/asia/china/hubei-latest.osm.pbf,992624,1048171,0,2095218,45397.568673,0,2257,1178,95.6882968778
